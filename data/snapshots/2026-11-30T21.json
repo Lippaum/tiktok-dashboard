@@ -1,0 +1,876 @@
+{
+  "collectedAt": "2026-11-30T21:05:42.426Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 35,
+  "estimatedUsd": 0.0088,
+  "keywords": [
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 20
+    }
+  },
+  "items": [
+    {
+      "id": "7688532166455610646",
+      "url": "https://www.tiktok.com/@seenbymii/video/7688532166455610646",
+      "caption": "Always 🥹",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUGOIyiBr6fCs61BJ1ZzC26I2pidRIAWJBATAw~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=89b89e06&x-expires=1796158800&x-signature=%2B5tQprNQJfEDeYSX6M%2BXgcuQekY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&bas=android_sc_bas_pb&biz_tag=tt_video",
+      "author": "seenbymii",
+      "authorName": "Seen By Mii",
+      "authorFollowers": null,
+      "views": 1978342,
+      "likes": 158649,
+      "comments": 1969,
+      "shares": 32309,
+      "durationSec": null,
+      "postedAt": "2026-09-23T01:12:10.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714061756485750024",
+      "url": "https://www.tiktok.com/@boquenilceoficial.boca/video/7714061756485750024",
+      "caption": "boquenilce não aguenta mais😂 ##mainha #boquenilce #frutas #comedia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogPNOUpEUKRmBIpIxBFrA2EDgncRvBUlfdDEey~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=1666d93d&x-expires=1796158800&x-signature=jcKWgDzVXRvucmOn%2B%2B1E8Yc76LU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover&bas=android_sc_bas_pb",
+      "author": "boquenilceoficial.boca",
+      "authorName": "boquinha de quero quero😂",
+      "authorFollowers": null,
+      "views": 9261,
+      "likes": 902,
+      "comments": 13,
+      "shares": 24,
+      "durationSec": null,
+      "postedAt": "2026-11-30T20:19:35.000Z",
+      "hashtags": [
+        "mainha",
+        "boquenilce",
+        "frutas",
+        "comedia"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713613626153667860",
+      "url": "https://www.tiktok.com/@sofiaedo8/video/7713613626153667860",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osEPIcwfEs1IynERcQDrZIFKmrYDeUgBA2wWMB~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=2593f87a&x-expires=1796158800&x-signature=rMyo%2BQ6aOhW0cNARJwKSTpvnq8E%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover&bas=android_sc_bas_pb",
+      "author": "sofiaedo8",
+      "authorName": "sofiaedo8",
+      "authorFollowers": null,
+      "views": 211581,
+      "likes": 3441,
+      "comments": 26,
+      "shares": 353,
+      "durationSec": null,
+      "postedAt": "2026-11-29T15:20:31.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713696896744688903",
+      "url": "https://www.tiktok.com/@manuellnj/video/7713696896744688903",
+      "caption": "Neymar fez um Golaço de Falta!❤️😜.  #neymar #edit #fyp #santos #neymarjr | Neymar vs Vitória | Neymar Gol de Falta hoje | Neymar 500 Gols | Neymar Golaço",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/og1hA3FjIAkABMBCEBAM0AAMAIioPOfDtwgBdi~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=1238d49b&x-expires=1796158800&x-signature=YcVJYIhbPQ%2BSg8DdJEUTDmxrxVY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&bas=android_sc_bas_pb&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "manuellnj",
+      "authorName": "manuel’",
+      "authorFollowers": null,
+      "views": 851251,
+      "likes": 307043,
+      "comments": 1986,
+      "shares": 26180,
+      "durationSec": null,
+      "postedAt": "2026-11-29T20:43:50.000Z",
+      "hashtags": [
+        "neymar",
+        "edit",
+        "fyp",
+        "santos",
+        "neymarjr"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7686264562739465493",
+      "url": "https://www.tiktok.com/@fernandinhaacer/video/7686264562739465493",
+      "caption": "Caixa de som Bluetooth com led #caixadesom #som #radio",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0AjD4VAjgfRFrBsMDBbvVWaYfOCzA88QYIKKf~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=1e1a3231&x-expires=1796158800&x-signature=hmewWnYpWIWd%2FxOIDCl0R2y%2FeZc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover&bas=android_sc_bas_pb",
+      "author": "fernandinhaacer",
+      "authorName": "Fernanda",
+      "authorFollowers": null,
+      "views": 3771706,
+      "likes": 35563,
+      "comments": 587,
+      "shares": 3686,
+      "durationSec": null,
+      "postedAt": "2026-09-16T22:32:17.000Z",
+      "hashtags": [
+        "caixadesom",
+        "som",
+        "radio"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7680754188351032596",
+      "url": "https://www.tiktok.com/@leiteninho.circo/video/7680754188351032596",
+      "caption": "#foryou #circo #palhaco #fyp #live",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oY6KRvUE4WQAlxoqAhCQRCkFefUxJ0EcBDGBgM~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=37300a96&x-expires=1796158800&x-signature=KwTO5T9njkTMzR1gcaFOCBaIrgQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover&bas=android_sc_bas_pb",
+      "author": "leiteninho.circo",
+      "authorName": "leiteninho.circo",
+      "authorFollowers": null,
+      "views": 9072788,
+      "likes": 322067,
+      "comments": 6831,
+      "shares": 3760,
+      "durationSec": null,
+      "postedAt": "2026-09-02T02:09:08.000Z",
+      "hashtags": [
+        "foryou",
+        "circo",
+        "palhaco",
+        "fyp",
+        "live"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713348207463370036",
+      "url": "https://www.tiktok.com/@katiareserva/video/7713348207463370036",
+      "caption": "Minha esposa está grávida #telenovelas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osLM8o8IjIEAWoDfv8IFUoDWqafFEDeqCANIUF~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=d5315e28&x-expires=1796158800&x-signature=4lSSX3X2jMN70wWARnKtRBoKoNo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover&bas=android_sc_bas_pb",
+      "author": "katiareserva",
+      "authorName": "Novelinhas Paraense",
+      "authorFollowers": null,
+      "views": 4280901,
+      "likes": 175602,
+      "comments": 4919,
+      "shares": 25482,
+      "durationSec": null,
+      "postedAt": "2026-11-28T22:10:37.000Z",
+      "hashtags": [
+        "telenovelas"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713191102865558791",
+      "url": "https://www.tiktok.com/@boquenilceoficial.boca/video/7713191102865558791",
+      "caption": "as contrações chegaram😂 #mainha #boquenilce #frutas #comedia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ow6wmAA31AAp09pKB7iiwEB2ChAIn0AIERfNOW~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=d34818d6&x-expires=1796158800&x-signature=4fV6sxre5Kla02jA8eTkY7mWrDg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&bas=android_sc_bas_pb&biz_tag=tt_video",
+      "author": "boquenilceoficial.boca",
+      "authorName": "boquinha de quero quero😂",
+      "authorFollowers": null,
+      "views": 216135,
+      "likes": 30443,
+      "comments": 202,
+      "shares": 768,
+      "durationSec": null,
+      "postedAt": "2026-11-28T12:00:56.000Z",
+      "hashtags": [
+        "mainha",
+        "boquenilce",
+        "frutas",
+        "comedia"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7687842089127677191",
+      "url": "https://www.tiktok.com/@creatorwalker/video/7687842089127677191",
+      "caption": "Fone de ouvido perfeito pra quem quer qualidade de som e liberdade no dia a dia 🎧🔥 Conexão rápida, graves fortes e conforto pra usar por horas — ideal pra música, chamadas ou até jogar sem travar. #FoneDeOuvido #FoneBluetooth #FoneSemFio #FoneComMicrofone",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQwI6Yi7AAvC0zBAiXFrosaqLBWCcIRvXIE1U~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=e164e544&x-expires=1796158800&x-signature=6TPIbSKjp9DiACyBB2ZprKliX0g%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&bas=android_sc_bas_pb&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "creatorwalker",
+      "authorName": "Bruno recomenda",
+      "authorFollowers": null,
+      "views": 266312,
+      "likes": 674,
+      "comments": 17,
+      "shares": 105,
+      "durationSec": null,
+      "postedAt": "2026-09-21T08:03:00.000Z",
+      "hashtags": [
+        "fonedeouvido",
+        "fonebluetooth",
+        "fonesemfio",
+        "fonecommicrofone"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711789960302480653",
+      "url": "https://www.tiktok.com/@sikancczuuk/video/7711789960302480653",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/okNSQ6AdEiJPAFaiuy1CFBDAgIPKqHIfAAQiII~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=eb55b309&x-expires=1796158800&x-signature=oz8ZraS4DeUI%2BZ5VEvZUD04Um9k%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover&bas=android_sc_bas_bp",
+      "author": "sikancczuuk",
+      "authorName": "Xml.joni1",
+      "authorFollowers": null,
+      "views": 3367369,
+      "likes": 184082,
+      "comments": 3214,
+      "shares": 24193,
+      "durationSec": null,
+      "postedAt": "2026-11-24T17:24:01.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706983670208400653",
+      "url": "https://www.tiktok.com/@foll...girl7/video/7706983670208400653",
+      "caption": "#😘",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oANED9wSVIAL4VJKJltP0fA6hgEeTBDrqEgRLF~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=110b9df1&x-expires=1796158800&x-signature=0d1qU1YbuRVPt1ZpYFrq7znoGCc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&bas=android_sc_bas_bp&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "foll...girl7",
+      "authorName": "pyari___girl91",
+      "authorFollowers": null,
+      "views": 5902986,
+      "likes": 262293,
+      "comments": 5708,
+      "shares": 81552,
+      "durationSec": null,
+      "postedAt": "2026-11-11T18:33:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7690354346571173133",
+      "url": "https://www.tiktok.com/@megaamerican/video/7690354346571173133",
+      "caption": "behind the scenes",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/o0sPDefDSErTR2qETogXCuQa5CJADECAFAAbIg~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=6e6368c9&x-expires=1796158800&x-signature=tLSKSfPmnHQ%2BpAcABicdrJYnnt0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover&bas=android_sc_bas_pb",
+      "author": "megaamerican",
+      "authorName": "mega",
+      "authorFollowers": null,
+      "views": 181100585,
+      "likes": 23995652,
+      "comments": 106161,
+      "shares": 898440,
+      "durationSec": null,
+      "postedAt": "2026-09-27T23:02:54.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7692032794767133985",
+      "url": "https://www.tiktok.com/@wildvanta0/video/7692032794767133985",
+      "caption": "Building a Hidden Underground Shelter Deep in the Forest 🌲🔥 | Part 1 #Survival #Bushcraft #Wilderness #SurvivalSkills #OutdoorLife",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oMRYaDIAYRALuIylFFGe5fedAsGTNKAQ1AYqZf~tplv-tiktokx-origin.webp?dr=1370&refresh_token=b0bd283e&x-expires=1796158800&x-signature=mp5X9V2iCw7kugMoqNk7ZQuz8wc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover&bas=android_sc_bas_pb&item=7692032794767133985",
+      "author": "wildvanta0",
+      "authorName": "WILDVANTA",
+      "authorFollowers": null,
+      "views": 135147527,
+      "likes": 5398727,
+      "comments": 34640,
+      "shares": 194007,
+      "durationSec": null,
+      "postedAt": "2026-10-02T11:35:51.000Z",
+      "hashtags": [
+        "survival",
+        "bushcraft",
+        "wilderness",
+        "survivalskills",
+        "outdoorlife"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7693685934960790797",
+      "url": "https://www.tiktok.com/@alana.burleson/video/7693685934960790797",
+      "caption": "Find Wild Willies at Walmart for your bearded friends 🧔🏽‍♂️ #WildWilliesPartner @Wild Willies @Walmart",
+      "coverUrl": null,
+      "author": "alana.burleson",
+      "authorName": "alana 🩷",
+      "authorFollowers": null,
+      "views": 3,
+      "likes": 6,
+      "comments": 7,
+      "shares": 6,
+      "durationSec": null,
+      "postedAt": "2026-10-06T22:31:17.000Z",
+      "hashtags": [
+        "wildwilliespartner"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712147267322514696",
+      "url": "https://www.tiktok.com/@superdicas47/video/7712147267322514696",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMzBozryCDRjifgEiwAQBIIBHghUBDGBTufrS6~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=1b869fb7&x-expires=1796158800&x-signature=zZ1svx4mamwrFZlVW9X70wbT0iE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover&bas=android_sc_bas_pb",
+      "author": "superdicas47",
+      "authorName": "SuperDicas",
+      "authorFollowers": null,
+      "views": 38212426,
+      "likes": 657407,
+      "comments": 5720,
+      "shares": 10499,
+      "durationSec": null,
+      "postedAt": "2026-11-25T16:30:20.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713386446496877831",
+      "url": "https://www.tiktok.com/@pasiondefrutas93/video/7713386446496877831",
+      "caption": "La última botella de agua del mundo parte 1 #frutinovelas  #talentotiktok  #viralvideo  #inteligenciaartificial  #parati",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMMIfMCmBD5COU4WgEFAgPQERArTAi0fEACrA3~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=6465e1e6&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=1IAYC%2BcB6w0XiSoXkcSj3%2FwUecI%3D",
+      "author": "pasiondefrutas93",
+      "authorName": "Pasión De Frutas 🍊🍇🍈🍉🍊🍋",
+      "authorFollowers": null,
+      "views": 616478,
+      "likes": 34862,
+      "comments": 315,
+      "shares": 1080,
+      "durationSec": null,
+      "postedAt": "2026-11-29T00:39:07.000Z",
+      "hashtags": [
+        "frutinovelas",
+        "talentotiktok",
+        "viralvideo",
+        "inteligenciaartificial",
+        "parati"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713680370729848085",
+      "url": "https://www.tiktok.com/@reinaldocomedia1/video/7713680370729848085",
+      "caption": "la inteligencia artificial, nos está ganando",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIw3g4QMw38De18JfWPxIqIguOX3qjAGGBCPeA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=f456b160&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=tClHlO28r1UhzR1wwRAl9eEbAps%3D",
+      "author": "reinaldocomedia1",
+      "authorName": "REINALDOCOMEDIA 🎭",
+      "authorFollowers": null,
+      "views": 235708,
+      "likes": 24713,
+      "comments": 97,
+      "shares": 9765,
+      "durationSec": null,
+      "postedAt": "2026-11-29T19:39:34.000Z",
+      "hashtags": [],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712498010969623815",
+      "url": "https://www.tiktok.com/@izabela.anholett/video/7712498010969623815",
+      "caption": "Ele vendeu uma startup por 150 milhões de dólares e foi para Goiás ajudar a polícia a caçar criminosos com IA. Em Luziânia, os crimes violentos caíram 27% em apenas seis meses depois da chegada da Pax. O sistema cruza câmeras,placas e boletins em segundos a partir de perguntas simples feitas pelos policiais. Até em um roubo a joalheria de shopping, onde os ladrões fugiram pelo duto de ar-condicionado e trocaram de carro, a IA reconstruiu a rota inteira e todos foram presos no mesmo dia. Hoje a tecnologia já roda em mais de 200 cidades e recebeu 40 milhões de dólares de fundos internacionais. Quando tecnologia encontra execução real, até o problema mais antigo do país começa a recuar. Manda esse vídeo para aquele amigo de tecnologia que acha que IA só serve para gerar texto e imagem. #inteligenciaartificial #tecnologia #segurancapublica #startups #curiosidades",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osBnXAAlxwLhQBAEdAiiZAIajaI2PVwAvAYjS~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=fadd67af&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=FjZB27SbpQ6NGd3Bb%2Bm%2FmgPQsoY%3D",
+      "author": "izabela.anholett",
+      "authorName": "Izabela Anholett",
+      "authorFollowers": null,
+      "views": 192602,
+      "likes": 22723,
+      "comments": 807,
+      "shares": 4451,
+      "durationSec": null,
+      "postedAt": "2026-11-27T10:45:00.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "tecnologia",
+        "segurancapublica",
+        "startups",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712484907863346450",
+      "url": "https://www.tiktok.com/@izabela.anholett/video/7712484907863346450",
+      "caption": "O vencedor do Prêmio Nobel de Química e líder do Google DeepMind afirmou que a inteligência artificial pode resolver todas as doenças nos próximos 10 anos. Por trás dessa previsão está o AlphaFold, a IA de Demis Hassabis que mapeou em um ano mais de 200 milhões de proteínas conhecidas pela humanidade, trabalho que levaria o equivalente a um bilhão de anos na ciência tradicional.Descobrir o formato exato de uma proteína demorava anos em laboratório e agora sai em minutos. O resultado já saiu do papel: a Isomorphic Labs, empresa fundada por Hassabis, tem um remédio contra o câncer prestes a entrar em testes humanos. O maior obstáculo da medicina sempre foi o tempo, e a inteligência artificial acabou de comprimir séculos de pesquisa em poucos minutos. Manda esse vídeo para alguém da sua família ou para aquele amigo que ainda acha que IA serve só para gerar imagem. #InteligenciaArtificial #Ciencia #Medicina #Curiosidades #Tecnologia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAjK0hiAgAHWLIK9BWf0PWwEBvAFiAA0bBA1BI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=5adea455&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=5xQj7oy%2FwAQA%2BqDFoIJtzolgGlY%3D",
+      "author": "izabela.anholett",
+      "authorName": "Izabela Anholett",
+      "authorFollowers": null,
+      "views": 161863,
+      "likes": 14714,
+      "comments": 373,
+      "shares": 4043,
+      "durationSec": null,
+      "postedAt": "2026-11-28T13:00:00.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "ciencia",
+        "medicina",
+        "curiosidades",
+        "tecnologia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713644948859391271",
+      "url": "https://www.tiktok.com/@miradanocturna2/video/7713644948859391271",
+      "caption": "si en el rancho escuchas ruedas de carreta a media noche , Jamás te asomes a la ventana . #historiasdeterror  #rancho #creepy  #miedo #parati",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oIo7B3fBzE07I31CEXS1ghIiMAzAYi9MiA9bIo~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=5fe0336d&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=fZHypK689V4Tt7CA9Gnco5Ugfc0%3D",
+      "author": "miradanocturna2",
+      "authorName": "Mirada Nocturna",
+      "authorFollowers": null,
+      "views": 1198037,
+      "likes": 138028,
+      "comments": 479,
+      "shares": 8618,
+      "durationSec": null,
+      "postedAt": "2026-11-29T17:22:02.000Z",
+      "hashtags": [
+        "historiasdeterror",
+        "rancho",
+        "creepy",
+        "miedo",
+        "parati"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713723879293750567",
+      "url": "https://www.tiktok.com/@miradanocturna2/video/7713723879293750567",
+      "caption": "Tras asomarse a ver la carreta de la medianoche, Fermín despierta cubierto de tierra de panteón y descubre una fosa cavada a su medida detrás del corral. #historiasdeterror #miedo  #parati #rancho #creepy",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o0SREmqQGDAEp5AZAKF3DRrAAEWQCCyDIffVME~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=1fff05b7&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=BXM77pz84iW42IGDn477VXIbtCE%3D",
+      "author": "miradanocturna2",
+      "authorName": "Mirada Nocturna",
+      "authorFollowers": null,
+      "views": 442560,
+      "likes": 55201,
+      "comments": 156,
+      "shares": 2285,
+      "durationSec": null,
+      "postedAt": "2026-11-29T22:28:20.000Z",
+      "hashtags": [
+        "historiasdeterror",
+        "miedo",
+        "parati",
+        "rancho",
+        "creepy"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712612283893173525",
+      "url": "https://www.tiktok.com/@jarabe.de.gabe/video/7712612283893173525",
+      "caption": "Experiencias perturbadoras en navidad 💀#terror #navidad #historiasdeterror #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii #misterioparanormal",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osnAKEwiL0BDE6yA0aAAA7dFtAAIiIniNlYvB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=1e861967&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=Sze1z2YELgHXbjG35iwnvoIwR5k%3D",
+      "author": "jarabe.de.gabe",
+      "authorName": "Jarabe de Gabe",
+      "authorFollowers": null,
+      "views": 275241,
+      "likes": 40252,
+      "comments": 547,
+      "shares": 6552,
+      "durationSec": null,
+      "postedAt": "2026-11-26T22:34:57.000Z",
+      "hashtags": [
+        "terror",
+        "navidad",
+        "historiasdeterror",
+        "paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+        "misterioparanormal"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713716578512080148",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7713716578512080148",
+      "caption": "Se a luz do shopping apagar, não se mexe (1) Se a luz do shopping apagar, não se mexe: o Rafa e o Gui passaram a noite trancados no shopping e descobriram por quê! 🧍🌑 Assiste com fone. Essa história de terror começa com dois amigos fazendo o que todo mundo já pensou em fazer: se esconder no banheiro do terceiro piso e passar a noite trancados no shopping. Na entrada, um cartaz amarelado de desaparecido diz que o Júnior, de dezesseis anos, foi visto pela última vez ali em 1996. Às dez e meia as luzes apagam, e vem a melhor noite da vida deles, com escada rolante parada, colchão caro e um terno de mil reais. Só que do lado de cada saída de emergência tem uma plaquinha escrita à mão: às duas, três e quatro horas, a energia desliga por um minuto, então não ande no escuro. Às duas em ponto tudo apaga, e o Gui grita \"estátua!\". No meio do riso começam os estalos de plástico. Quando a luz volta, todos os manequins da loja estão virados pra eles. E mais perto. E você, ficava parado no escuro ou corria pra saída? Comenta aí 👇 #historiadeterror #terror #suspensefilme #manequim #historiasdeterror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAAECAGHEFAh2DAgIV1Dc9I1KfoAA4rMOBxfCD~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=082f1f50&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=DPCYWsljS8NutjLXJaFVBIIS95o%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 141127,
+      "likes": 22486,
+      "comments": 150,
+      "shares": 444,
+      "durationSec": null,
+      "postedAt": "2026-11-29T22:15:00.000Z",
+      "hashtags": [
+        "historiadeterror",
+        "terror",
+        "suspensefilme",
+        "manequim",
+        "historiasdeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713263686059560213",
+      "url": "https://www.tiktok.com/@srmontanha/video/7713263686059560213",
+      "caption": "A onda - parte 02 #pov #historias #suspense #terror",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocMLI5OIACcYcAB2AAwi1hH1EfBJ17iB1AI2LA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=6599b71f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=dNoMnQmOdeZ3jQvFwVwXP%2By9Y9E%3D",
+      "author": "srmontanha",
+      "authorName": "Gustavo Henrique",
+      "authorFollowers": null,
+      "views": 1448807,
+      "likes": 256622,
+      "comments": 7273,
+      "shares": 46249,
+      "durationSec": null,
+      "postedAt": "2026-11-28T16:42:34.000Z",
+      "hashtags": [
+        "pov",
+        "historias",
+        "suspense",
+        "terror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712480687328185608",
+      "url": "https://www.tiktok.com/@dinahmoraes/video/7712480687328185608",
+      "caption": "assim seriam os filmes de terror no Brasil 😂 #filmes #terror #brasil #humor",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAXxiQAIQIJcEOADHeWIgGLEEgeSoMAeAAiLAj~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=4e0ece42&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=zrDGFSu4KblTiva8Gsx3f1yP8CI%3D",
+      "author": "dinahmoraes",
+      "authorName": "Dinah Moraes",
+      "authorFollowers": null,
+      "views": 864541,
+      "likes": 181202,
+      "comments": 327,
+      "shares": 19881,
+      "durationSec": null,
+      "postedAt": "2026-11-26T14:04:12.000Z",
+      "hashtags": [
+        "filmes",
+        "terror",
+        "brasil",
+        "humor"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711911694959774997",
+      "url": "https://www.tiktok.com/@medoobscuro/video/7711911694959774997",
+      "caption": "Agora que você ouviu essa história, ela vai te ligar. 📞 #animacao #terror #historiadeterror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oESNvDtvrwBxxadGBeFEgaDYEBARIBhIIYfmcj~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=ca7c87b3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=py%2B8kyd%2BWeFh4JWK2j1FmTKw7Yc%3D",
+      "author": "medoobscuro",
+      "authorName": "Medo Obscuro",
+      "authorFollowers": null,
+      "views": 240228,
+      "likes": 22351,
+      "comments": 506,
+      "shares": 1596,
+      "durationSec": null,
+      "postedAt": "2026-11-25T01:16:14.000Z",
+      "hashtags": [
+        "animacao",
+        "terror",
+        "historiadeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711554682837159186",
+      "url": "https://www.tiktok.com/@henriquesantz/video/7711554682837159186",
+      "caption": "A sinistra lenda da Árvore que não podia ser cortada #horror #terror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4IBDfxwEEMcQG5v7ArgFCpJIeRPAAa6ABCAdP~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=fc553f2b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=dkvjrXm001LYv%2BAng5EVMbSJPNA%3D",
+      "author": "henriquesantz",
+      "authorName": "henriquesantz",
+      "authorFollowers": null,
+      "views": 52489,
+      "likes": 10073,
+      "comments": 134,
+      "shares": 577,
+      "durationSec": null,
+      "postedAt": "2026-11-24T02:10:59.000Z",
+      "hashtags": [
+        "horror",
+        "terror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713379974245256469",
+      "url": "https://www.tiktok.com/@entre.sombras.y.promesas/video/7713379974245256469",
+      "caption": "El Precio de la Confianza · Parte 1 Lo menospreció por su humilde taller… hasta que encontró lo que los mejores mecánicos no habían visto. 🔧👀 #ElPrecioDeLaConfianza #NovelasCortas #HistoriasDeSuspenso #Misterio #Parte1",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/osDUI0SFAsxrAIUwWAQAYILfEmDW4te2EfASGA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=6bcddceb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=wilwGU4tkjNKG%2Bs21oG%2FkVxEC6E%3D",
+      "author": "entre.sombras.y.promesas",
+      "authorName": "Entre Sombras y Promesas",
+      "authorFollowers": null,
+      "views": 2235962,
+      "likes": 117043,
+      "comments": 2678,
+      "shares": 719,
+      "durationSec": null,
+      "postedAt": "2026-11-29T00:20:48.000Z",
+      "hashtags": [
+        "elpreciodelaconfianza",
+        "novelascortas",
+        "historiasdesuspenso",
+        "misterio",
+        "parte1"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713565761586957589",
+      "url": "https://www.tiktok.com/@arquivo.oculto.of/video/7713565761586957589",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4eRpDEoTyJzUMc0Evb8FRgIDfAFFBCKPBCrBI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=9e990e17&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=nmWieoIw2NRlio7HvDfyPH3s9yk%3D",
+      "author": "arquivo.oculto.of",
+      "authorName": "Arquivo oculto oficial",
+      "authorFollowers": null,
+      "views": 1264570,
+      "likes": 103920,
+      "comments": 1004,
+      "shares": 4514,
+      "durationSec": null,
+      "postedAt": "2026-11-29T12:14:45.000Z",
+      "hashtags": [],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713590210663107862",
+      "url": "https://www.tiktok.com/@archivo.jason/video/7713590210663107862",
+      "caption": "70.000 $ gratis en GTA 6… pero NO subas arriba 😨🕯️ #gta6 #gtavi #secretosgta6 #dinerogta6 #misteriosgta6",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUEvpzEgkEAFoECLAPRGmDffA1DYFCAIlAXrEM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=037841f6&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=%2B0lX2jKJUaITBGzD%2BBfvw4BJldQ%3D",
+      "author": "archivo.jason",
+      "authorName": "ArchivoJason | Guías GTA VI",
+      "authorFollowers": null,
+      "views": 889327,
+      "likes": 83009,
+      "comments": 158,
+      "shares": 18281,
+      "durationSec": null,
+      "postedAt": "2026-11-29T13:49:41.000Z",
+      "hashtags": [
+        "gta6",
+        "gtavi",
+        "secretosgta6",
+        "dinerogta6",
+        "misteriosgta6"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713710894827441429",
+      "url": "https://www.tiktok.com/@minehistorias3/video/7713710894827441429",
+      "caption": "En esta aldea vive un viajero que nos ayuda y protege a todos de los zombies… #historias #Minecraft #misterio",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4fjQIfFk8cM0f1MGJC2QXzmACFzDWASGyD48E~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=37ae20e3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=ceaBz7mBs4LLC9pY1RPae8%2B3bks%3D",
+      "author": "minehistorias3",
+      "authorName": "Minehistorias",
+      "authorFollowers": null,
+      "views": 191285,
+      "likes": 67649,
+      "comments": 322,
+      "shares": 7780,
+      "durationSec": null,
+      "postedAt": "2026-11-29T21:38:03.000Z",
+      "hashtags": [
+        "historias",
+        "minecraft",
+        "misterio"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712232789860437269",
+      "url": "https://www.tiktok.com/@l_explicaofcc/video/7712232789860437269",
+      "caption": "OLHOS CASTANHOS! #curiosidades #misterio",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oU1CAlWfAHzrFBAeErthVWyDgEMCcaAsH8BIIA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=40649feb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=9smhyOfpMVOOcJ8GCBCJlqUjkpI%3D",
+      "author": "l_explicaofcc",
+      "authorName": "DETETIVE L",
+      "authorFollowers": null,
+      "views": 606549,
+      "likes": 180652,
+      "comments": 6772,
+      "shares": 15165,
+      "durationSec": null,
+      "postedAt": "2026-11-25T22:02:09.000Z",
+      "hashtags": [
+        "curiosidades",
+        "misterio"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712587716315172104",
+      "url": "https://www.tiktok.com/@curiosidades___secretas/video/7712587716315172104",
+      "caption": "O peixe que morreu cercado de comida 🐟 #Curiosidades #Reflexão",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oImvnAsZAAZwIYdciIYAv6anBlEAxAV1riAAi~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=b49490c1&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=jZyXtnhJIyd3z93DZ2Od8TCFEdQ%3D",
+      "author": "curiosidades___secretas",
+      "authorName": "CuriosidadesSecretas",
+      "authorFollowers": null,
+      "views": 755180,
+      "likes": 100710,
+      "comments": 474,
+      "shares": 12274,
+      "durationSec": null,
+      "postedAt": "2026-11-26T20:59:33.000Z",
+      "hashtags": [
+        "curiosidades",
+        "reflexão"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712110899451972872",
+      "url": "https://www.tiktok.com/@manualdoinseto/video/7712110899451972872",
+      "caption": "Como construir um abacaxi #🍍 #curiosidades #natureza #abacaxi",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/os7owAMAEIcyiBHBm8DEBIXGXYPvazrCVAi7b~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=d2b19d22&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=CVEdyTELBach%2Fl9MyxRfM6Qxc3U%3D",
+      "author": "manualdoinseto",
+      "authorName": "Manual da Natureza",
+      "authorFollowers": null,
+      "views": 610756,
+      "likes": 84290,
+      "comments": 453,
+      "shares": 3777,
+      "durationSec": null,
+      "postedAt": "2026-11-25T14:09:11.000Z",
+      "hashtags": [
+        "curiosidades",
+        "natureza",
+        "abacaxi"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712602271355391253",
+      "url": "https://www.tiktok.com/@universo.life/video/7712602271355391253",
+      "caption": "Cavalos-marinhos não são da Terra? #curiosidades #aprender #animal #cavalo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okFruASrCASzBevAEnIKARqCU9IfI4oAEHhgED~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=b270ccc9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796094000&x-signature=EWDncH1FR0F3GCcwuxZroY7fDFo%3D",
+      "author": "universo.life",
+      "authorName": "Escape From Reality",
+      "authorFollowers": null,
+      "views": 231312,
+      "likes": 57097,
+      "comments": 262,
+      "shares": 2505,
+      "durationSec": null,
+      "postedAt": "2026-11-26T21:56:02.000Z",
+      "hashtags": [
+        "curiosidades",
+        "aprender",
+        "animal",
+        "cavalo"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
