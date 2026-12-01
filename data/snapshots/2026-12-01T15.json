@@ -1,0 +1,903 @@
+{
+  "collectedAt": "2026-12-01T15:32:22.230Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 35,
+  "estimatedUsd": 0.0088,
+  "keywords": [
+    "narracao",
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "narracao",
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 20
+    }
+  },
+  "items": [
+    {
+      "id": "7706983670208400653",
+      "url": "https://www.tiktok.com/@foll...girl7/video/7706983670208400653",
+      "caption": "#😘",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oANED9wSVIAL4VJKJltP0fA6hgEeTBDrqEgRLF~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=1b560c70&x-expires=1796223600&x-signature=jZDqvljgAkbB2GshF%2Fn2T0PFWtQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "foll...girl7",
+      "authorName": "pyari___girl91",
+      "authorFollowers": null,
+      "views": 5939396,
+      "likes": 266113,
+      "comments": 5799,
+      "shares": 82555,
+      "durationSec": null,
+      "postedAt": "2026-11-11T18:33:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714280437673135373",
+      "url": "https://www.tiktok.com/@filmyora/video/7714280437673135373",
+      "caption": "Hollywood edits Action Scene  Emotional Short  Trending USA TikTok  For You FYP",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/o4I8nTQAqlALwITQofj7SHe3e9GKICcgUCrWTd~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=fd63b390&x-expires=1796223600&x-signature=PJwfDV%2FNCJTrllL3BqRhRr%2Bov7Q%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "filmyora",
+      "authorName": "Filmyora",
+      "authorFollowers": null,
+      "views": 61061,
+      "likes": 2561,
+      "comments": 21,
+      "shares": 40,
+      "durationSec": null,
+      "postedAt": "2026-12-01T10:28:50.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706291094740372758",
+      "url": "https://www.tiktok.com/@gnc7l/video/7706291094740372758",
+      "caption": "ariana's new haircut >>> || #gnc7l #arianagrande #arianagrandeedit #edit  fx - brian oc - vasoric",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQEAyVCErFHAjAre5nIADLIL3PGLY5AliefTuI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=c8d4d8bc&x-expires=1796223600&x-signature=nMSGp%2Fb%2BEptnnUoT0xBbIKKxfP4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "gnc7l",
+      "authorName": "GNC7L",
+      "authorFollowers": null,
+      "views": 2170661,
+      "likes": 284860,
+      "comments": 1679,
+      "shares": 7119,
+      "durationSec": null,
+      "postedAt": "2026-11-09T21:45:23.000Z",
+      "hashtags": [
+        "gnc7l",
+        "arianagrande",
+        "arianagrandeedit",
+        "edit"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7710261508617358605",
+      "url": "https://www.tiktok.com/@leon.111219/video/7710261508617358605",
+      "caption": "#leon #asmrnature #foodtiktok #cookingnature #uotdoorcooking",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oYAJfADAaWsDgFRdrXloTGSEgITABruQfgjFEl~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=ed1e0bc7&x-expires=1796223600&x-signature=Y%2FY0LBnkY1lZ9rnwJcSSGPfTLqg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "leon.111219",
+      "authorName": "LEON",
+      "authorFollowers": null,
+      "views": 107782,
+      "likes": 9099,
+      "comments": 79,
+      "shares": 856,
+      "durationSec": null,
+      "postedAt": "2026-11-20T14:32:44.000Z",
+      "hashtags": [
+        "leon",
+        "asmrnature",
+        "foodtiktok",
+        "cookingnature",
+        "uotdoorcooking"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7688479918841171221",
+      "url": "https://www.tiktok.com/@marciowcampos/video/7688479918841171221",
+      "caption": "Nevou cancelado❌",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocMJeQKUlkqA6OP7tgEQFFyRGGeDWAeQ4QfFiX~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=8a864a8c&x-expires=1796223600&x-signature=ElcqE7AvhpWtcIzG8ovHx09yvQk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "marciowcampos",
+      "authorName": "Márcio Campos",
+      "authorFollowers": null,
+      "views": 47338438,
+      "likes": 1594799,
+      "comments": 6436,
+      "shares": 34255,
+      "durationSec": null,
+      "postedAt": "2026-09-22T21:49:01.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713840744313670943",
+      "url": "https://www.tiktok.com/@catstree546/video/7713840744313670943",
+      "caption": "meoww meow funny cartoon for kids #catsoftiktok #catvideo #dudidudidamdam #cartoon #catlover",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oo4IVQE6AAFXEYzORFfsRrDB7tDYUEEhVevBBN~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=45e7eda5&x-expires=1796223600&x-signature=U2E4jHUpOyF6z5GLZLR%2F9NZuss4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "catstree546",
+      "authorName": "Catstree",
+      "authorFollowers": null,
+      "views": 3051,
+      "likes": 205,
+      "comments": 8,
+      "shares": 11,
+      "durationSec": null,
+      "postedAt": "2026-12-01T13:00:00.000Z",
+      "hashtags": [
+        "catsoftiktok",
+        "catvideo",
+        "dudidudidamdam",
+        "cartoon",
+        "catlover"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7694801957566958881",
+      "url": "https://www.tiktok.com/@sara.iqball/video/7694801957566958881",
+      "caption": "Wow 🫪#fyp #diy #egg #resinepoxy #hacks",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o4QnTEWXqD9eSMTiADBQWB8yFI2QmQfRREHvYS~tplv-tiktokx-origin.webp?dr=1370&refresh_token=bdf223e1&x-expires=1796223600&x-signature=LV1A2k1YJ49PR7ahxiaqVjMsRfo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&item=7694801957566958881&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "sara.iqball",
+      "authorName": "✨Sara ✨",
+      "authorFollowers": null,
+      "views": 107555763,
+      "likes": 2432661,
+      "comments": 16655,
+      "shares": 103621,
+      "durationSec": null,
+      "postedAt": "2026-10-09T22:41:40.000Z",
+      "hashtags": [
+        "fyp",
+        "diy",
+        "egg",
+        "resinepoxy",
+        "hacks"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7691731723146611982",
+      "url": "https://www.tiktok.com/@megaamerican/video/7691731723146611982",
+      "caption": "behind the scenes",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oQzQWpIbDDhvjS3eRmF9gSQERAwpG9JfEABq6o~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=0655d68c&x-expires=1796223600&x-signature=kKptB1rb3tbFa3jxIASyAzOMrik%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "megaamerican",
+      "authorName": "mega",
+      "authorFollowers": null,
+      "views": 89024943,
+      "likes": 8562706,
+      "comments": 53756,
+      "shares": 181312,
+      "durationSec": null,
+      "postedAt": "2026-10-01T16:08:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714327780606889247",
+      "url": "https://www.tiktok.com/@fruitlrfeye/video/7714327780606889247",
+      "caption": "##Best edits FUNnY FuNnY Comedy Trending USA TikTok For You FYP",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/osMEgzeEEJsEVQDBOOhDfEDRwsAFCOsAUPCrI0~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=5e1120aa&x-expires=1796223600&x-signature=v3RPvyHdkkyDdvZMdjs9ST1ZIqk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "fruitlrfeye",
+      "authorName": "My Contact Wheeler 🤫",
+      "authorFollowers": null,
+      "views": 21030,
+      "likes": 1367,
+      "comments": 29,
+      "shares": 21,
+      "durationSec": null,
+      "postedAt": "2026-12-01T13:31:53.000Z",
+      "hashtags": [
+        "best"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709892823985818893",
+      "url": "https://www.tiktok.com/@itsdaisys.video/video/7709892823985818893",
+      "caption": "EP69:Cutie Daisy-Where are you taking me?#baby #familyfun #Love #shortdrama #xovoxai",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/owDfAkH2QElfZIEOrfjCIapHkq6OwATZAaAAFV~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=430a6100&x-expires=1796223600&x-signature=o%2FqZdORjtoYPtXU%2FMB4NihN4MEY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "itsdaisys.video",
+      "authorName": "itsdaisys.video",
+      "authorFollowers": null,
+      "views": 19070393,
+      "likes": 1035068,
+      "comments": 9408,
+      "shares": 19076,
+      "durationSec": null,
+      "postedAt": "2026-11-19T14:42:01.000Z",
+      "hashtags": [
+        "baby",
+        "familyfun",
+        "love",
+        "shortdrama",
+        "xovoxai"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711754512389770510",
+      "url": "https://www.tiktok.com/@kevin.farrier/video/7711754512389770510",
+      "caption": "A very large stick… #farrier #horse #horseshoe #horsecare #hoofcare",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/os8FfFQiuoRQFIoI2BirAq8BgcSI5DBBfaBEO7~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=c4b55d36&x-expires=1796223600&x-signature=5uuhusE%2FF0SqhkhJnCtpbgkRyno%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "kevin.farrier",
+      "authorName": "Kevin Farrier",
+      "authorFollowers": null,
+      "views": 10917024,
+      "likes": 281995,
+      "comments": 6807,
+      "shares": 255046,
+      "durationSec": null,
+      "postedAt": "2026-11-24T15:07:03.000Z",
+      "hashtags": [
+        "farrier",
+        "horse",
+        "horseshoe",
+        "horsecare",
+        "hoofcare"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7710194873520966926",
+      "url": "https://www.tiktok.com/@tftk007/video/7710194873520966926",
+      "caption": "#cookingforest#outdoorcooking #cooking #Recipe #beef  #survivor#cookingasmr #leon#outdoorcooking #cookingnature",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/osCVT3EwJUAi2iAHA9Im4gfxA6BxBBAIBAW1BA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=30c014ce&x-expires=1796223600&x-signature=cL6jKpBAU%2Bf96JIiPgcCgTz1G8o%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "tftk007",
+      "authorName": "Shanye",
+      "authorFollowers": null,
+      "views": 421062,
+      "likes": 38673,
+      "comments": 463,
+      "shares": 2527,
+      "durationSec": null,
+      "postedAt": "2026-11-20T10:14:10.000Z",
+      "hashtags": [
+        "cookingforest",
+        "outdoorcooking",
+        "cooking",
+        "recipe",
+        "beef",
+        "survivor",
+        "cookingasmr",
+        "leon",
+        "cookingnature"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7697649472582569229",
+      "url": "https://www.tiktok.com/@miss.bella7900/video/7697649472582569229",
+      "caption": "#OOTD #ootdfashion #ootdinspo #views #viewsproblem😭",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/o4ELAihpOFDA6IxAEVEDe3fpIA8UAbMPHkTfDj~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=b028207c&x-expires=1796223600&x-signature=2hPAg7QzvQqJqcvM3ghohdqz6D8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "miss.bella7900",
+      "authorName": "Miss Bella",
+      "authorFollowers": null,
+      "views": 673525,
+      "likes": 21892,
+      "comments": 327,
+      "shares": 204,
+      "durationSec": null,
+      "postedAt": "2026-10-17T14:51:52.000Z",
+      "hashtags": [
+        "ootd",
+        "ootdfashion",
+        "ootdinspo",
+        "views",
+        "viewsproblem"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7710892585656618272",
+      "url": "https://www.tiktok.com/@orangediary6/video/7710892585656618272",
+      "caption": "chihuahua dog show(no involved real animals) #instantkarma #magicbeans #aianimation #dogprank #funnydog #funnyanimals #chihuahua",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o4ClnxIERIwAAmSfnYEBmfDrlkqFEDIpBQhUmA~tplv-tiktokx-origin.webp?dr=1370&refresh_token=b6c6d129&x-expires=1796223600&x-signature=VliiYrqHFyD%2BvpCd7BTYdLmFwbM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover&item=7710892585656618272",
+      "author": "orangediary6",
+      "authorName": "Chihuahua🐶",
+      "authorFollowers": null,
+      "views": 1558511,
+      "likes": 157087,
+      "comments": 656,
+      "shares": 4086,
+      "durationSec": null,
+      "postedAt": "2026-11-22T07:21:40.000Z",
+      "hashtags": [
+        "instantkarma",
+        "magicbeans",
+        "aianimation",
+        "dogprank",
+        "funnydog",
+        "funnyanimals",
+        "chihuahua"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712147267322514696",
+      "url": "https://www.tiktok.com/@superdicas47/video/7712147267322514696",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMzBozryCDRjifgEiwAQBIIBHghUBDGBTufrS6~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=fec0b427&x-expires=1796223600&x-signature=gmn4FZCF4cff4VyOyKj0g%2Bs2kEE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "superdicas47",
+      "authorName": "SuperDicas",
+      "authorFollowers": null,
+      "views": 46353960,
+      "likes": 787439,
+      "comments": 6698,
+      "shares": 13112,
+      "durationSec": null,
+      "postedAt": "2026-11-25T16:30:20.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713355163569884434",
+      "url": "https://www.tiktok.com/@espnbrasil/video/7713355163569884434",
+      "caption": "O PALMEIRAS FEZ HISTÓRIA EM MONTEVIDÉU!!! 🏆🏆🏆🏆 O Verdão venceu o Estudiantes na decisão da Libertadores com gol de Ramón Sosa e o nosso @rogeriovaughan narrou com maestria o fim de jogo no Estádio Centenário! #LibertadoresNaESPN #Palmeiras #SidecastESPN #FutebolNaESPN",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oU4EDFTodIAq9AreuWV8LeAneAI5PEGAWEFrAL~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=eedc4799&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=JYyX%2FvB3CtMcOZ%2BHFOIsyTcKqCM%3D",
+      "author": "espnbrasil",
+      "authorName": "ESPN Brasil",
+      "authorFollowers": null,
+      "views": 255454,
+      "likes": 47390,
+      "comments": 747,
+      "shares": 1552,
+      "durationSec": null,
+      "postedAt": "2026-11-28T22:37:42.000Z",
+      "hashtags": [
+        "libertadoresnaespn",
+        "palmeiras",
+        "sidecastespn",
+        "futebolnaespn"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713277069383257362",
+      "url": "https://www.tiktok.com/@nrcarlosandrade/video/7713277069383257362",
+      "caption": "Tem coisas que não cabem no peito e viram emoção 🏆🔥 Narração do título mundial do Fluxo 🔥 @Cabelo Gamer @Free Fire Esports BR - #FFWSBR",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8sLQeuEIHDfFNZRIRmLaGAgDGLNGweWkAyGfI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=534f514d&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=gZirWVUOPUYFN1OroPmKavCo0Hs%3D",
+      "author": "nrcarlosandrade",
+      "authorName": "Carlos Andrade",
+      "authorFollowers": null,
+      "views": 285087,
+      "likes": 37530,
+      "comments": 630,
+      "shares": 1618,
+      "durationSec": null,
+      "postedAt": "2026-11-28T17:34:34.000Z",
+      "hashtags": [
+        "ffwsbr"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713980097623002375",
+      "url": "https://www.tiktok.com/@palmeiras/video/7713980097623002375",
+      "caption": "Uma narração épica do Rogério Vaughan para eternizar o tetra! 🎙️🏆 #Améric4Verde",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/osGN5qgDfAEMheAaABVrF3CJjiBciCAOBYAIk1~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=e91fc4e6&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=kriRu4Oy9TZeDXFYEy4aLKtOiXU%3D",
+      "author": "palmeiras",
+      "authorName": "SE Palmeiras",
+      "authorFollowers": null,
+      "views": 96324,
+      "likes": 33411,
+      "comments": 243,
+      "shares": 642,
+      "durationSec": null,
+      "postedAt": "2026-11-30T15:02:37.000Z",
+      "hashtags": [
+        "améric4verde"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713935170843299093",
+      "url": "https://www.tiktok.com/@sep.njr_/video/7713935170843299093",
+      "caption": "1 gol, 3 narrações, Ramon Sosa libertadores 2026. 🇮🇹🔥  #palmeiras #ramonsosa #libertadores #narracion",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo1AOCNgWBqErAiI2ATIKy0AAhCuwOfALOZBiL~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=a842c6f4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=kWXhofLs4i83blxkqEGprVWoVlg%3D",
+      "author": "sep.njr_",
+      "authorName": "sep.njr_ 🇮🇹",
+      "authorFollowers": null,
+      "views": 91284,
+      "likes": 31287,
+      "comments": 276,
+      "shares": 646,
+      "durationSec": null,
+      "postedAt": "2026-11-30T12:33:33.000Z",
+      "hashtags": [
+        "palmeiras",
+        "ramonsosa",
+        "libertadores",
+        "narracion"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713255610195840263",
+      "url": "https://www.tiktok.com/@frutiverso_00/video/7713255610195840263",
+      "caption": "💔🍋UMA FAMÍLIA DESTRUÍDA POR PRECONCEITO! Ana tomou uma decisão difícil depois de descobrir a maneira como Lucas tratava a própria filha. Mas será que essa história vai terminar assim? Enquanto uma mãe luta para proteger suas filhas, uma escolha inesperada pode mudar tudo! 😢 E você, de que lado está nessa história? ❤️ Comente sua opinião e não perca a próxima parte! #ia #SucoDeUva #NovelaDeFrutas #Historia3D #FRUTASIA",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocXrXABsKAtuGbxAQ1AfAGfJwhV8QOHAReeAIM~tplv-tiktokx-origin.image?bas=android_sc_bas_bp&biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=b0ec437c&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796223600&x-signature=mp69fytuSOZ7SyxEhJjms4LWpWA%3D",
+      "author": "frutiverso_00",
+      "authorName": "Frutiverso🍓✨",
+      "authorFollowers": null,
+      "views": 436032,
+      "likes": 44521,
+      "comments": 493,
+      "shares": 423,
+      "durationSec": null,
+      "postedAt": "2026-11-28T16:12:43.000Z",
+      "hashtags": [
+        "ia",
+        "sucodeuva",
+        "noveladefrutas",
+        "historia3d",
+        "frutasia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712214662288264455",
+      "url": "https://www.tiktok.com/@toonverseia_x/video/7712214662288264455",
+      "caption": "ELA ENCONTROU ALGUÉM IDÊNTICA A ELA! #EntretenimentoEmDobro #ia #fyp #foryou #viral",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIt7WDQ8aADXAgAfIeAIEIcT24FrjEwEyAqOfA~tplv-tiktokx-origin.image?bas=android_sc_bas_bp&biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=692c73e3&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796223600&x-signature=ZGtXwZWFt2neWspJC5lIhBYIxPc%3D",
+      "author": "toonverseia_x",
+      "authorName": "ToonVerseIA",
+      "authorFollowers": null,
+      "views": 293040,
+      "likes": 21317,
+      "comments": 232,
+      "shares": 305,
+      "durationSec": null,
+      "postedAt": "2026-11-25T20:51:52.000Z",
+      "hashtags": [
+        "entretenimentoemdobro",
+        "ia",
+        "fyp",
+        "foryou",
+        "viral"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713354379553688839",
+      "url": "https://www.tiktok.com/@storytoonac/video/7713354379553688839",
+      "caption": "OS CABRA DA PESTE - 02  #frutas #videosvirais #viral #inteligenciaartificial #ia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okUCmAihCEBY13AAtDAwfIi11LItISQAOAuaVB~tplv-tiktokx-origin.image?bas=android_sc_bas_bp&biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=fe83375d&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796223600&x-signature=Crk0P8xkJEjiwHDMV6hCNw8Rd4U%3D",
+      "author": "storytoonac",
+      "authorName": "StoryToonAc",
+      "authorFollowers": null,
+      "views": 221486,
+      "likes": 9570,
+      "comments": 68,
+      "shares": 107,
+      "durationSec": null,
+      "postedAt": "2026-11-28T22:34:36.000Z",
+      "hashtags": [
+        "frutas",
+        "videosvirais",
+        "viral",
+        "inteligenciaartificial",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713723331953888532",
+      "url": "https://www.tiktok.com/@damares.stories/video/7713723331953888532",
+      "caption": "#frutas #historiadefrutas #inteligenciaartificial #ia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8A5Ei7yhwYaBpBAmlZaM7EAAXKyAZCvAIivm~tplv-tiktokx-origin.image?bas=android_sc_bas_bp&biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=b35ca99e&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796223600&x-signature=THrJ4H30OWS0jDXXxpI2NhBHiW4%3D",
+      "author": "damares.stories",
+      "authorName": "Damares Stories",
+      "authorFollowers": null,
+      "views": 86899,
+      "likes": 9012,
+      "comments": 49,
+      "shares": 126,
+      "durationSec": null,
+      "postedAt": "2026-11-29T22:26:25.000Z",
+      "hashtags": [
+        "frutas",
+        "historiadefrutas",
+        "inteligenciaartificial",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713638329954176262",
+      "url": "https://www.tiktok.com/@gusareceitas/video/7713638329954176262",
+      "caption": "Panelão Gigante de Caranguejo ao Leite de Coco e Azeite de Dendê! Hoje, Boquenilce prepara um verdadeiro banquete nordestino: um panelão gigante de caranguejo ao leite de coco, com azeite de dendê, alho, cebola, pimentões e temperos frescos. É comida suficiente para aproximadamente 20 pessoas! Em uma cozinha rústica no Recôncavo Baiano, o delicioso ensopado de caranguejo é preparado no fogão a lenha, inspirado nos sabores tradicionais da culinária baiana. Acompanhe cada etapa do preparo e aproveite os sons satisfatórios do ASMR culinário: o alho sendo esmagado, os cortes das cebolas e dos legumes, a lenha estalando, o caldo borbulhando e as patolas de caranguejo sendo quebradas. Uma receita irresistível para quem gosta de frutos do mar, moqueca, caranguejo cozido, comida nordestina e receitas tradicionais da roça! Ingredientes: 30 caranguejos grandes, previamente abatidos e limpos 20 dentes grandes de alho 6 cebolas roxas grandes 10 tomates maduros 6 pimentões coloridos 8 limões 3 maços de coentro fresco 3 litros de leite de coco 300 ml de azeite de dendê Água, sal e pimenta a gosto Modo de preparo: Limpe cuidadosamente os caranguejos. Esmague e pique o alho, corte as cebolas, os tomates e os pimentões. Pique o coentro fresco e esprema os limões. Aqueça o azeite de dendê em uma panela grande e refogue o alho e as cebolas. Acrescente os tomates e os pimentões, misturando bem. Adicione os caranguejos, o leite de coco, o suco de limão, a água e os temperos. Deixe cozinhar até que os caranguejos estejam completamente cozidos e o caldo esteja saboroso. Finalize com bastante coentro fresco e sirva quente. Fonte: Receita autoral inspirada no tradicional ensopado de caranguejo ao leite de coco da culinária baiana. Aviso: Este vídeo foi produzido com inteligência artificial e tem como principal objetivo o entretenimento. As cenas podem apresentar exageros de tamanho, quantidade, inconsistências visuais e adaptações culinárias. A receita é uma sugestão de preparo inspirada no vídeo, e não um tutorial culinário profissional. E você, quantos caranguejos conseguiria comer desse panelão? 😋🦀 Me conta nos comentários de onde você é e qual receita gigante gostaria de ver a Boquenilce preparar no próximo vídeo! #boquenilce #receitasimples #Caranguejo #ComidaBaiana #ASMRComida",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8hOXpyAYxlA8BAtAAYmhIi9naiMMYwAEWpAv~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=e7d72d92&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=2l1JjhNM8iqui%2FMiO0MypfqYAeA%3D",
+      "author": "gusareceitas",
+      "authorName": "GusanovelasPlus",
+      "authorFollowers": null,
+      "views": 800280,
+      "likes": 78936,
+      "comments": 660,
+      "shares": 4666,
+      "durationSec": null,
+      "postedAt": "2026-11-29T16:59:21.000Z",
+      "hashtags": [
+        "boquenilce",
+        "receitasimples",
+        "caranguejo",
+        "comidabaiana",
+        "asmrcomida"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713805478320459016",
+      "url": "https://www.tiktok.com/@saheebrajendran/video/7713805478320459016",
+      "caption": "¡Por fin llegó la actualización más esperada de WhatsApp! 🔥 Si todo el mundo busca cómo hacer stickers de WhatsApp con audio y pregunta cómo compartir stickers con sonido en WhatsApp, hoy te traigo el secreto definitivo usando inteligencia artificial 🤖✨. Ya no tienes que pedirlos en los comentarios ni esperar a que te los envíen; descubre la forma más viral de conseguir los mejores stickers de audio y los stickers de audio de Eden Muñoz más épicos del momento 🎶🏜️. Con nuestra herramienta de IA, puedes generar tus propios memes personalizados al instante para usarlos en todos tus grupos 💬🚀. Si aún no tienes activada la función o buscas cómo conseguir los stickers de audio de Eden Muñoz y los famosos stickers de audio de Itati, este video es justo para ti 😂🔊. Es la solución perfecta para aprender cómo hacer stickers en WhatsApp y cómo obtener stickers de WhatsApp sin límites, para tener los mejores stickers de Eden Muñoz en WhatsApp y cada sticker de Eden Muñoz listo para enviar 📲💥. ¿Quieres saber cómo enviar stickers en WhatsApp con sonido real o buscas la descarga definitiva de stickers para WhatsApp? 🌟 Aquí tienes todo lo que necesitas para dominar esta tendencia, desde los stickers de Eden Muñoz para WhatsApp hasta el famoso sticker de Eden Muñoz “me gustó la vida” 🤠🎵. También podrás crear los icónicos stickers de audio de Itati, el sticker de audio original de Itati, cualquier video de sticker de audio de Itati y tus propios stickers favoritos de Itati 😭🎭. Incluso si buscas cómo descargar stickers de WhatsApp, descargar y compartir stickers en WhatsApp, la IA lo hace todo súper rápido y fácil para ti ⚡👇 cómo hacer stickers de WhatsApp con audio cómo compartir stickers con sonido en WhatsApp stickers de audio stickers de audio de Eden Muñoz stickers de Eden Muñoz en WhatsApp sticker de Eden Muñoz en WhatsApp stickers de Eden Muñoz para WhatsApp sticker de Eden Muñoz sticker de Eden Muñoz “me gustó la vida” stickers de audio de Itati WhatsApp stickers de audio de Itati sticker de audio original de Itati video de sticker de audio de Itati stickers de Itati descarga de stickers para WhatsApp cómo descargar stickers de WhatsApp cómo obtener stickers de WhatsApp cómo hacer stickers en WhatsApp cómo enviar stickers en WhatsApp Cómo descargar stickers con audio WhatsApp #CrearStickers #stickerswhatsapp  #itatilopez #capcut #capcutpioneer",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMBPw3NaAx38O9JRBRI2VAUI6I7UivGBYMEzi~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=15d52afc&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=xj68TSdNriHvZaxBmBjx55zOdQM%3D",
+      "author": "saheebrajendran",
+      "authorName": "Luna",
+      "authorFollowers": null,
+      "views": 1028150,
+      "likes": 77271,
+      "comments": 1449,
+      "shares": 12891,
+      "durationSec": null,
+      "postedAt": "2026-11-30T03:45:05.000Z",
+      "hashtags": [
+        "crearstickers",
+        "stickerswhatsapp",
+        "itatilopez",
+        "capcut",
+        "capcutpioneer"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713774988637064468",
+      "url": "https://www.tiktok.com/@matheusarkhe/video/7713774988637064468",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0mhBfzLCiLuIY1tzB1wiAgMIBImAO6XkAdibn~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=569110ba&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=DyZLRv%2Bp1pFaVmVw%2BlXEcpvwbPE%3D",
+      "author": "matheusarkhe",
+      "authorName": "matheusarkhe",
+      "authorFollowers": null,
+      "views": 553895,
+      "likes": 38416,
+      "comments": 1134,
+      "shares": 831,
+      "durationSec": null,
+      "postedAt": "2026-11-30T01:46:46.000Z",
+      "hashtags": [],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713756704378309906",
+      "url": "https://www.tiktok.com/@eldramaticoo/video/7713756704378309906",
+      "caption": "Descubrió que todos son inteligencia artificial y vinieron por él - Parte 4 😱💀🚨#parati #frutinovelas #animation #Viral #fyppppppppppppppppppppppp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocEPVIB17hMxJiAG7jABOwACKCAfAyZAmIAoim~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=da46f844&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=AK5sFGpnUo31d3cgeNiRdMxskMA%3D",
+      "author": "eldramaticoo",
+      "authorName": "El Dramatico",
+      "authorFollowers": null,
+      "views": 190998,
+      "likes": 37545,
+      "comments": 260,
+      "shares": 1460,
+      "durationSec": null,
+      "postedAt": "2026-11-30T00:35:51.000Z",
+      "hashtags": [
+        "parati",
+        "frutinovelas",
+        "animation",
+        "viral",
+        "fyppppppppppppppppppppppp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711868488071023879",
+      "url": "https://www.tiktok.com/@arquivosombrio35/video/7711868488071023879",
+      "caption": "O balão confesso que me assustou  #horror #terror #creepy #sobrenatural #historiasdeterror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQDkiyEJiYXwB2BAv4APiAXLlG5YAIkEAaBA0~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=6a28a736&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=faMopbu3JgAcQhDqfsnNKCPGBI0%3D",
+      "author": "arquivosombrio35",
+      "authorName": "Arquivo Sombrio",
+      "authorFollowers": null,
+      "views": 915441,
+      "likes": 144772,
+      "comments": 3642,
+      "shares": 24049,
+      "durationSec": null,
+      "postedAt": "2026-11-24T22:28:38.000Z",
+      "hashtags": [
+        "horror",
+        "terror",
+        "creepy",
+        "sobrenatural",
+        "historiasdeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713173311672323348",
+      "url": "https://www.tiktok.com/@hlkinhdi/video/7713173311672323348",
+      "caption": "Truyền thuyết đô thị Nhật Bản: Bà Tám Thước - Hachishakusama. Lưu ý: Nội dung và nhân vật trong video là hư cấu. #holo #nhatban #horror #kinhdi",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owAKTxgIEGDACcaFrVCaArsJeAKBREAAEkkXfs~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=893692eb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=6fcIrJXx2VCNuPQFTrexkW%2Br3WY%3D",
+      "author": "hlkinhdi",
+      "authorName": "Holo - Kinh Dị",
+      "authorFollowers": null,
+      "views": 996417,
+      "likes": 103540,
+      "comments": 794,
+      "shares": 36351,
+      "durationSec": null,
+      "postedAt": "2026-11-28T10:51:52.000Z",
+      "hashtags": [
+        "holo",
+        "nhatban",
+        "horror",
+        "kinhdi"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713716578512080148",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7713716578512080148",
+      "caption": "Se a luz do shopping apagar, não se mexe (1) Se a luz do shopping apagar, não se mexe: o Rafa e o Gui passaram a noite trancados no shopping e descobriram por quê! 🧍🌑 Assiste com fone. Essa história de terror começa com dois amigos fazendo o que todo mundo já pensou em fazer: se esconder no banheiro do terceiro piso e passar a noite trancados no shopping. Na entrada, um cartaz amarelado de desaparecido diz que o Júnior, de dezesseis anos, foi visto pela última vez ali em 1996. Às dez e meia as luzes apagam, e vem a melhor noite da vida deles, com escada rolante parada, colchão caro e um terno de mil reais. Só que do lado de cada saída de emergência tem uma plaquinha escrita à mão: às duas, três e quatro horas, a energia desliga por um minuto, então não ande no escuro. Às duas em ponto tudo apaga, e o Gui grita \"estátua!\". No meio do riso começam os estalos de plástico. Quando a luz volta, todos os manequins da loja estão virados pra eles. E mais perto. E você, ficava parado no escuro ou corria pra saída? Comenta aí 👇 #historiadeterror #terror #suspensefilme #manequim #historiasdeterror",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAAECAGHEFAh2DAgIV1Dc9I1KfoAA4rMOBxfCD~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=020ac042&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=s%2FhJgHP0SjlWW3kRIWz9q06N2Zw%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 244767,
+      "likes": 39407,
+      "comments": 221,
+      "shares": 801,
+      "durationSec": null,
+      "postedAt": "2026-11-29T22:15:00.000Z",
+      "hashtags": [
+        "historiadeterror",
+        "terror",
+        "suspensefilme",
+        "manequim",
+        "historiasdeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712114634408430868",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7712114634408430868",
+      "caption": "Se os olhos da vaca não brilharem, corre (1) A maldição da vaca branca: o compadre bateu na porta à meia-noite pedindo um favor, e o vô Aristeu aceitou! 🌾🩸 Assiste com fone. Essa história de terror começa num sítio do interior. O compadre Valdir chega suado, sem chapéu, segurando uma corda com uma vaca branca tão magra que dá pra contar as costelas. Ele atravessou o canavial de noite, e na volta entra de novo no escuro. A partir daí, as cabras do curral vão sumindo sem deixar pegada. Quando o Tiãozinho aponta a lanterna pro curral, os olhos das cabras brilham verdinhos, mas os da vaca não brilham. Uma benzedeira da vila avisa que ela só vai embora se alguém aceitar ficar com ela. E de madrugada, alguém bate no vidro da janela do menino com a voz da avó. E você, passava a vaca pra frente ou ficava com ela pra proteger sua família? Comenta aí 👇 #historiadeterror #terror #assombracao #terrorrural #lendasbrasileiras",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4fVIC9YgtheAAsNwHCIQ7W3gAFsBrAuB5DcAE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=89aa0487&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796158800&x-signature=bjl8Ps2cbVUiNQzTM%2FnH4lsy5eg%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 136449,
+      "likes": 22541,
+      "comments": 169,
+      "shares": 935,
+      "durationSec": null,
+      "postedAt": "2026-11-25T15:00:00.000Z",
+      "hashtags": [
+        "historiadeterror",
+        "terror",
+        "assombracao",
+        "terrorrural",
+        "lendasbrasileiras"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713716578512080148",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7713716578512080148",
+      "caption": "Se a luz do shopping apagar, não se mexe (1) Se a luz do shopping apagar, não se mexe: o Rafa e o Gui passaram a noite trancados no shopping e descobriram por quê! 🧍🌑 Assiste com fone. Essa história de terror começa com dois amigos fazendo o que todo mundo já pensou em fazer: se esconder no banheiro do terceiro piso e passar a noite trancados no shopping. Na entrada, um cartaz amarelado de desaparecido diz que o Júnior, de dezesseis anos, foi visto pela última vez ali em 1996. Às dez e meia as luzes apagam, e vem a melhor noite da vida deles, com escada rolante parada, colchão caro e um terno de mil reais. Só que do lado de cada saída de emergência tem uma plaquinha escrita à mão: às duas, três e quatro horas, a energia desliga por um minuto, então não ande no escuro. Às duas em ponto tudo apaga, e o Gui grita \"estátua!\". No meio do riso começam os estalos de plástico. Quando a luz volta, todos os manequins da loja estão virados pra eles. E mais perto. E você, ficava parado no escuro ou corria pra saída? Comenta aí 👇 #historiadeterror #terror #suspensefilme #manequim #historiasdeterror",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAAECAGHEFAh2DAgIV1Dc9I1KfoAA4rMOBxfCD~tplv-tiktokx-origin.image?bas=android_sc_bas_bp&biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=434c094a&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796223600&x-signature=0mqYMHx9v9btspK9HKHdkk0QNaQ%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 244770,
+      "likes": 39407,
+      "comments": 221,
+      "shares": 801,
+      "durationSec": null,
+      "postedAt": "2026-11-29T22:15:00.000Z",
+      "hashtags": [
+        "historiadeterror",
+        "terror",
+        "suspensefilme",
+        "manequim",
+        "historiasdeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713386993819880724",
+      "url": "https://www.tiktok.com/@felipebergamim/video/7713386993819880724",
+      "caption": "Assim na terra como no inferno é um found footage tão imersivo que vai parecer que você está vivendo todo aquele horror que um grupo de amigos está passando porque decidiram visitar as famosas catacumbas de Paris #horrormovie #dicadefilme #horrortok #filmedeterror #movies",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogB3bACldERdiaIE0ASxwaYiRAtABAKvoLAjJ~tplv-tiktokx-origin.image?bas=android_sc_bas_bp&biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=9a4ea1d7&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796223600&x-signature=fb4ObXjVbliWPm4AE4Eov695zUo%3D",
+      "author": "felipebergamim",
+      "authorName": "Felipe Bergamim",
+      "authorFollowers": null,
+      "views": 239485,
+      "likes": 33217,
+      "comments": 471,
+      "shares": 2906,
+      "durationSec": null,
+      "postedAt": "2026-11-29T00:41:08.000Z",
+      "hashtags": [
+        "horrormovie",
+        "dicadefilme",
+        "horrortok",
+        "filmedeterror",
+        "movies"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712589149731048722",
+      "url": "https://www.tiktok.com/@mor_tiis/video/7712589149731048722",
+      "caption": "Lobisomem contra Corpo-Seco #terror #folclore",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0gzgEJirBCon507ADBVowVCFC5IcIfRxE5fIj~tplv-tiktokx-origin.image?bas=android_sc_bas_bp&biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=691aaf69&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796223600&x-signature=kLLSO40ODyX7kKcfV3eNDTw5DU8%3D",
+      "author": "mor_tiis",
+      "authorName": "Mortis",
+      "authorFollowers": null,
+      "views": 276845,
+      "likes": 33150,
+      "comments": 775,
+      "shares": 1328,
+      "durationSec": null,
+      "postedAt": "2026-11-26T21:05:07.000Z",
+      "hashtags": [
+        "terror",
+        "folclore"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711911694959774997",
+      "url": "https://www.tiktok.com/@medoobscuro/video/7711911694959774997",
+      "caption": "Agora que você ouviu essa história, ela vai te ligar. 📞 #animacao #terror #historiadeterror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oESNvDtvrwBxxadGBeFEgaDYEBARIBhIIYfmcj~tplv-tiktokx-origin.image?bas=android_sc_bas_bp&biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=9cf491e1&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796223600&x-signature=v0I4%2BmG8Dpo6C3ROr1AuBDup5Ds%3D",
+      "author": "medoobscuro",
+      "authorName": "Medo Obscuro",
+      "authorFollowers": null,
+      "views": 243143,
+      "likes": 22477,
+      "comments": 509,
+      "shares": 1610,
+      "durationSec": null,
+      "postedAt": "2026-11-25T01:16:14.000Z",
+      "hashtags": [
+        "animacao",
+        "terror",
+        "historiadeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
