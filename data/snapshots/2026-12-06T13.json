@@ -1,0 +1,888 @@
+{
+  "collectedAt": "2026-12-06T13:08:03.075Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 35,
+  "estimatedUsd": 0.0088,
+  "keywords": [
+    "fatoscuriosos",
+    "creepypasta",
+    "historiareal",
+    "conversasfakes",
+    "narracao"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "fatoscuriosos",
+          "creepypasta",
+          "historiareal",
+          "conversasfakes",
+          "narracao"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 20
+    }
+  },
+  "items": [
+    {
+      "id": "7696938829533547790",
+      "url": "https://www.tiktok.com/@xxxggrriill6/video/7696938829533547790",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oADR7S3gIBY0JEEzSfRBEOlDBT4QQgmJAeAFFq~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_53edf548&x-expires=1796648400&x-signature=6IikFXRoeLDKwR2%2F0ggvcXn%2FOsk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "xxxggrriill6",
+      "authorName": "xxxggrriill6",
+      "authorFollowers": null,
+      "views": 1049636,
+      "likes": 43028,
+      "comments": 1489,
+      "shares": 1032,
+      "durationSec": null,
+      "postedAt": "2026-10-15T16:53:55.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711034302598876437",
+      "url": "https://www.tiktok.com/@mxteuszc/video/7711034302598876437",
+      "caption": "#frases #viral #pretoebranco",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owIRgUrAxgUSPPDDDBIGDAFgvjDBfgfyEGEUQO~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_e43ce4da&x-expires=1796648400&x-signature=GOKe5FQwyJ8o710QKerT3yph4%2BQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mxteuszc",
+      "authorName": "mtpaz",
+      "authorFollowers": null,
+      "views": 637160,
+      "likes": 153437,
+      "comments": 418,
+      "shares": 36113,
+      "durationSec": null,
+      "postedAt": "2026-11-22T16:31:28.000Z",
+      "hashtags": [
+        "frases",
+        "viral",
+        "pretoebranco"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7691823239038766356",
+      "url": "https://www.tiktok.com/@ely0zz/video/7691823239038766356",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQQZeqOEVBtiOgRRsXQAVFEBh2DItvBkqf00Ic~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_c0498b1a&x-expires=1796648400&x-signature=rKOD3KJ57gDKEMO0DZD8E1XKLb8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "ely0zz",
+      "authorName": "Y",
+      "authorFollowers": null,
+      "views": 9531065,
+      "likes": 2202256,
+      "comments": 8965,
+      "shares": 185496,
+      "durationSec": null,
+      "postedAt": "2026-10-01T22:02:48.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709426875365346578",
+      "url": "https://www.tiktok.com/@juninhoegaleguinho/video/7709426875365346578",
+      "caption": "Corrida de Jumentos com Juninho e Galeguinho #bebes #fyp #novelas #vaiprofycaramba #viral",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oITeYVADfAEPAhDYEpO9KAIAEFrjWfNACoEEDO~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_39471b67&x-expires=1796648400&x-signature=%2F5sD%2FCAQ919Glw7vIIwohQdHrQk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "juninhoegaleguinho",
+      "authorName": "Juninho e Galeguinho",
+      "authorFollowers": null,
+      "views": 9773403,
+      "likes": 583002,
+      "comments": 39908,
+      "shares": 20578,
+      "durationSec": null,
+      "postedAt": "2026-11-18T12:00:00.000Z",
+      "hashtags": [
+        "bebes",
+        "fyp",
+        "novelas",
+        "vaiprofycaramba",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715177307115179285",
+      "url": "https://www.tiktok.com/@oscar_beingoscar/video/7715177307115179285",
+      "caption": "Unboxed Oscar’s pajama party 😹 📦 #kitten #kittensoftiktok #kittycat #cat #catlover",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogOVECEPQB9A3AJ9q1aRPqIDiBxiaI06XYHwc~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_598bd556&x-expires=1796648400&x-signature=GZaiPX0fE2Z0JF6iGsRxZLabgmY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "oscar_beingoscar",
+      "authorName": "Oscar Things",
+      "authorFollowers": null,
+      "views": 189082423,
+      "likes": 19294371,
+      "comments": 142147,
+      "shares": 13261759,
+      "durationSec": null,
+      "postedAt": "2026-12-03T20:28:27.000Z",
+      "hashtags": [
+        "kitten",
+        "kittensoftiktok",
+        "kittycat",
+        "cat",
+        "catlover"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7698754260997033236",
+      "url": "https://www.tiktok.com/@zeca_cebola/video/7698754260997033236",
+      "caption": "Zeca Cebola só foi ajudar o vô… e acabou num campeonato de quebrar pedra! 🤠 | Parte 1 #foryoupage #historia #frutas #drama",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oodtXYnJanu4d7ndAA8AADuEl0G1ivAEBAxiI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_441e0b01&x-expires=1796648400&x-signature=e70IaCScyeDyAo1%2FnylIh03uV04%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "zeca_cebola",
+      "authorName": "Zeca Cebola",
+      "authorFollowers": null,
+      "views": 6599323,
+      "likes": 396482,
+      "comments": 6389,
+      "shares": 4854,
+      "durationSec": null,
+      "postedAt": "2026-10-20T15:00:00.000Z",
+      "hashtags": [
+        "foryoupage",
+        "historia",
+        "frutas",
+        "drama"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7684390650552274184",
+      "url": "https://www.tiktok.com/@maisreceitas/video/7684390650552274184",
+      "caption": "Coxinha com massa de mandioca  Ingredientes  Recheio  500g de peito de frango cozido e desfiado  Alho  Cebola  1 caldo de galinha  Colorau  Água  Creme de leite  Sal à gosto  Massa  1kg de mandioca  1 colher de margarina  Sal  Se quiser pode temperar também  Dica: não coloca muita água pra cozinha a mandioca, pra mim 10 minutos foi suficiente pra chegar no ponto, lembrando que tem que tirar a pressa da panela, não deixa sair sozinha  Pra empanar 2 ovos é farinha Panko  Modo de preparo: no vídeo  #culinaria #receita #coxinhadefrango #deliciasemdobro",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMCiAcXSgFuBsINDIVEDnMf7ImYRAfnWD4kSfj~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_76127485&x-expires=1796648400&x-signature=rOjOYubuf2cNVXnx8AKwEutmDEg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "maisreceitas",
+      "authorName": "Delismar Cardoso",
+      "authorFollowers": null,
+      "views": 2437140,
+      "likes": 274794,
+      "comments": 1764,
+      "shares": 26502,
+      "durationSec": null,
+      "postedAt": "2026-09-11T21:20:28.000Z",
+      "hashtags": [
+        "culinaria",
+        "receita",
+        "coxinhadefrango",
+        "deliciasemdobro"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712413197046713639",
+      "url": "https://www.tiktok.com/@china.girl1213/video/7712413197046713639",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/ogjnyhGZILA3Q0KHQAIYAfRANwfYeGePsIuAA3~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_c25e2547&x-expires=1796648400&x-signature=p2KJPu4aK7yFwE1fKryhwjnpmZo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover&item=7712413197046713639",
+      "author": "china.girl1213",
+      "authorName": "china.girl",
+      "authorFollowers": null,
+      "views": 1301518,
+      "likes": 39235,
+      "comments": 847,
+      "shares": 6346,
+      "durationSec": null,
+      "postedAt": "2026-11-26T09:42:19.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7688532166455610646",
+      "url": "https://www.tiktok.com/@seenbymii/video/7688532166455610646",
+      "caption": "Always 🥹",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUGOIyiBr6fCs61BJ1ZzC26I2pidRIAWJBATAw~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ad9d22e7&x-expires=1796648400&x-signature=xqkYShLzbBumG8xuwE%2B0MEaw4p8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "seenbymii",
+      "authorName": "Seen By Mii",
+      "authorFollowers": null,
+      "views": 2094890,
+      "likes": 168375,
+      "comments": 2263,
+      "shares": 32778,
+      "durationSec": null,
+      "postedAt": "2026-09-23T01:12:10.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715386766257196306",
+      "url": "https://www.tiktok.com/@bbiamarall/video/7715386766257196306",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAfORg5FlKWA86eHx4IgCLJIjDtGpA7oQgeIGG~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_fdce6c64&x-expires=1796637600&x-signature=RS71zcN7Jpu8ec%2BtrjuG72H5cfI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "bbiamarall",
+      "authorName": "Bia Amaral",
+      "authorFollowers": null,
+      "views": 1435072,
+      "likes": 244909,
+      "comments": 1155,
+      "shares": 3246,
+      "durationSec": null,
+      "postedAt": "2026-12-04T10:01:12.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715525626907593991",
+      "url": "https://www.tiktok.com/@word_cuts_of/video/7715525626907593991",
+      "caption": "Ele ficou oco pelo sonho dela… e ela trocou ele por um avelã 💔🍫 - Parte 1 #f#frutasfalantesh#historiasdefrutasn#novelinhasfrutast#traicaoparte1",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8eimebADUCI7WADflGFoWQ2JQBnGGjkhL8IY3~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_b433d4ae&x-expires=1796637600&x-signature=5d%2BW4f%2BSQ%2FDdF8GutNAAua9c%2FRc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "word_cuts_of",
+      "authorName": "word_cuts_of",
+      "authorFollowers": null,
+      "views": 1037501,
+      "likes": 82014,
+      "comments": 208,
+      "shares": 1353,
+      "durationSec": null,
+      "postedAt": "2026-12-04T19:00:04.000Z",
+      "hashtags": [
+        "f",
+        "frutasfalantesh",
+        "historiasdefrutasn",
+        "novelinhasfrutast",
+        "traicaoparte1"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715207154029907218",
+      "url": "https://www.tiktok.com/@nerd.verso/video/7715207154029907218",
+      "caption": "TEM QUE RESPEITAR DRAGON BALL NÃO TEM JEITO!!! #anime #dragonball #dragonballsuper #goku #ccxpemdobro",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osDRIPac1Iu4CxA07Aii9EXiIcBDlWAT9wf2Bc~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_d69c28e1&x-expires=1796637600&x-signature=8kh%2BZ%2BvTF6XCJ4%2BGn3NzHQDP7os%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "nerd.verso",
+      "authorName": "Nerd Verso",
+      "authorFollowers": null,
+      "views": 468505,
+      "likes": 11240,
+      "comments": 172,
+      "shares": 112,
+      "durationSec": null,
+      "postedAt": "2026-12-03T22:24:15.000Z",
+      "hashtags": [
+        "anime",
+        "dragonball",
+        "dragonballsuper",
+        "goku",
+        "ccxpemdobro"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715643238798921012",
+      "url": "https://www.tiktok.com/@euanypereira/video/7715643238798921012",
+      "caption": "🚨 Uma polêmica envolvendo Mileide Mihaile, Wesley Safadão e Thyane Dantas voltou a viralizar nas redes sociais, dividindo opiniões entre os internautas. Na ocasião, Mileide ficou indignada após o celular que havia dado ao filho, Yhudy, ser retirado dele. Ao tentar entrar em contato com o menino, a influenciadora acabou conversando com Thyane, atual esposa do cantor, e o telefonema foi gravado. Durante a discussão, Mileide cobrou explicações, enquanto Thyane encerrou a conversa dizendo: \"Deus te abençoe, Mileide\". Anos depois, o áudio voltou a repercutir na web, reacendendo o debate sobre a postura dos envolvidos na época. 👀",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEABhLD8FRVEEem1lRluABZEC8QQQcDfgr3jWE~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_453a3f68&x-expires=1796637600&x-signature=YAwL%2FKHtuVGnsFXRkq3lDmMowbQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "euanypereira",
+      "authorName": "Central do Fofoqueiro 💣",
+      "authorFollowers": null,
+      "views": 770581,
+      "likes": 65025,
+      "comments": 739,
+      "shares": 1123,
+      "durationSec": null,
+      "postedAt": "2026-12-05T02:36:32.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715585573729111303",
+      "url": "https://www.tiktok.com/@lexaoficial/video/7715585573729111303",
+      "caption": "Música nova na área FRITA ☀️🔥🥵",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo9JmAeTooG2YQQW4JX8DCA0fieagoQxjgMWIr~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_214a55a8&x-expires=1796637600&x-signature=DxT79mZ7woXVmZW%2FCTkTcAIIBEk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lexaoficial",
+      "authorName": "LexaOficial",
+      "authorFollowers": null,
+      "views": 1052695,
+      "likes": 135094,
+      "comments": 2241,
+      "shares": 4957,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:52:53.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715448320667208966",
+      "url": "https://www.tiktok.com/@.mhahh/video/7715448320667208966",
+      "caption": "#fyp #foryou #chicomoedas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oc5AvIx3vUTuABixi3SILS3LYEBaBXHM2pg6z~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_b6df5e75&x-expires=1796637600&x-signature=I%2FtuaRBGgTTwRCfMphv4Da%2F%2F8wM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": ".mhahh",
+      "authorName": "mariah",
+      "authorFollowers": null,
+      "views": 1393119,
+      "likes": 436687,
+      "comments": 2578,
+      "shares": 76022,
+      "durationSec": null,
+      "postedAt": "2026-12-04T14:00:04.000Z",
+      "hashtags": [
+        "fyp",
+        "foryou",
+        "chicomoedas"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714068699077938452",
+      "url": "https://www.tiktok.com/@fatos_curiosos93/video/7714068699077938452",
+      "caption": "se for parar para pensar, nós surgimos recentemente comparado a TODA a história do mundo…….                       #foryoupage #fyp #fatoscuriosos #historia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okQVbWTIcCe9fAjnpSQAgFEDCwDASGJpAf2hV4~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=fe69a750&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=QOhsj0JHs6PX%2BbLSNRP5r67zMv0%3D",
+      "author": "fatos_curiosos93",
+      "authorName": "A Forasteira Medieval🗡️",
+      "authorFollowers": null,
+      "views": 416865,
+      "likes": 97042,
+      "comments": 1133,
+      "shares": 1708,
+      "durationSec": null,
+      "postedAt": "2026-11-30T20:46:32.000Z",
+      "hashtags": [
+        "foryoupage",
+        "fyp",
+        "fatoscuriosos",
+        "historia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714247876498541825",
+      "url": "https://www.tiktok.com/@fatos_curiosos93/video/7714247876498541825",
+      "caption": "Quase que nós não existimos!                                                          #foryoupage #fyp #fatoscuriosos #historia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogg01AI3EDBQw0AyIy0CARSOUqi5IhqiOEwlfq~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=626f895b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=j8wXqdV2VtEnfNhKx%2BYHLHm4gSs%3D",
+      "author": "fatos_curiosos93",
+      "authorName": "A Forasteira Medieval🗡️",
+      "authorFollowers": null,
+      "views": 229538,
+      "likes": 47555,
+      "comments": 800,
+      "shares": 1602,
+      "durationSec": null,
+      "postedAt": "2026-12-01T08:21:47.000Z",
+      "hashtags": [
+        "foryoupage",
+        "fyp",
+        "fatoscuriosos",
+        "historia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713784601164008724",
+      "url": "https://www.tiktok.com/@fatos_curiosos93/video/7713784601164008724",
+      "caption": "bizarro…                                   #foryoupage #fyp #historia #fatoscuriosos",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8IZjWitGwsIIv2fDAQd95seF6mAkLIGBD4Ceb~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=0f71e1e0&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=x4zl%2F5K3j7ZLMGwbR78qMWnOXB8%3D",
+      "author": "fatos_curiosos93",
+      "authorName": "A Forasteira Medieval🗡️",
+      "authorFollowers": null,
+      "views": 171944,
+      "likes": 32841,
+      "comments": 1017,
+      "shares": 3720,
+      "durationSec": null,
+      "postedAt": "2026-11-30T02:24:05.000Z",
+      "hashtags": [
+        "foryoupage",
+        "fyp",
+        "historia",
+        "fatoscuriosos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713788153982684422",
+      "url": "https://www.tiktok.com/@coisasaleatorias461/video/7713788153982684422",
+      "caption": "sabiam ?? #fatosdesconhecidos #fatos #fatoscuriosos #fatosreais #milionario",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooTbB9BbXMY7AHwYgIvBXl7gwwV4IA1iEiazG~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=68844642&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=RJVgEIMN7siC3UCoxUywDAoU2pg%3D",
+      "author": "coisasaleatorias461",
+      "authorName": "coisas aleatórias",
+      "authorFollowers": null,
+      "views": 433281,
+      "likes": 24736,
+      "comments": 424,
+      "shares": 3601,
+      "durationSec": null,
+      "postedAt": "2026-11-30T02:37:48.000Z",
+      "hashtags": [
+        "fatosdesconhecidos",
+        "fatos",
+        "fatoscuriosos",
+        "fatosreais",
+        "milionario"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714369175996681486",
+      "url": "https://www.tiktok.com/@amasecar/video/7714369175996681486",
+      "caption": "“No, I’m not alone” #noimnotahuman #edit #animationmeme #animation #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/o0GdIIIJQFsOVQI2feG4RhSOdOgeeARNAJA1Ls~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_6b9edec3&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796648400&x-signature=LDOVtLGUfdUHTKdWjDmxaYYjiVM%3D",
+      "author": "amasecar",
+      "authorName": "AMASECAR",
+      "authorFollowers": null,
+      "views": 1627415,
+      "likes": 646071,
+      "comments": 757,
+      "shares": 41053,
+      "durationSec": null,
+      "postedAt": "2026-12-01T16:12:35.000Z",
+      "hashtags": [
+        "noimnotahuman",
+        "edit",
+        "animationmeme",
+        "animation",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713788759577283854",
+      "url": "https://www.tiktok.com/@jazsburnercds/video/7713788759577283854",
+      "caption": "Let’s see if TikTok nerfs my quality again // IB: @ᶜᵉʳᵉᵇʳᵘᵐ #marblehornets #slenderverse #animationmeme #edit #creepypasta (guys don’t kill me for putting that tag please ☹️)",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oIAHBhfMoPWIeC6GkUGcmIZ9kG4jIQLAmPSIfs~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_12f92dce&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796648400&x-signature=EoME4nm2%2BbabKlW6cDyxZogAr%2BE%3D",
+      "author": "jazsburnercds",
+      "authorName": "🪶Jaz ᝰ ⋆˚ ⦻",
+      "authorFollowers": null,
+      "views": 391402,
+      "likes": 133708,
+      "comments": 258,
+      "shares": 7119,
+      "durationSec": null,
+      "postedAt": "2026-11-30T02:40:21.000Z",
+      "hashtags": [
+        "marblehornets",
+        "slenderverse",
+        "animationmeme",
+        "edit",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715561535313153300",
+      "url": "https://www.tiktok.com/@redd_.bl00/video/7715561535313153300",
+      "caption": "Okay, it's not a big deal. Very lazy.  By the way, thank you so much for the 10k!  #animationmeme #animation #jeffthekiller #creepypasta #jeffthekillercreepypasta🖤",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIPTPuarOWA7EYlAaMAbrTLBhiAAxBliIEGA6~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_3c355024&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796648400&x-signature=8RH7%2FbsZsENI3G8Yx%2F1qu9WbmPA%3D",
+      "author": "redd_.bl00",
+      "authorName": "𝕭𝖑𝖔𝖔𝖉",
+      "authorFollowers": null,
+      "views": 45296,
+      "likes": 17430,
+      "comments": 147,
+      "shares": 1950,
+      "durationSec": null,
+      "postedAt": "2026-12-04T21:19:26.000Z",
+      "hashtags": [
+        "animationmeme",
+        "animation",
+        "jeffthekiller",
+        "creepypasta",
+        "jeffthekillercreepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714341291865165063",
+      "url": "https://www.tiktok.com/@robetuz/video/7714341291865165063",
+      "caption": "CREEPY PASTAS DO MINECRAFT só Que NO ROBLOX #roblox",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oABKDAdn2Ej1i2IEYAR3waYi5A7ABAIPjOAHx~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_9548898f&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796648400&x-signature=KLUnekEpTREAAJwPqJq1esaMMY4%3D",
+      "author": "robetuz",
+      "authorName": "Robetuz",
+      "authorFollowers": null,
+      "views": 41437,
+      "likes": 4238,
+      "comments": 112,
+      "shares": 824,
+      "durationSec": null,
+      "postedAt": "2026-12-01T14:24:15.000Z",
+      "hashtags": [
+        "roblox"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714823823912127752",
+      "url": "https://www.tiktok.com/@historias.reais176/video/7714823823912127752",
+      "caption": "Ela fez a mãe sorrir… e a noiva quis se vingar! 🥺💔 PARTE 1 #novelinhas #telenovelas #historinhas #novelas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYECQi1tGBAdA8BWIfYOAOAwiLzDPi0ahAZAIL~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=fa466c51&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=7F%2FWLRaALqK35msYG3uY%2FdDBd6Q%3D",
+      "author": "historias.reais176",
+      "authorName": "Historias Reais",
+      "authorFollowers": null,
+      "views": 2332870,
+      "likes": 169232,
+      "comments": 12150,
+      "shares": 1886,
+      "durationSec": null,
+      "postedAt": "2026-12-02T21:36:46.000Z",
+      "hashtags": [
+        "novelinhas",
+        "telenovelas",
+        "historinhas",
+        "novelas"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714856684098981138",
+      "url": "https://www.tiktok.com/@historias.reais176/video/7714856684098981138",
+      "caption": "Ela fez a mãe sorrir… e a noiva quis se vingar! 🥺😭💔 PARTE 2 #novelinhas #telenovelas #historinhas #novelas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocEQIABARzFEAgDrgFA7fZBeszxEIEAgc5MMCg~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=828cab89&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=d3O6IYGyeILRIbRNJZm5Bi%2B12F0%3D",
+      "author": "historias.reais176",
+      "authorName": "Historias Reais",
+      "authorFollowers": null,
+      "views": 1003312,
+      "likes": 130738,
+      "comments": 12250,
+      "shares": 1306,
+      "durationSec": null,
+      "postedAt": "2026-12-02T23:44:27.000Z",
+      "hashtags": [
+        "novelinhas",
+        "telenovelas",
+        "historinhas",
+        "novelas"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715572292675325191",
+      "url": "https://www.tiktok.com/@punto.de.historia5/video/7715572292675325191",
+      "caption": "¡Criticaba a la hija de su vecina por su ropa… pero no sabía lo que su propia hija hacía a escondidas! #historia #reflexion #historiareales",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEIAmW9EMEmAdArL4FQAALID6bGqiJAefeWPo4~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=290aee0e&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=onEI5YOQWU%2BeN2FbqjraoepUHrY%3D",
+      "author": "punto.de.historia5",
+      "authorName": "Punto de historias",
+      "authorFollowers": null,
+      "views": 1052053,
+      "likes": 74876,
+      "comments": 1001,
+      "shares": 1360,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:01:20.000Z",
+      "hashtags": [
+        "historia",
+        "reflexion",
+        "historiareales"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715536992116755725",
+      "url": "https://www.tiktok.com/@teamjune/video/7715536992116755725",
+      "caption": "Tras perder a su mamá, pasó 15 días sin hablar. Hoy lo dice claro: el cariño y los regalos, en vida. #Duelo #Familia #EnVida #HistoriasReales",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-85c255-tx/oU55xPYtBNxBiTwFKEgBaMBAUbWI4AFBiGn6M~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=9e478190&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=Vjg7rRYR4R9uast26JvZSQQPOMs%3D",
+      "author": "teamjune",
+      "authorName": "TeamJune",
+      "authorFollowers": null,
+      "views": 616427,
+      "likes": 49604,
+      "comments": 327,
+      "shares": 1066,
+      "durationSec": null,
+      "postedAt": "2026-12-04T19:44:00.000Z",
+      "hashtags": [
+        "duelo",
+        "familia",
+        "envida",
+        "historiasreales"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715802064231779605",
+      "url": "https://www.tiktok.com/@historiasfakewpp/video/7715802064231779605",
+      "caption": "Compras para a ex PT 2 #conversasdewhats #historias #historiaswhatsapp #fakechatss #historiasfake",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYAEcICugAiOBc6aRFftArDCrAFZfEEJLA76AU~tplv-tiktokx-dmt-logom:tos-alisg-i-0068/oYYLABwnUxh46IDasAInQAiCQvAEEAu2niApB.image?biz_tag=musically_video.video_cover&dr=16684&idc=my2&ps=933b5bde&refresh_token=v3_ca63f61d&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1796648400&x-signature=rTZPeYpJrdJNMpQn4IpR3e0h32w%3D",
+      "author": "historiasfakewpp",
+      "authorName": "Fakechatss",
+      "authorFollowers": null,
+      "views": 32046,
+      "likes": 1079,
+      "comments": 9,
+      "shares": 3,
+      "durationSec": null,
+      "postedAt": "2026-12-05T12:52:45.000Z",
+      "hashtags": [
+        "conversasdewhats",
+        "historias",
+        "historiaswhatsapp",
+        "fakechatss",
+        "historiasfake"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714314341842980116",
+      "url": "https://www.tiktok.com/@historiasfakewpp/video/7714314341842980116",
+      "caption": "A Prioridade é sua ex PT 1 #fakechatss #conversasdewhats #historiasfake",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oASXhUJsGAAAyBGIAQee8AKA1tOMOXPfvQVfpR~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=930069b0&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=k5DXHX9PkAbrMXxMQ6eSNZQ41S0%3D",
+      "author": "historiasfakewpp",
+      "authorName": "Fakechatss",
+      "authorFollowers": null,
+      "views": 29377,
+      "likes": 974,
+      "comments": 9,
+      "shares": 11,
+      "durationSec": null,
+      "postedAt": "2026-12-01T12:39:38.000Z",
+      "hashtags": [
+        "fakechatss",
+        "conversasdewhats",
+        "historiasfake"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714720200712555798",
+      "url": "https://www.tiktok.com/@user1488396951556/video/7714720200712555798",
+      "caption": "Encontrei o número da Ana Castela 😱😱😱 #fypシ゚viral #fakechat #whatsmock #fake",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o4wIkQYpgAEeFT8oVFfGDrDB0sEuiECylILlBg~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=0d768949&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=gHuEeLuFxx8qae34%2BloYEcmf5gw%3D",
+      "author": "user1488396951556",
+      "authorName": "user1488396951556",
+      "authorFollowers": null,
+      "views": 5273,
+      "likes": 126,
+      "comments": 5,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-02T14:54:39.000Z",
+      "hashtags": [
+        "fypシ",
+        "fakechat",
+        "whatsmock",
+        "fake"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715514561020874006",
+      "url": "https://www.tiktok.com/@user1488396951556/video/7715514561020874006",
+      "caption": "Rico VS Pobre comprando crocs 💎💗 #fypシ゚viral #fakechat #chatsmock",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o4DH6JDNEFAOIzBEoAEkZAC8Few0fVGTrm5ogQ~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=3b0cb1b3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=8heOcmgX94ywcR6ESzvg57nEIAo%3D",
+      "author": "user1488396951556",
+      "authorName": "user1488396951556",
+      "authorFollowers": null,
+      "views": 5428,
+      "likes": 116,
+      "comments": 2,
+      "shares": 2,
+      "durationSec": null,
+      "postedAt": "2026-12-04T18:17:06.000Z",
+      "hashtags": [
+        "fypシ",
+        "fakechat",
+        "chatsmock"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714085039822097684",
+      "url": "https://www.tiktok.com/@dexxfilmes/video/7714085039822097684",
+      "caption": "Parte 3 do homem que ficou preso 15 anos por um crime que não cometeu #filme #narracao #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAiNMV9EAWjYAIwEjEFWA7ADAW41AD80feGIRe~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=2e631a42&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=G3vLKmFOa73TZWmjD0pwZN0KbhA%3D",
+      "author": "dexxfilmes",
+      "authorName": "Dexx filmes",
+      "authorFollowers": null,
+      "views": 142579,
+      "likes": 13440,
+      "comments": 1458,
+      "shares": 174,
+      "durationSec": null,
+      "postedAt": "2026-11-30T21:49:56.000Z",
+      "hashtags": [
+        "filme",
+        "narracao",
+        "fyp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715556515460959540",
+      "url": "https://www.tiktok.com/@luh_animess/video/7715556515460959540",
+      "caption": "Nome do anime: Betrothed to My Sister's Ex #foryou #otaku #anime #fyp #romance #narracao",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEKBDikBwZABxSqifA1KAAA0EpTrXiIaZ9vACK~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=4c2c64f5&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=PGnQA9EvDYtzFUbHvJb%2BlZQ4z0c%3D",
+      "author": "luh_animess",
+      "authorName": "Luh Animes",
+      "authorFollowers": null,
+      "views": 15653,
+      "likes": 1684,
+      "comments": 9,
+      "shares": 63,
+      "durationSec": null,
+      "postedAt": "2026-12-04T20:59:57.000Z",
+      "hashtags": [
+        "foryou",
+        "otaku",
+        "anime",
+        "fyp",
+        "romance",
+        "narracao"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714798582653652276",
+      "url": "https://www.tiktok.com/@puranarracao/video/7714798582653652276",
+      "caption": "Vá com Deus @palhinha9 🙏🏻 A Pura Narração é do fera @silvioluizbarbas  Imagens: TV Bandeirantes  #puranarracao #raiz #anos90 #palhinha",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owBgv4AIeAIeYDAlAGjWrOEe8IDoLIASXPAQWk~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=64932d07&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=t7dcKAuS3JDGox8mp%2BEm7S1tHAs%3D",
+      "author": "puranarracao",
+      "authorName": "Pura Narração",
+      "authorFollowers": null,
+      "views": 10592,
+      "likes": 676,
+      "comments": 10,
+      "shares": 38,
+      "durationSec": null,
+      "postedAt": "2026-12-02T19:58:49.000Z",
+      "hashtags": [
+        "puranarracao",
+        "raiz",
+        "anos90",
+        "palhinha"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715896838020189448",
+      "url": "https://www.tiktok.com/@mundonarrado._/video/7715896838020189448",
+      "caption": "Publicação 1 | Na minha cidade, sua sombra entrega de quem você gosta 👀 E aí, quem tava na janela?  #mundonarrado #historiasanimadas #animacao #historia #amor",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4sIBiwTIx1CTOC2IAUPoqimJinsXAvi6UAPet~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=4f636687&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796583600&x-signature=WXWJtmXlTrTweU%2BzNF%2BG%2BK1SCQQ%3D",
+      "author": "mundonarrado._",
+      "authorName": "Mundo Narrado",
+      "authorFollowers": null,
+      "views": 6676,
+      "likes": 581,
+      "comments": 18,
+      "shares": 13,
+      "durationSec": null,
+      "postedAt": "2026-12-05T19:00:38.000Z",
+      "hashtags": [
+        "mundonarrado",
+        "historiasanimadas",
+        "animacao",
+        "historia",
+        "amor"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
