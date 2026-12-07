@@ -1,0 +1,881 @@
+{
+  "collectedAt": "2026-12-07T21:38:36.659Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 35,
+  "estimatedUsd": 0.0088,
+  "keywords": [
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 20
+    }
+  },
+  "items": [
+    {
+      "id": "7690418545292758290",
+      "url": "https://www.tiktok.com/@footstep.diary/video/7690418545292758290",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oIp5X1XQ5i7eNQPIVGWVS22MAGkseGkv87cf7e~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_88f37de1&x-expires=1796763600&x-signature=m1HnaRoz2MYMC7HX2bZD5JJkqF0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "footstep.diary",
+      "authorName": "￴ ￴￴￴￴ ￴￴ ￴￴￴￴ ￴ ￴",
+      "authorFollowers": null,
+      "views": 9456445,
+      "likes": 1902105,
+      "comments": 6374,
+      "shares": 322082,
+      "durationSec": null,
+      "postedAt": "2026-09-28T03:11:36.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709426875365346578",
+      "url": "https://www.tiktok.com/@juninhoegaleguinho/video/7709426875365346578",
+      "caption": "Corrida de Jumentos com Juninho e Galeguinho #bebes #fyp #novelas #vaiprofycaramba #viral",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oITeYVADfAEPAhDYEpO9KAIAEFrjWfNACoEEDO~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_64c38fd4&x-expires=1796763600&x-signature=GhOCJp7kiqRB4nfvMt6iNxUxYmY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "juninhoegaleguinho",
+      "authorName": "Juninho e Galeguinho",
+      "authorFollowers": null,
+      "views": 9902243,
+      "likes": 590218,
+      "comments": 40362,
+      "shares": 20922,
+      "durationSec": null,
+      "postedAt": "2026-11-18T12:00:00.000Z",
+      "hashtags": [
+        "bebes",
+        "fyp",
+        "novelas",
+        "vaiprofycaramba",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716188459244752136",
+      "url": "https://www.tiktok.com/@segredosdopomar__/video/7716188459244752136",
+      "caption": "#frutasfalantes #novelinhastiktok #ia #frutas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owIIjiP1aAiYujTEVyUnAMEAABA6xVBKaoAiB~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_1fe3942e&x-expires=1796763600&x-signature=vvLGFTM4McLshI8Ayo9cHEVngdc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "segredosdopomar__",
+      "authorName": "Segredos do Pomar",
+      "authorFollowers": null,
+      "views": 1039250,
+      "likes": 80483,
+      "comments": 707,
+      "shares": 3015,
+      "durationSec": null,
+      "postedAt": "2026-12-06T13:52:13.000Z",
+      "hashtags": [
+        "frutasfalantes",
+        "novelinhastiktok",
+        "ia",
+        "frutas"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7688532166455610646",
+      "url": "https://www.tiktok.com/@seenbymii/video/7688532166455610646",
+      "caption": "Always 🥹",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUGOIyiBr6fCs61BJ1ZzC26I2pidRIAWJBATAw~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_6aecfb14&x-expires=1796763600&x-signature=DiM5Kv2eN0nB1Wti3aaYcf2Dxro%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "seenbymii",
+      "authorName": "Seen By Mii",
+      "authorFollowers": null,
+      "views": 2127047,
+      "likes": 170534,
+      "comments": 2305,
+      "shares": 32917,
+      "durationSec": null,
+      "postedAt": "2026-09-23T01:12:10.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716618823545195784",
+      "url": "https://www.tiktok.com/@frutiverso97/video/7716618823545195784",
+      "caption": "Boquenilce atacou de chef e preparou um CAMARÃO NA MORANGA GIGANTE! 🎃🦐🤤 📝 Ingredientes: • 1 moranga grande • 1 kg de camarão limpo • 200 ml de leite de coco • 200 g de requeijão cremoso • 2 tomates picados • 1 cebola roxa picada • 3 dentes de alho • Suco de 1 limão • 2 colheres de azeite • Sal, pimenta e páprica a gosto • Cheiro-verde a gosto 👩‍🍳 Modo de preparo: 1. Retire a tampa e as sementes da moranga. Envolva em papel-alumínio e leve ao forno a 180°C por aproximadamente 50 minutos ou até ficar macia. 2. Tempere os camarões com limão, sal, pimenta e páprica. 3. Refogue o alho, a cebola e os tomates no azeite. 4. Acrescente os camarões e cozinhe por aproximadamente 3 a 5 minutos, até ficarem rosados e opacos. 5. Adicione o leite de coco e o requeijão, misturando até formar um molho cremoso. 6. Recheie a moranga com o camarão e finalize com cheiro-verde. 7. Sirva quentinho com arroz branco! 😋 E aí, vocês comeriam essa delícia feita pela Boquenilce? 😂❤️ Salve a receita, siga o perfil e compartilhe com quem ama camarão! #boquenilce #animação #frutas #humor #historia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oci4f2AoIEhniyADd3WItDfELQaCoPAfAANFAj~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_6fc39a62&x-expires=1796763600&x-signature=qbue5LIhVLUO7IDKkBSkGm%2BKMFc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "frutiverso97",
+      "authorName": "FRUTIVERSO",
+      "authorFollowers": null,
+      "views": 26959,
+      "likes": 777,
+      "comments": 8,
+      "shares": 18,
+      "durationSec": null,
+      "postedAt": "2026-12-07T20:10:00.000Z",
+      "hashtags": [
+        "boquenilce",
+        "animação",
+        "frutas",
+        "humor",
+        "historia"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7696057651955813654",
+      "url": "https://www.tiktok.com/@abdithecaptain/video/7696057651955813654",
+      "caption": "Too much ayuuto, catch it if you can #hooyo #money #rich #catch #somali",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ocDjFEeAOI4mtFtIKIOf3ms74v08DjAJNVEeAL~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_c1efcf06&x-expires=1796763600&x-signature=qcAWC0LfF6Bh9s5eL5nLBQ3PiXs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "abdithecaptain",
+      "authorName": "Abdi",
+      "authorFollowers": null,
+      "views": 58797991,
+      "likes": 2337621,
+      "comments": 101945,
+      "shares": 237814,
+      "durationSec": null,
+      "postedAt": "2026-10-13T07:54:27.000Z",
+      "hashtags": [
+        "hooyo",
+        "money",
+        "rich",
+        "catch",
+        "somali"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7700965613954551058",
+      "url": "https://www.tiktok.com/@adriana.vargas5297/video/7700965613954551058",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooFhO1YfRqE7mUBYBjDfTIF1a3i3gA4IMKUFQE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_0465a4f4&x-expires=1796763600&x-signature=Z%2FIQg4a6783Aj4NHGCqBAMCQgOU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "adriana.vargas5297",
+      "authorName": "Adriana Vargas",
+      "authorFollowers": null,
+      "views": 94242,
+      "likes": 751,
+      "comments": 15,
+      "shares": 50,
+      "durationSec": null,
+      "postedAt": "2026-10-26T13:19:46.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7695777088296455456",
+      "url": "https://www.tiktok.com/@emiliarosecooke/video/7695777088296455456",
+      "caption": "Yes that’s a dollhouse ceiling fan <3",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o0Bgg5AQA0ioEGLAzEIpOdi7I9MPsaDJABB0k~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_588ab417&x-expires=1796763600&x-signature=brpO6j0WZ%2BTqOmn4%2BBgphtK1HiA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&item=7695777088296455456&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "emiliarosecooke",
+      "authorName": "Emilia Cooke",
+      "authorFollowers": null,
+      "views": 38267267,
+      "likes": 2998994,
+      "comments": 2245,
+      "shares": 21520,
+      "durationSec": null,
+      "postedAt": "2026-10-12T13:45:38.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7691049955091352852",
+      "url": "https://www.tiktok.com/@sograoficial/video/7691049955091352852",
+      "caption": "É assim?",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4fGpeES4KM638wTRmIfG9AIDfAcFGG3YF7qDI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_3096cd63&x-expires=1796763600&x-signature=ow7Xf5iResxZfY7tC%2Bcdp1SwCQw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "sograoficial",
+      "authorName": "SOGRA OFICIAL",
+      "authorFollowers": null,
+      "views": 9806644,
+      "likes": 384764,
+      "comments": 10631,
+      "shares": 127047,
+      "durationSec": null,
+      "postedAt": "2026-09-29T20:02:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714154840213048597",
+      "url": "https://www.tiktok.com/@official_me_i_/video/7714154840213048597",
+      "caption": "📱: ⊹˚₊ ✦ #RNRPDance ✦ ＠ YouTube Fanfest Japan 2026 Live Show ME:Iと超弩級の未来へ___✮˚⋆ ME:I 5TH SINGLE ꧁ 𝑹𝒐𝒄𝒌 & 𝑹𝒐𝒍𝒍 𝑷𝒓𝒆𝒕𝒕𝒚 ꧂ Dec 2, 2026 Release #ME_I_Rock_Roll_Pretty #ME_I #ミーアイ #미아이",
+      "coverUrl": null,
+      "author": "official_me_i_",
+      "authorName": "ME:I",
+      "authorFollowers": null,
+      "views": 4,
+      "likes": 7,
+      "comments": 7,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-01T02:20:47.000Z",
+      "hashtags": [
+        "rnrpdance",
+        "me_i_rock_roll_pretty",
+        "me_i",
+        "ミーアイ",
+        "미아이"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716291610870402325",
+      "url": "https://www.tiktok.com/@novels.day/video/7716291610870402325",
+      "caption": "Só deram lama pra ele! 💎 | Parte 1 DESCRIÇÃO: Vicente ficou com a casa, o açude e os peixes. Para Davi, sobraram o brejo, uma cabana velha e uma pá. Enquanto o irmão ri, ele começa a trabalhar — até encontrar algo inesperado debaixo da lama. Novela de ficção com personagens humanoides de pedras preciosas, criada com auxílio de inteligência artificial. HASHTAGS: #NovelsDay #Novela #PedrasPreciosas #DivisãoInjusta #DramaRural #parte1",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8fr84VACyDFfVuEAxFXQEAdBGAUIgC0cOAplA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ef456e67&x-expires=1796763600&x-signature=9ykYyZL4dEXm%2F3dRWCiNSOygSJA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "novels.day",
+      "authorName": "prods",
+      "authorFollowers": null,
+      "views": 194970,
+      "likes": 14812,
+      "comments": 78,
+      "shares": 144,
+      "durationSec": null,
+      "postedAt": "2026-12-06T20:32:31.000Z",
+      "hashtags": [
+        "novelsday",
+        "novela",
+        "pedraspreciosas",
+        "divisãoinjusta",
+        "dramarural",
+        "parte1"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7694085994580020486",
+      "url": "https://www.tiktok.com/@nischallimbu23/video/7694085994580020486",
+      "caption": "Tumey miss karta hoon lyrics 🎶 💐#videoslyrics #4klyrics #popular #suscribeplease #everyone @ᴅɪᴋ sʜᴀ✌︎♪",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oojG57gxfAEmJJDRADRqynCR4EBcFEAFtuAIUe~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_5b4d0e72&x-expires=1796763600&x-signature=FQYS%2BjZERhRwuJiesLCCuv6cyIc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "nischallimbu23",
+      "authorName": "𝗡𝗶𝘀𝗰𝗵𝗮𝗹_𝗟𝘆𝗿𝗶𝗰𝘀🎧",
+      "authorFollowers": null,
+      "views": 5987111,
+      "likes": 632714,
+      "comments": 5748,
+      "shares": 124948,
+      "durationSec": null,
+      "postedAt": "2026-10-08T00:23:23.000Z",
+      "hashtags": [
+        "videoslyrics",
+        "4klyrics",
+        "popular",
+        "suscribeplease",
+        "everyone"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715436068606053633",
+      "url": "https://www.tiktok.com/@fernandaferreira1033/video/7715436068606053633",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEAuBEErcE0ARRvIwtSfBFvEMDKTarIeEdDSug~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_7f44bf19&x-expires=1796763600&x-signature=t7coK3Kl0OD8yPKvd0NrA47j%2F24%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "fernandaferreira1033",
+      "authorName": "Fernanda Ferreira MM",
+      "authorFollowers": null,
+      "views": 419864,
+      "likes": 4558,
+      "comments": 747,
+      "shares": 861,
+      "durationSec": null,
+      "postedAt": "2026-12-04T13:12:30.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7696938829533547790",
+      "url": "https://www.tiktok.com/@xxxggrriill6/video/7696938829533547790",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oADR7S3gIBY0JEEzSfRBEOlDBT4QQgmJAeAFFq~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_b8a48fcf&x-expires=1796763600&x-signature=ww4AyJuiCiPK%2F2zUxoovFu3nc00%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "xxxggrriill6",
+      "authorName": "xxxggrriill6",
+      "authorFollowers": null,
+      "views": 1102843,
+      "likes": 49695,
+      "comments": 1682,
+      "shares": 1087,
+      "durationSec": null,
+      "postedAt": "2026-10-15T16:53:55.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716431256979885320",
+      "url": "https://www.tiktok.com/@mariaarlindapimentel/video/7716431256979885320",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o04QoQieAAoRDxVGjLenIWGC1oL6eII9tYlPDs~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_75b31325&x-expires=1796763600&x-signature=VvwQnpTjVS7Gj0qaOmaObmg6STI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "mariaarlindapimentel",
+      "authorName": "Maria Arlinda, e as meninas",
+      "authorFollowers": null,
+      "views": 57,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-07T05:34:33.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714352657204301064",
+      "url": "https://www.tiktok.com/@itsvictoriahale/video/7714352657204301064",
+      "caption": "O caso da família Smurl #paranormal #historias #casos",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooIGWHDHIEvcICeeQWWDjQkAIQozOz9IPAeLj4~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=79a051c1&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=2Dha%2F8ojtxXQ0d9Yp%2F1rgsTmzO8%3D",
+      "author": "itsvictoriahale",
+      "authorName": "itsvictoriahale",
+      "authorFollowers": null,
+      "views": 520034,
+      "likes": 84018,
+      "comments": 5110,
+      "shares": 2227,
+      "durationSec": null,
+      "postedAt": "2026-12-01T15:08:23.000Z",
+      "hashtags": [
+        "paranormal",
+        "historias",
+        "casos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716322837157481736",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7716322837157481736",
+      "caption": "Nunca finja que desmaiou na frente do seu cachorro (1) Nunca finja que desmaiou na frente do seu cachorro... 🐕🌑 Assiste com fone 🎧 E aí: o seu cachorro correu pra te ajudar ou veio andando devagar? Essa história de terror começa com a Ana gravando a trend do desmaio com o Duque, o vira-lata caramelo que apareceu sozinho no portão do abrigo, numa madrugada de chuva. Ele não corre. Vem andando devagar e encosta o focinho perto da boca dela. O vídeo passa de duzentas mil visualizações, e no meio dos comentários aparece um de uma conta parada há quase um ano: \"Volta no segundo catorze.\" #arquivodomedo #historiadeterror #terror #cachorro #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMAi040sEd5BKmiBjVEBfACKFgAiAAvwApc1IX~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=0bc92fee&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=jpyS%2FjgYv9tJeHLY4LV07yea1l8%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 166957,
+      "likes": 25332,
+      "comments": 499,
+      "shares": 1947,
+      "durationSec": null,
+      "postedAt": "2026-12-06T22:45:00.000Z",
+      "hashtags": [
+        "arquivodomedo",
+        "historiadeterror",
+        "terror",
+        "cachorro",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714821501958180104",
+      "url": "https://www.tiktok.com/@regrasdanoitee/video/7714821501958180104",
+      "caption": "Sua vó lacrou seus olhos com sal grosso… e alguém acabou de sentar na sua cama. A Luna parou de ronronar. Você arranca o sal e corre ou fica de olho fechado? Comenta aí👇 Marca alguém que tem gato preto 😬 #terror #historiadeterror #stickman #animacao #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okAEcEVIDCQ1ICjSgEfVAXAAYFAQArBEFeORYQ~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=0b258b50&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=hRPBZJm2KAvHFUJauYtvUUxq%2FYU%3D",
+      "author": "regrasdanoitee",
+      "authorName": "Regras da Noite",
+      "authorFollowers": null,
+      "views": 259686,
+      "likes": 18108,
+      "comments": 371,
+      "shares": 511,
+      "durationSec": null,
+      "postedAt": "2026-12-02T21:27:52.000Z",
+      "hashtags": [
+        "terror",
+        "historiadeterror",
+        "stickman",
+        "animacao",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716186616351444231",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7716186616351444231",
+      "caption": "Nunca durma com o pé pra fora da coberta (2) Nunca durma com o pé pra fora da coberta... 🦶🌑 Assiste com fone 🎧 E aí: você dorme de pé coberto ou de pé pra fora mesmo no calor? Essa história de terror começa em dezembro, com trinta e cinco graus às dez da noite e o Mateus dormindo como sempre: coberta até o peito e os dois pés pra fora. Toda noite, a avó passa na porta e manda ele cobrir o pé, e ele só ri. Até que ele começa a acordar às três da manhã com o pé gelado, um pouco mais pra baixo na cama, e com a coberta dobrada no chão. #arquivodomedo #historiadeterror #terror #lendaurbana #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8EimHI0liszA2lEAZAVmY5hAjBrvTAaVxAvA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=2e96a4bb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=LV0WvyM%2FJhJ8ifKpJY7ADfefJWM%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 110030,
+      "likes": 14073,
+      "comments": 126,
+      "shares": 550,
+      "durationSec": null,
+      "postedAt": "2026-12-06T15:00:00.000Z",
+      "hashtags": [
+        "arquivodomedo",
+        "historiadeterror",
+        "terror",
+        "lendaurbana",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715935299477556488",
+      "url": "https://www.tiktok.com/@cecant.11/video/7715935299477556488",
+      "caption": "não diga essa palavra dentro de casa #lendasurbanas #lenda #paranormal #medo #terror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMps1LEj4GWAKTIPAAANAue3IeeX9vDIozQAQA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=74cba7c2&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=6n0myxJZqkZOYHH2GawkNAplUVU%3D",
+      "author": "cecant.11",
+      "authorName": "CECANT",
+      "authorFollowers": null,
+      "views": 872877,
+      "likes": 68551,
+      "comments": 586,
+      "shares": 5763,
+      "durationSec": null,
+      "postedAt": "2026-12-05T21:30:01.000Z",
+      "hashtags": [
+        "lendasurbanas",
+        "lenda",
+        "paranormal",
+        "medo",
+        "terror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715075271619022100",
+      "url": "https://www.tiktok.com/@analogterr0r/video/7715075271619022100",
+      "caption": "Nunca vá ao banheiro às 3h da manhã #analoghorror #horror #analog #terror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAec6uZSIFDLRf2IAQ6AVAAjBfgABWwEGEriIA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=841539e9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=A6pD%2B7mPpAsftb%2F9ItaIsb4sVA0%3D",
+      "author": "analogterr0r",
+      "authorName": "Analog Terror",
+      "authorFollowers": null,
+      "views": 335858,
+      "likes": 20172,
+      "comments": 742,
+      "shares": 10225,
+      "durationSec": null,
+      "postedAt": "2026-12-03T13:52:25.000Z",
+      "hashtags": [
+        "analoghorror",
+        "horror",
+        "analog",
+        "terror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715379715099430162",
+      "url": "https://www.tiktok.com/@jacksonsoaress22100/video/7715379715099430162",
+      "caption": "Haunted Tiktok uma criatura assustadora está atrás da porta #assustador #terror #horror",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQfVrW6xKh8IEgy6DAgKK8HetyiAeLgGEXgCgs~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=b6963f64&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=ns%2BzywbQwO4q0PuZNu5mCLwaSBU%3D",
+      "author": "jacksonsoaress22100",
+      "authorName": "Jackson Sobrenatural",
+      "authorFollowers": null,
+      "views": 51865,
+      "likes": 2309,
+      "comments": 69,
+      "shares": 67,
+      "durationSec": null,
+      "postedAt": "2026-12-04T09:33:52.000Z",
+      "hashtags": [
+        "assustador",
+        "terror",
+        "horror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715412960583126273",
+      "url": "https://www.tiktok.com/@oieusouikari/video/7715412960583126273",
+      "caption": "O PÉ DE ELEFANTE EM CHERNOBYL ESTÁ SE DESFAZENDO?! #curiosidades #terror #misterio",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oY9p1DD5WcDOsN1SCfFEA0DeIJAjUELIIYfV4U~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=b9555aca&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=3Gm67oPk6NeffIqHUU7rBTXua6g%3D",
+      "author": "oieusouikari",
+      "authorName": "Oi Eu Sou ikari",
+      "authorFollowers": null,
+      "views": 279446,
+      "likes": 29454,
+      "comments": 457,
+      "shares": 1267,
+      "durationSec": null,
+      "postedAt": "2026-12-04T11:42:49.000Z",
+      "hashtags": [
+        "curiosidades",
+        "terror",
+        "misterio"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716298334754835720",
+      "url": "https://www.tiktok.com/@tvazteca_veracruz/video/7716298334754835720",
+      "caption": "¿FANTASMA O ALGUIEN ESPIANDO? 🚪👁️ Una mujer quedó sorprendida al descubrir una extraña figura en la ventana del baño. La grabación desató un debate entre quienes creen que era algo paranormal y quienes sospechan otra explicación. 😱 #Viral #Misterio #RedesSociales",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAjgzrAAfACsAfD2CHQVxJIg8FVacFyATUEEB2~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=69e99551&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=YS1fsE%2FMfe87XKSZfO7dUmHDXrY%3D",
+      "author": "tvazteca_veracruz",
+      "authorName": "TV Azteca Veracruz",
+      "authorFollowers": null,
+      "views": 6848392,
+      "likes": 326107,
+      "comments": 8470,
+      "shares": 53799,
+      "durationSec": null,
+      "postedAt": "2026-12-06T22:10:00.000Z",
+      "hashtags": [
+        "viral",
+        "misterio",
+        "redessociales"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715962797749751048",
+      "url": "https://www.tiktok.com/@fernanhav_/video/7715962797749751048",
+      "caption": "Misterios Aterradores del GTA 6 Parte 10: \"La broma que sale mal\" #gta #gta6 #gtavi #misterio #terror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAFAyCEJtmDAVAgvrwAgFwUBfxcAArICmeEcxg~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=916dd20f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=WrN3nC1YcA3hwYrjEocsoyMNfnA%3D",
+      "author": "fernanhav_",
+      "authorName": "Fernanhav",
+      "authorFollowers": null,
+      "views": 635189,
+      "likes": 99687,
+      "comments": 424,
+      "shares": 4649,
+      "durationSec": null,
+      "postedAt": "2026-12-05T23:16:37.000Z",
+      "hashtags": [
+        "gta",
+        "gta6",
+        "gtavi",
+        "misterio",
+        "terror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716003998838328594",
+      "url": "https://www.tiktok.com/@iitsmecore/video/7716003998838328594",
+      "caption": "Me sorprende siempre la cantidad de teorías alrededor de Lucy Gray, ella es todo un misterio.  Si te gustan las teorías turbias y sorprendentes sobre Los Juegos del Hambre, puedes seguirme, estaré subiendo videos sobre las teorías de los fans, aquí somos delulus jajaj  #losjuegosdelhambre #lucygraybaird #TheHungerGames #libros #teoria",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8ejII6hewNEIHRUETC1IIfwADLMDWAXKWGoNI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=b6513854&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=p4TIQODVh8kbl%2Bh2tNgD%2FT7%2BX1I%3D",
+      "author": "iitsmecore",
+      "authorName": "ə.",
+      "authorFollowers": null,
+      "views": 259524,
+      "likes": 85625,
+      "comments": 76,
+      "shares": 1967,
+      "durationSec": null,
+      "postedAt": "2026-12-06T01:56:28.000Z",
+      "hashtags": [
+        "losjuegosdelhambre",
+        "lucygraybaird",
+        "thehungergames",
+        "libros",
+        "teoria"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715911506277272852",
+      "url": "https://www.tiktok.com/@oamarillou/video/7715911506277272852",
+      "caption": "No meu mundo, recebemos uma fotografia do futuro #historiaanimada #animacao #nomeumundo #suspense #misterio #fyp #fy",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocAhrExUKYAABIYM8APAaaAjliYACiAEbnRwy~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=73c2a9f9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=0Xac2xe%2FYrgvU80JbwBcK1h0aGA%3D",
+      "author": "oamarillou",
+      "authorName": "user68597801478",
+      "authorFollowers": null,
+      "views": 572782,
+      "likes": 83554,
+      "comments": 202,
+      "shares": 1040,
+      "durationSec": null,
+      "postedAt": "2026-12-05T22:15:00.000Z",
+      "hashtags": [
+        "historiaanimada",
+        "animacao",
+        "nomeumundo",
+        "suspense",
+        "misterio",
+        "fyp",
+        "fy"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715799359069342983",
+      "url": "https://www.tiktok.com/@kwisy.01/video/7715799359069342983",
+      "caption": "Bobo da corte e na verdade a pessoa mais inteligente? #bobodacorte #misterio #curiosidades",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4sUarXTEzLAAF2AiAUEAgBBGcAFCfDpEIpfRt~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=a3a3cf88&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=j072RKObGizbGxx65JjRUrikZRE%3D",
+      "author": "kwisy.01",
+      "authorName": "Kwisy",
+      "authorFollowers": null,
+      "views": 186896,
+      "likes": 54088,
+      "comments": 198,
+      "shares": 2259,
+      "durationSec": null,
+      "postedAt": "2026-12-05T12:42:22.000Z",
+      "hashtags": [
+        "bobodacorte",
+        "misterio",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716016725891779873",
+      "url": "https://www.tiktok.com/@mumdodoscuriosos/video/7716016725891779873",
+      "caption": "#curiosidades",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o4XjNerWKAblG4RCQfOZojmDMgp8gf8nITYgQM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=fc1bba0b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=9wdqKmmn7jhZmajRG%2ByyWK7%2BAMw%3D",
+      "author": "mumdodoscuriosos",
+      "authorName": "CuriosidadesDoMundo",
+      "authorFollowers": null,
+      "views": 1569,
+      "likes": 25,
+      "comments": 1,
+      "shares": 3,
+      "durationSec": null,
+      "postedAt": "2026-12-06T02:46:05.000Z",
+      "hashtags": [
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716640092999224582",
+      "url": "https://www.tiktok.com/@giuliana_mafra/video/7716640092999224582",
+      "caption": "como seria MORDER COISAS que VOCÊ sempre quis morder? #curiosidades #memes",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/o4wrBX4eE81F48AErgbQFmxI9MCjDBG1vfCQxU~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=8524c2f0&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=g%2B8vR4MF1fQ2uiIa5juuPJa44R4%3D",
+      "author": "giuliana_mafra",
+      "authorName": "Giuliana Mafra",
+      "authorFollowers": null,
+      "views": 41316,
+      "likes": 2666,
+      "comments": 62,
+      "shares": 19,
+      "durationSec": null,
+      "postedAt": "2026-12-07T19:04:25.000Z",
+      "hashtags": [
+        "curiosidades",
+        "memes"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716208719331167508",
+      "url": "https://www.tiktok.com/@casosdebo/video/7716208719331167508",
+      "caption": "A lagosta mais forte do mundo. Essa e mais uma curiosidade incrível neste vídeo. #curiosidades",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocEqtdgFfAQTDo4wFDRr2wBieEBUFEJBUXJQq0~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=a9065c1e&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=hJgwoafI9tpeFd71LNB4FZCXp38%3D",
+      "author": "casosdebo",
+      "authorName": "CasosDeBO",
+      "authorFollowers": null,
+      "views": 369,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-06T15:10:47.000Z",
+      "hashtags": [
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714247876498541825",
+      "url": "https://www.tiktok.com/@fatos_curiosos93/video/7714247876498541825",
+      "caption": "Quase que nós não existimos!                                                          #foryoupage #fyp #fatoscuriosos #historia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogg01AI3EDBQw0AyIy0CARSOUqi5IhqiOEwlfq~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=b3068bb0&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=8CT7cuXdXFfmELfn3sEHEzHTzw0%3D",
+      "author": "fatos_curiosos93",
+      "authorName": "A Forasteira Medieval🗡️",
+      "authorFollowers": null,
+      "views": 302044,
+      "likes": 63400,
+      "comments": 991,
+      "shares": 1997,
+      "durationSec": null,
+      "postedAt": "2026-12-01T08:21:47.000Z",
+      "hashtags": [
+        "foryoupage",
+        "fyp",
+        "fatoscuriosos",
+        "historia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715254544942337301",
+      "url": "https://www.tiktok.com/@mundocr3/video/7715254544942337301",
+      "caption": "Você sabia que tem gente que faz trança na grama😅😅 . . . . . . #Curiosidades #MundoCurioso #fatoscuriosos",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okRarfgAQRAL4IFXRfG1tSedduGeGFZghoLsyI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=f4163833&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=sDseB2PiXwYD%2FZwgVrfyxvqpqt4%3D",
+      "author": "mundocr3",
+      "authorName": "Mundo Curioso",
+      "authorFollowers": null,
+      "views": 545828,
+      "likes": 15020,
+      "comments": 95,
+      "shares": 311,
+      "durationSec": null,
+      "postedAt": "2026-12-04T01:28:12.000Z",
+      "hashtags": [
+        "curiosidades",
+        "mundocurioso",
+        "fatoscuriosos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715840184184507654",
+      "url": "https://www.tiktok.com/@fatos_curiosos93/video/7715840184184507654",
+      "caption": "São tantas perguntas….                                                                         #foryoupage #historia #fyp #fatoscuriosos",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMciYKY8IzwCqMiAUUuBfAwIVxAiAjhw6OZ1Iw~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=906b4d07&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=L4D2zEJTewWty1Ae2lXoyM7e%2FwY%3D",
+      "author": "fatos_curiosos93",
+      "authorName": "A Forasteira Medieval🗡️",
+      "authorFollowers": null,
+      "views": 76504,
+      "likes": 6261,
+      "comments": 3356,
+      "shares": 230,
+      "durationSec": null,
+      "postedAt": "2026-12-05T15:20:41.000Z",
+      "hashtags": [
+        "foryoupage",
+        "historia",
+        "fyp",
+        "fatoscuriosos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715416260925803777",
+      "url": "https://www.tiktok.com/@fatoinacreditavel_/video/7715416260925803777",
+      "caption": "Foi por esse motivo que a NASA deixou de investigar o Oceano #curiosidades #fatos #fatoscuriosos",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQlRIDFHueUOZumSBBDAIoEnRCrgqBQELqEpfG~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=74fb8e83&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796698800&x-signature=UvikZJTiD6Y8%2BOr8PtMlIpnqBwE%3D",
+      "author": "fatoinacreditavel_",
+      "authorName": "Fato Inacreditável",
+      "authorFollowers": null,
+      "views": 202679,
+      "likes": 6195,
+      "comments": 193,
+      "shares": 112,
+      "durationSec": null,
+      "postedAt": "2026-12-04T11:55:40.000Z",
+      "hashtags": [
+        "curiosidades",
+        "fatos",
+        "fatoscuriosos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
