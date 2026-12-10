@@ -1,0 +1,901 @@
+{
+  "collectedAt": "2026-12-10T02:46:02.135Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 35,
+  "estimatedUsd": 0.0088,
+  "keywords": [
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 20
+    }
+  },
+  "items": [
+    {
+      "id": "7700671151759969550",
+      "url": "https://www.tiktok.com/@davidmammano_/video/7700671151759969550",
+      "caption": "obvyyyy #paris #travel #studyabroad #fyp #foryoupage @Natalie.K",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oQ6AIoLrAfkVXK4eHAGAQ9vUj5VAREGIAIIveT~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ead2f5f2&x-expires=1796954400&x-signature=yUDhwLQfwdlE6MRsUN0QkTVbN0E%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "davidmammano_",
+      "authorName": "David Mammano",
+      "authorFollowers": null,
+      "views": 12534,
+      "likes": 718,
+      "comments": 102,
+      "shares": 8,
+      "durationSec": null,
+      "postedAt": "2026-10-25T18:17:20.000Z",
+      "hashtags": [
+        "paris",
+        "travel",
+        "studyabroad",
+        "fyp",
+        "foryoupage"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7696938829533547790",
+      "url": "https://www.tiktok.com/@xxxggrriill6/video/7696938829533547790",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oADR7S3gIBY0JEEzSfRBEOlDBT4QQgmJAeAFFq~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_c7a17840&x-expires=1796954400&x-signature=TpJ1NNdS2YbbP%2B5Hw0pCUH%2BXvp8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "xxxggrriill6",
+      "authorName": "xxxggrriill6",
+      "authorFollowers": null,
+      "views": 1133594,
+      "likes": 52292,
+      "comments": 1758,
+      "shares": 1145,
+      "durationSec": null,
+      "postedAt": "2026-10-15T16:53:55.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716709095117425926",
+      "url": "https://www.tiktok.com/@memesss.brasil/video/7716709095117425926",
+      "caption": "tiktok-7324659819204414725",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAAEKIQRwAF0AqynKifc61BBmAipQiBBpAuMAX~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_ba1bbdef&x-expires=1796947200&x-signature=dynbhsHgKXfi1Eb1LCK%2Fy9S0WPs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "memesss.brasil",
+      "authorName": "MEMES ENGRAÇADOS",
+      "authorFollowers": null,
+      "views": 362730,
+      "likes": 7043,
+      "comments": 82,
+      "shares": 3945,
+      "durationSec": null,
+      "postedAt": "2026-12-07T23:34:59.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716918225681927431",
+      "url": "https://www.tiktok.com/@flowpdc/video/7716918225681927431",
+      "caption": "O BANDIDO QUE DEU CERTO 🎲 #brasil #crime #flow #rj",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oIrQUlYL7BOIAEF9qBnIfEvCLGv4gcfcdAADEz~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_299d1e2c&x-expires=1796947200&x-signature=Gfb6vtD9NB2oQuwTStJ%2FYaxt6R4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "flowpdc",
+      "authorName": "Flow Podcast [OFICIAL]",
+      "authorFollowers": null,
+      "views": 615475,
+      "likes": 80986,
+      "comments": 532,
+      "shares": 2455,
+      "durationSec": null,
+      "postedAt": "2026-12-08T13:03:51.000Z",
+      "hashtags": [
+        "brasil",
+        "crime",
+        "flow",
+        "rj"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717030404896689460",
+      "url": "https://www.tiktok.com/@agzinha12/video/7717030404896689460",
+      "caption": "plmdd gente 🥲",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIBMAZCCyoi3IocphElVRvipI6Yvxa03ABBYk~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_feb8e717&x-expires=1796947200&x-signature=69wNc01Y0rsuPjAtoBEOuEftWZA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "agzinha12",
+      "authorName": "agzinha 💫",
+      "authorFollowers": null,
+      "views": 266768,
+      "likes": 37563,
+      "comments": 3781,
+      "shares": 201,
+      "durationSec": null,
+      "postedAt": "2026-12-08T20:19:25.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716587064178822418",
+      "url": "https://www.tiktok.com/@santix_brasil/video/7716587064178822418",
+      "caption": "O PRESENTE QUE TODA NAMORADA SONHA EM RECEBER! ❤️ Se você quer surpreender sua mulher ou fazer aquele pedido de namoro especial, essa é a oportunidade. Imagina o sorriso dela ao receber uma aliança dessas! Não deixe para depois! Garanta a sua agora pelo carrinho e surpreenda quem você ama. #PresenteParaNamorada #AnelDeNamoro #PedidoDeNamoro #PresenteRomantico #tiktokshopbr1212",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIyC7f2WJwmIBbhIC55iAEAu0AiiI4wq1gmK5g~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_8f13199d&x-expires=1796947200&x-signature=mvTgVoRQb6QkfYX7182gBLPSnb0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "santix_brasil",
+      "authorName": "SANTIX BRASIL",
+      "authorFollowers": null,
+      "views": 923428,
+      "likes": 39315,
+      "comments": 90,
+      "shares": 555,
+      "durationSec": null,
+      "postedAt": "2026-12-07T15:39:03.000Z",
+      "hashtags": [
+        "presenteparanamorada",
+        "aneldenamoro",
+        "pedidodenamoro",
+        "presenteromantico",
+        "tiktokshopbr1212"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716973682194713877",
+      "url": "https://www.tiktok.com/@cnnbrasil/video/7716973682194713877",
+      "caption": "HOMEM AMEAÇOU EXPLODIR VEÍCULO NA ESPLANADA DOS MINISTÉRIOS Forças de segurança e o Corpo de Bombeiros Militar do Distrito Federal foram mobilizados nesta terça-feira (8) após um homem ameaçar explodir um veículo na Esplanada dos Ministérios, próximo ao Palácio do Itamaraty. Parte da via foi fechada e a área foi isolada. De acordo com informações da Polícia Militar do DF, um homem teria jogado um líquido, ainda não identificado, no próprio corpo e ameaçado explodir um carro. Ele apresentou falas desconexas e teria solicitado falar com autoridades. A corporação trata o caso, preliminarmente, como uma ameaça de bomba. Por volta de 12h40, após cerca de uma hora de negociações, o homem deixou o veículo que ameaçava explodir e se entregou. Ele saiu do carro com um telefone nas mãos e se rendeu. Na sequência, foi conduzido por policiais em direção a uma viatura. #CNNBrasil #Brasília #DF #Notícias",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEAAABU1OigAAKTIiVYfBiMjABBHUBE9D2ypvw~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_14a20fb5&x-expires=1796947200&x-signature=D3HLX38K49FzgV6EYgJybpa74gQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "cnnbrasil",
+      "authorName": "CNN Brasil",
+      "authorFollowers": null,
+      "views": 630379,
+      "likes": 13265,
+      "comments": 1555,
+      "shares": 1049,
+      "durationSec": null,
+      "postedAt": "2026-12-08T16:39:18.000Z",
+      "hashtags": [
+        "cnnbrasil",
+        "brasília",
+        "df",
+        "notícias"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7698490844248116532",
+      "url": "https://www.tiktok.com/@larinatikes/video/7698490844248116532",
+      "caption": "Mamãe, eu quero! 🤣 Larissa Manoela e André Luiz Frambach como Lara e Edu em Descalços no Parque 🎭",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUVRe1EDrAo5hWUKEyioi1gEDfAKFBAwZCAqoI~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_057eed76&x-expires=1796947200&x-signature=A%2BqFFa4SX9x9dwpK05TD7VSSJHk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "larinatikes",
+      "authorName": "larinatikes",
+      "authorFollowers": null,
+      "views": 8856155,
+      "likes": 1246858,
+      "comments": 5760,
+      "shares": 44906,
+      "durationSec": null,
+      "postedAt": "2026-10-19T21:16:26.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7687601719705865492",
+      "url": "https://www.tiktok.com/@canaltech/video/7687601719705865492",
+      "caption": "NÃO faça isso enquanto o celular está carregando! Veja as dicas essenciais para não estragar a sua bateria. #Tecnologia #DicasDeCelular #Bateria #Smartphone #Inovacao",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oAkTX4A76gk9f2UGIV7AtIGzLFeOSGRnegQvf2~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_a5510ade&x-expires=1796947200&x-signature=LXHwh1lucGuRhNl9VMmF8bAWL2w%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "canaltech",
+      "authorName": "Canaltech",
+      "authorFollowers": null,
+      "views": 26924552,
+      "likes": 139861,
+      "comments": 1598,
+      "shares": 2965,
+      "durationSec": null,
+      "postedAt": "2026-09-20T13:00:47.000Z",
+      "hashtags": [
+        "tecnologia",
+        "dicasdecelular",
+        "bateria",
+        "smartphone",
+        "inovacao"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717068769851493650",
+      "url": "https://www.tiktok.com/@nutrigigii/video/7717068769851493650",
+      "caption": "#fyp #viral #fypシ",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUWIwi5EIRQI1AifYlujAEUUCisBCAiLqjZAzn~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_ef76af03&x-expires=1796947200&x-signature=ilV2oQyz8i%2Fp%2FkSaqnJxjQ7ku9g%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "nutrigigii",
+      "authorName": "Nutrigigii",
+      "authorFollowers": null,
+      "views": 350481,
+      "likes": 15195,
+      "comments": 452,
+      "shares": 4928,
+      "durationSec": null,
+      "postedAt": "2026-12-08T22:48:31.000Z",
+      "hashtags": [
+        "fyp",
+        "viral",
+        "fypシ"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716313009580182792",
+      "url": "https://www.tiktok.com/@animei_seu_dia_br/video/7716313009580182792",
+      "caption": "#creatorsearchinsights Nasceu lacrada e só abre aos 18… o que será que tem dentro da Tina? 🍱👀 Parte 2 amanhã #n#novelinhai#iadrama #frutasfalantes",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ownvoAf1cFQEK2RYENggQkFEY5VbfrVdDbBdBF~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_4e0c3ae3&x-expires=1796947200&x-signature=808HJCgK7P2tRqZMNGzxXNOw7nI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "animei_seu_dia_br",
+      "authorName": "animaçõesBR",
+      "authorFollowers": null,
+      "views": 1395131,
+      "likes": 72182,
+      "comments": 578,
+      "shares": 1557,
+      "durationSec": null,
+      "postedAt": "2026-12-06T21:55:37.000Z",
+      "hashtags": [
+        "creatorsearchinsights",
+        "n",
+        "novelinhai",
+        "iadrama",
+        "frutasfalantes"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711367295079091457",
+      "url": "https://www.tiktok.com/@nyxenn.tv/video/7711367295079091457",
+      "caption": "Encontro perfeito, eles são mais parecidos que imaginam #frutasfalantes #historiadefrutas #novelas #ia #foryou",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oECfAHECiXAPlIIUgWQMfu8MgHfMA2mNDoRB4j~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_04e162ff&x-expires=1796947200&x-signature=0wqFpOkC%2BAJmWfI22gMaSNSHk%2B4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "nyxenn.tv",
+      "authorName": "nyxenn.tv",
+      "authorFollowers": null,
+      "views": 17200168,
+      "likes": 1297539,
+      "comments": 11175,
+      "shares": 129196,
+      "durationSec": null,
+      "postedAt": "2026-11-23T14:03:35.000Z",
+      "hashtags": [
+        "frutasfalantes",
+        "historiadefrutas",
+        "novelas",
+        "ia",
+        "foryou"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715928259078130962",
+      "url": "https://www.tiktok.com/@nicolasshop/video/7715928259078130962",
+      "caption": "Conjunto Masculino Viscolinho #conjuntomasculino #kitmasculino #roupamasculina #reveillon #tiktokshopbr1212",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQfE9HhUFCBFRvKIAQvAkAAHsRvgerIaDERoEA~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_1294bf21&x-expires=1796947200&x-signature=bViYjGJKaGpb3%2ButToH7xdJDRhk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "nicolasshop",
+      "authorName": "ShopComNicolas",
+      "authorFollowers": null,
+      "views": 583156,
+      "likes": 6393,
+      "comments": 54,
+      "shares": 895,
+      "durationSec": null,
+      "postedAt": "2026-12-05T21:02:29.000Z",
+      "hashtags": [
+        "conjuntomasculino",
+        "kitmasculino",
+        "roupamasculina",
+        "reveillon",
+        "tiktokshopbr1212"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717049132325555474",
+      "url": "https://www.tiktok.com/@milygramacho/video/7717049132325555474",
+      "caption": "#fyyyyyyyyyyyyyyyy #jesus #deus #religioso",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/053e2677b17743d2bdeeeeecc668191c~tplv-photomode-image-cover:640:0:q70.webp?dr=17580&refresh_token=v3_24ee38e4&x-expires=1798156800&x-signature=Qv2PZJdWWRRGJ0TbBJ8eD%2Bgpf3M%3D&t=5897f7ec&ps=d5b8ac02&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&biz_tag=tt_photomode&sc=cover",
+      "author": "milygramacho",
+      "authorName": "milly",
+      "authorFollowers": null,
+      "views": 328981,
+      "likes": 33493,
+      "comments": 1015,
+      "shares": 327,
+      "durationSec": null,
+      "postedAt": "2026-12-08T21:32:11.000Z",
+      "hashtags": [
+        "fyyyyyyyyyyyyyyyy",
+        "jesus",
+        "deus",
+        "religioso"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716904171844144405",
+      "url": "https://www.tiktok.com/@bueviral/video/7716904171844144405",
+      "caption": "Ninguém sabia que o Speed falava chinês 😳 Vê a reação do fã até ao fim 🇨🇳#fyp #viral #bueviral",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okSgAbXg7Gn5GfsAiLetRLIevGTvevA1GKFY4w~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_34fa7603&x-expires=1796947200&x-signature=3UXqlYF%2FvAurWwDbDpE1hifSRF0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "bueviral",
+      "authorName": "Bué Viral AO",
+      "authorFollowers": null,
+      "views": 402625,
+      "likes": 65075,
+      "comments": 411,
+      "shares": 3064,
+      "durationSec": null,
+      "postedAt": "2026-12-08T12:09:32.000Z",
+      "hashtags": [
+        "fyp",
+        "viral",
+        "bueviral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717092466964434183",
+      "url": "https://www.tiktok.com/@g1/video/7717092466964434183",
+      "caption": "Tecnologia e segurança - O presidente da Microsoft cobrou medidas urgentes e cooperação internacional para regular a inteligência artificial. Brad Smith alertou que a IA está saindo do controle e agindo cada vez mais de forma autônoma. O diretor recomendou proibir empresas privadas de usarem ferramentas de IA que consigam furar barreiras de criptografia e fazer ataques cibernéticos. O presidente da Microsoft também pediu que o Congresso americano aprove leis de segurança para o setor no primeiro semestre de 2027. Veja mais no #g1. #tiktoknotícias #inteligênciaartificial #microsoft #regulação",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogAAB7iIEAw1rLjvEniKYYAQIqeoxBAEBBEKAx~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=9575012b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=CrB0gVyGCDzCC3MTAHrEsAq0LcM%3D",
+      "author": "g1",
+      "authorName": "g1",
+      "authorFollowers": null,
+      "views": 1179858,
+      "likes": 106874,
+      "comments": 3813,
+      "shares": 12456,
+      "durationSec": null,
+      "postedAt": "2026-12-09T00:20:28.000Z",
+      "hashtags": [
+        "g1",
+        "tiktoknotícias",
+        "inteligênciaartificial",
+        "microsoft",
+        "regulação"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716486109231992085",
+      "url": "https://www.tiktok.com/@douglasmaccord/video/7716486109231992085",
+      "caption": "Seu \"obrigado\" pro ChatGPT gasta luz e água. Se 1 em cada 25 mensagens for educada, são 100 milhões por dia: o consumo de umas 6 mil casas brasileiras e 32 caixas d'água de mil litros. O Sam Altman diz que são dezenas de milhões de dólares bem gastos. Nunca se sabe. Você agradece ou vai direto ao ponto? Cenas desenhadas por nós, só para ilustrar. #chatgpt #inteligenciaartificial #curiosidades",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oIqwCezIGGkWLeff7WIdOzI0LFQQ1wGA9U7M5S~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=a7ff0170&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=UDwSAr7k%2FTb6wg7ch1XIfyHLnfI%3D",
+      "author": "douglasmaccord",
+      "authorName": "Douglas Mac Cord",
+      "authorFollowers": null,
+      "views": 657906,
+      "likes": 57213,
+      "comments": 1071,
+      "shares": 7653,
+      "durationSec": null,
+      "postedAt": "2026-12-07T09:07:09.000Z",
+      "hashtags": [
+        "chatgpt",
+        "inteligenciaartificial",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717397842054204711",
+      "url": "https://www.tiktok.com/@aquiaitomate2/video/7717397842054204711",
+      "caption": "🍅 Letizia y Felipe se la gozan, cariños míos! @🌹belinda🌹  #letizia #reyes #felipe  Parodia generada con inteligencia artificial en @magnific_ai",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/ogFRHA2rGAhRDL4AEf8bARtCmgZfIADAE1SQED~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=9ffa5f00&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=k9wGS%2B6c%2Fnwr8u0UJFzJrNYTTNM%3D",
+      "author": "aquiaitomate2",
+      "authorName": "Aquí AI Tomate",
+      "authorFollowers": null,
+      "views": 529547,
+      "likes": 24004,
+      "comments": 1231,
+      "shares": 30035,
+      "durationSec": null,
+      "postedAt": "2026-12-09T20:05:16.000Z",
+      "hashtags": [
+        "letizia",
+        "reyes",
+        "felipe"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717072832529812757",
+      "url": "https://www.tiktok.com/@kendallruizjimenez/video/7717072832529812757",
+      "caption": "¿Tenis Nike para abogados? ¿Ropa Zara para abogados? ¡Tengan mucho cuidado! En los últimos días han circulado distintas publicaciones y videos elaborados con inteligencia artificial, en los que se promocionan productos e incluso supuestas aperturas de tiendas especializadas para profesionales en Derecho. Si bien algunos de estos productos existen y se comercializan mediante distintas páginas web, esto no significa que sean productos oficiales de Nike, Zara u otras reconocidas marcas. Se estaría aprovechando su reconocimiento comercial para promocionar y vender productos de terceros. Más allá de lo llamativa que pueda resultar esta publicidad, existen posibles implicaciones jurídicas en materia de propiedad intelectual, publicidad engañosa y derechos del consumidor. Evidentemente, cada caso debe analizarse según sus particularidades. Les comparto este video en el que explico un poco la regulación de estos temas en Costa Rica. Recuerden que no todo lo que vemos en redes sociales es lo que aparenta ser, especialmente con el uso de la inteligencia artificial. ¡Infórmense, verifiquen antes de comprar y compartan esta información! #InteligenciaArtificial #PropiedadIntelectual #PublicidadEngañosa #DerechoDelConsumidor #costarica",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oojE1AIxZABPw2AxENACBKmYwKiOIj4i0AvXfA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=dd75905e&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=U%2FyX7veyyc0yglbORYbnr5U1DCA%3D",
+      "author": "kendallruizjimenez",
+      "authorName": "Kendall Ruiz Jiménez-Abogado",
+      "authorFollowers": null,
+      "views": 183469,
+      "likes": 21297,
+      "comments": 9,
+      "shares": 476,
+      "durationSec": null,
+      "postedAt": "2026-12-08T23:04:07.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "propiedadintelectual",
+        "publicidadengañosa",
+        "derechodelconsumidor",
+        "costarica"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717098106294390049",
+      "url": "https://www.tiktok.com/@miradanocturna2/video/7717098106294390049",
+      "caption": "Don Anselmo compro una hacienda en las afueras de Oaxaca por la mitad de su valor. #historiasdeterror #miedo  #parati #creepy #oaxaca",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oAgNIQQxeAOkAIYDUA4evfAwAeIqeAvvaRxYRi~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=cf4d4e4f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=TBkuC8OuRWhXXxKLDRvK13oD5iA%3D",
+      "author": "miradanocturna2",
+      "authorName": "Mirada Nocturna",
+      "authorFollowers": null,
+      "views": 2407208,
+      "likes": 246925,
+      "comments": 662,
+      "shares": 12310,
+      "durationSec": null,
+      "postedAt": "2026-12-09T00:43:33.000Z",
+      "hashtags": [
+        "historiasdeterror",
+        "miedo",
+        "parati",
+        "creepy",
+        "oaxaca"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716273728451054849",
+      "url": "https://www.tiktok.com/@celes_storys5/video/7716273728451054849",
+      "caption": "𝐇𝐢𝐬𝐭𝐨𝐫𝐢𝐚𝐬 𝐝𝐞 𝐭𝐞𝐫𝐫𝐨𝐫 👹┆𝐡𝐨𝐥𝐚𝐚𝐚𝐚 𝐜𝐡𝐢𝐜𝐚𝐬 𝐂𝐨𝐦𝐨 𝐞𝐬 𝐭𝐚𝐧 𝐞𝐬 𝐩𝐞𝐫𝐨 𝐪𝐮𝐞 𝐛𝐢𝐞𝐧 𝐆𝐫𝐚𝐜𝐢𝐚𝐬 𝐩𝐨𝐫 𝐄𝐥 𝐚𝐩𝐨𝐲𝐨𝐨𝐨𝐨 𝐥𝐨𝐬 𝐚𝐦𝐨 𝐲𝐚 𝐥𝐥𝐞𝐛𝐚𝐦𝐨𝐬 𝐚𝐥𝐨𝐬 𝟐𝟎𝟎𝐤 𝐎𝐌𝐆 𝐆𝐫𝐚𝐜𝐢𝐚𝐬𝐬𝐬𝐬𝐬 💗┆CD: Dulcecita💗",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owfRQET4AiHYQpKrquBfQK5bgDFIBrAbF4DcmE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=e6b7beda&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=GNRO3%2BxZWulDkJx0D61xSsot0wk%3D",
+      "author": "celes_storys5",
+      "authorName": "❄️ : ძ᥆᥎ᥱ .ᰔᩚ",
+      "authorFollowers": null,
+      "views": 973674,
+      "likes": 121338,
+      "comments": 1443,
+      "shares": 7065,
+      "durationSec": null,
+      "postedAt": "2026-12-06T19:23:47.000Z",
+      "hashtags": [],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716669397162642694",
+      "url": "https://www.tiktok.com/@falacomamari/video/7716669397162642694",
+      "caption": "E vamos de história paranormal, sobrenatural, de suspense,terror #amigas #terror #paranormal #historia #faculdade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYxIAdLIffqHDoWR2LjRIWISXGUleiA5jCCpko~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=beae13ad&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=pTxZoXWb2CchbqIx2d1mgcnRjeY%3D",
+      "author": "falacomamari",
+      "authorName": "Mariana Almeida",
+      "authorFollowers": null,
+      "views": 213079,
+      "likes": 62517,
+      "comments": 600,
+      "shares": 1285,
+      "durationSec": null,
+      "postedAt": "2026-12-07T20:58:37.000Z",
+      "hashtags": [
+        "amigas",
+        "terror",
+        "paranormal",
+        "historia",
+        "faculdade"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717073061664640276",
+      "url": "https://www.tiktok.com/@medoobscuro/video/7717073061664640276",
+      "caption": "Siren Head ou Skinwalker? Quem vence?  #animacao #terror #historiadeterror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocgxjRCDWQoDI5DQGCMLAIgIQeGKlkA79Aeemw~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=d9ec99d6&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=O1ZhMdnPjFRXqFvitBTRzdGMrMY%3D",
+      "author": "medoobscuro",
+      "authorName": "Medo Obscuro | Terror",
+      "authorFollowers": null,
+      "views": 612427,
+      "likes": 57514,
+      "comments": 597,
+      "shares": 3259,
+      "durationSec": null,
+      "postedAt": "2026-12-08T23:05:01.000Z",
+      "hashtags": [
+        "animacao",
+        "terror",
+        "historiadeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715075271619022100",
+      "url": "https://www.tiktok.com/@analogterr0r/video/7715075271619022100",
+      "caption": "Nunca vá ao banheiro às 3h da manhã #analoghorror #horror #analog #terror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAec6uZSIFDLRf2IAQ6AVAAjBfgABWwEGEriIA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=f21258e3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=lKCIFAuEwZJqn%2B3%2Bh473E%2BopNGE%3D",
+      "author": "analogterr0r",
+      "authorName": "Analog Terror",
+      "authorFollowers": null,
+      "views": 360535,
+      "likes": 21672,
+      "comments": 803,
+      "shares": 10920,
+      "durationSec": null,
+      "postedAt": "2026-12-03T13:52:25.000Z",
+      "hashtags": [
+        "analoghorror",
+        "horror",
+        "analog",
+        "terror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715899431802916103",
+      "url": "https://www.tiktok.com/@schizopostbrasil/video/7715899431802916103",
+      "caption": "O caso de Hinterkaifeck #medo #estranho #terror #susto",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQYGQU4rUDA4waqqjGF8BRrFwEbgSBfFQWf2oE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=47dbd948&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=oPA7EeUPC25yyZunLUX%2Fd66izk4%3D",
+      "author": "schizopostbrasil",
+      "authorName": "Schizopostbrasil",
+      "authorFollowers": null,
+      "views": 119382,
+      "likes": 12317,
+      "comments": 266,
+      "shares": 405,
+      "durationSec": null,
+      "postedAt": "2026-12-05T19:10:38.000Z",
+      "hashtags": [
+        "medo",
+        "estranho",
+        "terror",
+        "susto"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715379715099430162",
+      "url": "https://www.tiktok.com/@jacksonsoaress22100/video/7715379715099430162",
+      "caption": "Haunted Tiktok uma criatura assustadora está atrás da porta #assustador #terror #horror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQfVrW6xKh8IEgy6DAgKK8HetyiAeLgGEXgCgs~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=04708fd3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=dQSNYrMadw0Wh9vrCu3q2bs54GA%3D",
+      "author": "jacksonsoaress22100",
+      "authorName": "Jackson Sobrenatural",
+      "authorFollowers": null,
+      "views": 57248,
+      "likes": 2573,
+      "comments": 75,
+      "shares": 76,
+      "durationSec": null,
+      "postedAt": "2026-12-04T09:33:52.000Z",
+      "hashtags": [
+        "assustador",
+        "terror",
+        "horror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716281357000805650",
+      "url": "https://www.tiktok.com/@ofatosdeterror/video/7716281357000805650",
+      "caption": "28 de julho de 2024, um determinado vídeo foi partilhado entre muitos moradores de uma localidade onde tinha ocorrido algo bastante peculiar. Aconteceu mesmo à porta da casa de alguém, por volta das Quem ali vive teve a sorte de captar o incidente em câmara através das imagens de videovigilância. Mas o vídeo em si é apenas parte do motivo pelo qual os vizinhos estão preocupados. O que quer que tenha acontecido aqui levou alguém ao hospital. Foi logo após saberem disto que os moradores deste bairro ficaram aterrorizados.  #terror #susto #assustador #bizarro #medo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oE1AO3VgCBvEtAiI7AuIVQVAAiC9wxfAW6vBiX~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=37df82d8&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=3RWZX8hcQWmOl2CFx2RRIkDGmVw%3D",
+      "author": "ofatosdeterror",
+      "authorName": "FATOS DE TERROR",
+      "authorFollowers": null,
+      "views": 259217,
+      "likes": 12598,
+      "comments": 214,
+      "shares": 425,
+      "durationSec": null,
+      "postedAt": "2026-12-06T19:52:48.000Z",
+      "hashtags": [
+        "terror",
+        "susto",
+        "assustador",
+        "bizarro",
+        "medo"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717101319978224904",
+      "url": "https://www.tiktok.com/@tvazteca_veracruz/video/7717101319978224904",
+      "caption": "¡EL MISTERIO VUELVE A RODEAR A JENNI RIVERA! 😨🎤 Un video grabado en el cerro de Iturbide, donde ocurrió el 4cc1d3nt3 aéreo, se viralizó por unos supuestos lamentos que algunos relacionan con la Diva de la Banda. ¿Fenómeno paranormal o audio manipulado? 👀 #JenniRivera #Misterio #Extranormal",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owpEX8UYfArrMABIByfQAtC4pDMXE1cfWJzKBw~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=0b571318&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=zrI5N1SxR6BT4TJpnbYRd3VYDow%3D",
+      "author": "tvazteca_veracruz",
+      "authorName": "TV Azteca Veracruz",
+      "authorFollowers": null,
+      "views": 743964,
+      "likes": 110282,
+      "comments": 393,
+      "shares": 5845,
+      "durationSec": null,
+      "postedAt": "2026-12-09T14:30:00.000Z",
+      "hashtags": [
+        "jennirivera",
+        "misterio",
+        "extranormal"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717309687472868609",
+      "url": "https://www.tiktok.com/@tntsportsar/video/7717309687472868609",
+      "caption": "Y finalmente, Lionel Messi reveló el misterio: ¡fue convocado a Hogwarts! 🧹🔟 No te pierdas el estreno de Harry Potter y la Piedra Filosofal en HBO Max el 25 de diciembre 😍",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/okFZfaKOxQziXZjaACIaDwkvO7Sw8iIBCAqAXl~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=4a2c773a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=sqbZkCpMtLHGILSWZ6d1Z4IzGXE%3D",
+      "author": "tntsportsar",
+      "authorName": "tntsportsar",
+      "authorFollowers": null,
+      "views": 840025,
+      "likes": 87899,
+      "comments": 1436,
+      "shares": 16803,
+      "durationSec": null,
+      "postedAt": "2026-12-09T14:22:50.000Z",
+      "hashtags": [],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717160529655237909",
+      "url": "https://www.tiktok.com/@danievilmathers/video/7717160529655237909",
+      "caption": "🚨 ¡FILTRAN VIDEO DEL CASO DE LOS ALIENS DE MIAMI! El misterio resurge tras 3 años en 2026👽 El 8 de diciembre de 2026 comenzó a circular una inquietante grabación que supuestamente estaría relacionada con el famoso incidente del centro comercial Bayside Marketplace, ocurrido el 1 de enero de 2024 en Miami, Florida. En las imágenes se observan extrañas figuras humanoides, oscuras y de extremidades alargadas, desplazándose frente a lo que parecen ser numerosos vehículos policiales. LOS DETALLES DEL EXPEDIENTE: 📍 Lugar atribuido: Bayside Marketplace, Miami, Florida, Estados Unidos. -Incidente original: 1 de enero de 2024. -Difusión del nuevo material: 8 de diciembre de 2026. -Supuestas entidades humanoides de gran altura. - Impresionante despliegue policial. Un análisis compartido en redes sociales mediante Hive arrojó un 1.1% de probabilidad estimada de generación por inteligencia artificial y un 0% en detección de deepfake. Aunque estos resultados no certifican la autenticidad del video y su supuesta procedencia policial continúa sin confirmarse, las imágenes han reavivado las teorías sobre aquel misterioso acontecimiento. La versión oficial de la Policía de Miami atribuyó el operativo a disturbios entre jóvenes y al uso de fuegos artificiales. ¿Qué estamos observando realmente en estas nuevas imágenes? 🗣️ Déjame tu teoría en los comentarios. 📹 Créditos y fuentes del material difundido: X: @uBF2fV1cVQxRjQo Reddit: r/PortalExperiencer 🔔 SIGUEME a Dani-Evil Mathers para descubrir más avistamientos, expedientes OVNI, fenómenos inexplicables y misterios alrededor del mundo. Y recuerda que tú, tienes la última palabra. #OVNI #UAP #UFO #estadosunidos🇺🇸 #Miami #Aliens #extraterrestres",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oY7eE7EWDAAIxAriAIsOeAeAYZPGMLRHb4R2AE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=0d0dc8bc&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=DY37KRCXgClouKErONlh%2FvOfuf8%3D",
+      "author": "danievilmathers",
+      "authorName": "Dani-Evil Mathers",
+      "authorFollowers": null,
+      "views": 439043,
+      "likes": 38431,
+      "comments": 1257,
+      "shares": 6890,
+      "durationSec": null,
+      "postedAt": "2026-12-09T04:44:22.000Z",
+      "hashtags": [
+        "ovni",
+        "uap",
+        "ufo",
+        "estadosunidos",
+        "miami",
+        "aliens",
+        "extraterrestres"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717063644697349382",
+      "url": "https://www.tiktok.com/@ericck_ds/video/7717063644697349382",
+      "caption": "bicho misterioso #edit #pesca #misterio #pescaria #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8fr6lR8EBDGiYgEihFQ5I5MBzaTIgB4ITDUeA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=6616077a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=V0yi4HO8aiOmGTbCVX5XWFJp5ts%3D",
+      "author": "ericck_ds",
+      "authorName": "ericck",
+      "authorFollowers": null,
+      "views": 345841,
+      "likes": 36229,
+      "comments": 918,
+      "shares": 730,
+      "durationSec": null,
+      "postedAt": "2026-12-08T22:29:01.000Z",
+      "hashtags": [
+        "edit",
+        "pesca",
+        "misterio",
+        "pescaria",
+        "fyp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715238507064724744",
+      "url": "https://www.tiktok.com/@mundodascuriozidades/video/7715238507064724744",
+      "caption": "#videoviral #curiosidades #mundo #tiktok #entreterimento @Planeta Curioso",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0P5AqBElSYZAA1AAIvBGQaIpx2CEAgiEiaI9~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=8ccd75d4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=OmQW2V3PPDrZsF%2FKueFEKa7h1KY%3D",
+      "author": "mundodascuriozidades",
+      "authorName": "Planeta Curioso",
+      "authorFollowers": null,
+      "views": 766167,
+      "likes": 181469,
+      "comments": 566,
+      "shares": 6143,
+      "durationSec": null,
+      "postedAt": "2026-12-04T00:26:09.000Z",
+      "hashtags": [
+        "videoviral",
+        "curiosidades",
+        "mundo",
+        "tiktok",
+        "entreterimento"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717351279005027590",
+      "url": "https://www.tiktok.com/@lovepsycho39/video/7717351279005027590",
+      "caption": "Las personas que no se toman fotos es… #losabias #curiosidades #parati #mexico #humanos",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oU0yigAiPISzMIAwlqCjrTIMkxicBfaA0i21tZ~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=81243f1e&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=3sQYnoEPtxHb6Z54Zhb0nrZqC40%3D",
+      "author": "lovepsycho39",
+      "authorName": "Love Psycho",
+      "authorFollowers": null,
+      "views": 434060,
+      "likes": 105432,
+      "comments": 968,
+      "shares": 5830,
+      "durationSec": null,
+      "postedAt": "2026-12-09T17:04:31.000Z",
+      "hashtags": [
+        "losabias",
+        "curiosidades",
+        "parati",
+        "mexico",
+        "humanos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717155251031149845",
+      "url": "https://www.tiktok.com/@toxotik/video/7717155251031149845",
+      "caption": "🎬🥀 Le Quitaron toda el Aura a Godzilla  #curiosidades #peliculas #godzillaxkongsupernova #entretenimiento",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQBP3eEwOxAiYiG1AoKl5jvaAuBXABAIUA311Y~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=3b440ece&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=L9jMUKEO%2F%2BfTTkM3yaZ5NxvN6RU%3D",
+      "author": "toxotik",
+      "authorName": "DeToxoMoroxo",
+      "authorFollowers": null,
+      "views": 486923,
+      "likes": 78757,
+      "comments": 826,
+      "shares": 1797,
+      "durationSec": null,
+      "postedAt": "2026-12-09T04:23:53.000Z",
+      "hashtags": [
+        "curiosidades",
+        "peliculas",
+        "godzillaxkongsupernova",
+        "entretenimiento"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717404513212189953",
+      "url": "https://www.tiktok.com/@world_mikee/video/7717404513212189953",
+      "caption": "¿Qué pasaría si un soldados de las fuerzas especiales llega al imperio Maya?  TEMPORADA 2 CAPITULO 1 📷. #curiosidades #datosmike  @dreamina_ai #dreamina #dreaminacreators #DreaminaCPP",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogAjOElIBnByNBuAwifUAuAAgiIxA1ABN9NK5Z~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=59df672b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796889600&x-signature=5ANo7oX1Xh2JRR8MKiN9EGOdKf4%3D",
+      "author": "world_mikee",
+      "authorName": "Datos Mike",
+      "authorFollowers": null,
+      "views": 337474,
+      "likes": 64607,
+      "comments": 770,
+      "shares": 4911,
+      "durationSec": null,
+      "postedAt": "2026-12-09T20:31:08.000Z",
+      "hashtags": [
+        "curiosidades",
+        "datosmike",
+        "dreamina",
+        "dreaminacreators",
+        "dreaminacpp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
