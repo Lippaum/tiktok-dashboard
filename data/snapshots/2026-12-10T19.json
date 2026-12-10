@@ -1,0 +1,892 @@
+{
+  "collectedAt": "2026-12-10T19:26:40.991Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 35,
+  "estimatedUsd": 0.0088,
+  "keywords": [
+    "narracao",
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "narracao",
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 20
+    }
+  },
+  "items": [
+    {
+      "id": "7704130715654442271",
+      "url": "https://www.tiktok.com/@meowmeowcinematic/video/7704130715654442271",
+      "caption": "HAHAHA CUTE 🥰💋💄 #trending #funny #animals #viral #cat  @Meow Meow",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oEI6Df3dEECVQEJi6CqAFBYVQmRpApbcHEa6Hf~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_b81f4099&x-expires=1797015600&x-signature=E3swYVlNXalltWbpvEJ9XUvsXvQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "meowmeowcinematic",
+      "authorName": "Meow Meow",
+      "authorFollowers": null,
+      "views": 477910,
+      "likes": 27369,
+      "comments": 778,
+      "shares": 5733,
+      "durationSec": null,
+      "postedAt": "2026-11-04T09:00:00.000Z",
+      "hashtags": [
+        "trending",
+        "funny",
+        "animals",
+        "viral",
+        "cat"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709484969617394952",
+      "url": "https://www.tiktok.com/@ritacelia68/video/7709484969617394952",
+      "caption": "#Bom dia abençoado na presença de Deus.",
+      "coverUrl": null,
+      "author": "ritacelia68",
+      "authorName": "Ritacelia",
+      "authorFollowers": null,
+      "views": 36730,
+      "likes": 3762,
+      "comments": 293,
+      "shares": 461,
+      "durationSec": null,
+      "postedAt": "2026-11-18T12:19:16.000Z",
+      "hashtags": [
+        "bom"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706291094740372758",
+      "url": "https://www.tiktok.com/@gnc7l/video/7706291094740372758",
+      "caption": "ariana's new haircut >>> || #gnc7l #arianagrande #arianagrandeedit #edit  fx - brian oc - vasoric",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQEAyVCErFHAjAre5nIADLIL3PGLY5AliefTuI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ea0b208f&x-expires=1797015600&x-signature=zv3%2FE%2BdhGqr9%2FeeDP%2BE4rzdyFXo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "gnc7l",
+      "authorName": "GNC7L",
+      "authorFollowers": null,
+      "views": 5654612,
+      "likes": 491968,
+      "comments": 4931,
+      "shares": 13646,
+      "durationSec": null,
+      "postedAt": "2026-11-09T21:45:23.000Z",
+      "hashtags": [
+        "gnc7l",
+        "arianagrande",
+        "arianagrandeedit",
+        "edit"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7707689598809345281",
+      "url": "https://www.tiktok.com/@gordicesdatekaoficial/video/7707689598809345281",
+      "caption": "🧺 Ingredientes: 🔸04 ovos — 56g em média cada 🔸01 e 1/2 xícara de açúcar — 245g 🔸1/2 xícara de óleo — 180ml 🔸01 xícara de suco de laranja — 240ml 🔸02 xícaras de farinha de trigo — 280g 🔸01 colher de sopa de fermento químico — 12g 📋 Calda: 🔸01 xícara de suco de laranja — 240ml 🔸1/2 xícara de açúcar — 80g 🥣 Medida da Forma: 22X10cm 🍶 Medida da Xícara: 240ml - +/-240g; #receitasfaceis #receitas #bolos #bolo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQDAMcgzIElX0P4FBYaiA3Bnoxi9AAvXjANA2~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_c4d086e6&x-expires=1797015600&x-signature=f6MlE4y%2BJchIuyuhICvMlZm%2BTFE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "gordicesdatekaoficial",
+      "authorName": "Teka Aoki",
+      "authorFollowers": null,
+      "views": 1245702,
+      "likes": 65585,
+      "comments": 1536,
+      "shares": 24220,
+      "durationSec": null,
+      "postedAt": "2026-11-16T19:30:00.000Z",
+      "hashtags": [
+        "receitasfaceis",
+        "receitas",
+        "bolos",
+        "bolo"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717743376526740756",
+      "url": "https://www.tiktok.com/@egnaldocardoso335/video/7717743376526740756",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogIAdqBqi4OKj7ayTIcvAAYCzxnEIqAfw1XCBi~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_64b36c67&x-expires=1797015600&x-signature=7eFR3xP3XLCGr5HQwKPnA3DzFr0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "egnaldocardoso335",
+      "authorName": "Egnaldo Cardoso",
+      "authorFollowers": null,
+      "views": 1358,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-10T18:26:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706983670208400653",
+      "url": "https://www.tiktok.com/@foll...girl7/video/7706983670208400653",
+      "caption": "#😘",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oANED9wSVIAL4VJKJltP0fA6hgEeTBDrqEgRLF~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_37104e4e&x-expires=1797015600&x-signature=nalRoZ2HTDIGrz1AjvKM%2BNFDZZo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "foll...girl7",
+      "authorName": "pyari___girl91",
+      "authorFollowers": null,
+      "views": 6394830,
+      "likes": 317908,
+      "comments": 7278,
+      "shares": 93264,
+      "durationSec": null,
+      "postedAt": "2026-11-11T18:33:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7689900315763576071",
+      "url": "https://www.tiktok.com/@isadoraraymundi/video/7689900315763576071",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAfeBAzUuBBFuPOQKQxymMAVUAKg0qw6DERwE9~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_98fb9cd4&x-expires=1797015600&x-signature=tyeqqBKUTe8XJ6DcE%2FmSY2046bo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "isadoraraymundi",
+      "authorName": "isadoraraymundi",
+      "authorFollowers": null,
+      "views": 1430475,
+      "likes": 283754,
+      "comments": 409,
+      "shares": 55335,
+      "durationSec": null,
+      "postedAt": "2026-09-26T17:40:46.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715652180765658388",
+      "url": "https://www.tiktok.com/@frutascmd/video/7715652180765658388",
+      "caption": "PARTE 1 #frutas #frutasfalantes #drama #novelas #novelasdefrutas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4SzmAZo3cAV8EQrAEFfBCgPGfTA8II3VADiC1~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_a4578ca8&x-expires=1797015600&x-signature=otYTmLa%2FJvxwbG84b%2B6BomExA7Q%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "frutascmd",
+      "authorName": "FrutasCmd",
+      "authorFollowers": null,
+      "views": 932921,
+      "likes": 62001,
+      "comments": 1023,
+      "shares": 1036,
+      "durationSec": null,
+      "postedAt": "2026-12-05T15:00:00.000Z",
+      "hashtags": [
+        "frutas",
+        "frutasfalantes",
+        "drama",
+        "novelas",
+        "novelasdefrutas"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717748362627353877",
+      "url": "https://www.tiktok.com/@selora1824/video/7717748362627353877",
+      "caption": "کچھ لوگ بلکل  چاند کی طرح ہوتے بس دور سے ہی اچھے لگتے ہیں 🫠❤️‍🩹🥀🍃💫",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oU1qgGDANQr4FYoLecfBR0q7poaV5vE7AEBqrQ~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_1ac3b6b1&x-expires=1797015600&x-signature=Y6HQcddwM9Yi37vih3fUY7Q6Bzs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "selora1824",
+      "authorName": "🌙",
+      "authorFollowers": null,
+      "views": 426,
+      "likes": 27,
+      "comments": 3,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-10T18:45:27.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7684390650552274184",
+      "url": "https://www.tiktok.com/@maisreceitas/video/7684390650552274184",
+      "caption": "Coxinha com massa de mandioca  Ingredientes  Recheio  500g de peito de frango cozido e desfiado  Alho  Cebola  1 caldo de galinha  Colorau  Água  Creme de leite  Sal à gosto  Massa  1kg de mandioca  1 colher de margarina  Sal  Se quiser pode temperar também  Dica: não coloca muita água pra cozinha a mandioca, pra mim 10 minutos foi suficiente pra chegar no ponto, lembrando que tem que tirar a pressa da panela, não deixa sair sozinha  Pra empanar 2 ovos é farinha Panko  Modo de preparo: no vídeo  #culinaria #receita #coxinhadefrango #deliciasemdobro",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMCiAcXSgFuBsINDIVEDnMf7ImYRAfnWD4kSfj~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_23861d2f&x-expires=1797015600&x-signature=NoilsXNafLF9QoUaRSvIPpGzB3Q%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "maisreceitas",
+      "authorName": "Delismar Cardoso",
+      "authorFollowers": null,
+      "views": 2519944,
+      "likes": 282308,
+      "comments": 2113,
+      "shares": 27277,
+      "durationSec": null,
+      "postedAt": "2026-09-11T21:20:28.000Z",
+      "hashtags": [
+        "culinaria",
+        "receita",
+        "coxinhadefrango",
+        "deliciasemdobro"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716487832042360078",
+      "url": "https://www.tiktok.com/@megaamerican/video/7716487832042360078",
+      "caption": "behind the scenes",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oAE6dAjIIHAfRQAsAWAAOYqrkEFIkeLDPWbe4j~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_a02b4aba&x-expires=1797015600&x-signature=sj4fdtmXlCXZmM6kiSuZ9KfdsT8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "megaamerican",
+      "authorName": "mega",
+      "authorFollowers": null,
+      "views": 33092392,
+      "likes": 4536192,
+      "comments": 22463,
+      "shares": 257280,
+      "durationSec": null,
+      "postedAt": "2026-12-07T09:15:13.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715177307115179285",
+      "url": "https://www.tiktok.com/@oscar_beingoscar/video/7715177307115179285",
+      "caption": "Unboxed Oscar’s pajama party 😹 📦 #kitten #kittensoftiktok #kittycat #cat #catlover",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogOVECEPQB9A3AJ9q1aRPqIDiBxiaI06XYHwc~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_147d67e1&x-expires=1797015600&x-signature=wxylMH77DuizjO7lRVRXIAzQFUI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "oscar_beingoscar",
+      "authorName": "Oscar Things",
+      "authorFollowers": null,
+      "views": 219558777,
+      "likes": 21843849,
+      "comments": 166482,
+      "shares": 14578349,
+      "durationSec": null,
+      "postedAt": "2026-12-03T20:28:27.000Z",
+      "hashtags": [
+        "kitten",
+        "kittensoftiktok",
+        "kittycat",
+        "cat",
+        "catlover"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7696938829533547790",
+      "url": "https://www.tiktok.com/@xxxggrriill6/video/7696938829533547790",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oADR7S3gIBY0JEEzSfRBEOlDBT4QQgmJAeAFFq~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_b2008fad&x-expires=1797015600&x-signature=wB4H2LQif05GR7qEokbQvJo5HxM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "xxxggrriill6",
+      "authorName": "xxxggrriill6",
+      "authorFollowers": null,
+      "views": 1140823,
+      "likes": 52675,
+      "comments": 1760,
+      "shares": 1149,
+      "durationSec": null,
+      "postedAt": "2026-10-15T16:53:55.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7700236895942479124",
+      "url": "https://www.tiktok.com/@duartestories/video/7700236895942479124",
+      "caption": "COMPILADO LARANJINHA 🍊 | EP 1 ATÉ O EP 15 #historiadefrutas #frutas #ia #inteligenciaartificial #historia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocLCB3AGmFIWACUAGqq3V7gAiEIefBGDQ5cW6V~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_06fb6ab1&x-expires=1797015600&x-signature=ByGMLKJAIyzU7MVLYWCSLG7zxjc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "duartestories",
+      "authorName": "Duarte Stories",
+      "authorFollowers": null,
+      "views": 1797912,
+      "likes": 162965,
+      "comments": 1072,
+      "shares": 6236,
+      "durationSec": null,
+      "postedAt": "2026-10-24T14:11:59.000Z",
+      "hashtags": [
+        "historiadefrutas",
+        "frutas",
+        "ia",
+        "inteligenciaartificial",
+        "historia"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7685893566052273426",
+      "url": "https://www.tiktok.com/@hortas_ideias/video/7685893566052273426",
+      "caption": "Forma fácil de cultivar em garrafas  #horta #hortaemcasa #hortaorganica",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogUixcaGDQe4Kp4dA0FHcxRvtBf5qMBQEogTEq~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_94e4eac9&x-expires=1797015600&x-signature=yLz%2FdlUH%2F7laNYjcYrJoZ%2FeJjrs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "hortas_ideias",
+      "authorName": "Hortas Ideias",
+      "authorFollowers": null,
+      "views": 5431342,
+      "likes": 192053,
+      "comments": 2527,
+      "shares": 60770,
+      "durationSec": null,
+      "postedAt": "2026-09-16T11:14:04.000Z",
+      "hashtags": [
+        "horta",
+        "hortaemcasa",
+        "hortaorganica"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717419998771154194",
+      "url": "https://www.tiktok.com/@ghostg6767/video/7717419998771154194",
+      "caption": "que resenha absurda hein KKKK #resenha #aura #tuff #chapionsleague #narracao",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAiIwYjIAFGyAN11siOTC9ihZB1KfsABICAPcq~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=1e8a807e&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=ZOcVGwuCkI02QP2hJm6o7zdRKEs%3D",
+      "author": "ghostg6767",
+      "authorName": "GhostG",
+      "authorFollowers": null,
+      "views": 192936,
+      "likes": 37499,
+      "comments": 273,
+      "shares": 11482,
+      "durationSec": null,
+      "postedAt": "2026-12-09T21:31:21.000Z",
+      "hashtags": [
+        "resenha",
+        "aura",
+        "tuff",
+        "chapionsleague",
+        "narracao"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717302424817388801",
+      "url": "https://www.tiktok.com/@animacaonarrada/video/7717302424817388801",
+      "caption": "O nível absurdo desses desenhos antigos é genial! #cartoon #desenhosanimados #desenho #desenhoanimado #animacao",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQcB1bDIFLgwGXZFvROQAB5EPk6IIUCfgrVfdE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=3590463f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=Mlr7j4%2BSvT0GoiZLdxj8v6M5tlw%3D",
+      "author": "animacaonarrada",
+      "authorName": "Animação Narrada",
+      "authorFollowers": null,
+      "views": 299407,
+      "likes": 9437,
+      "comments": 52,
+      "shares": 434,
+      "durationSec": null,
+      "postedAt": "2026-12-09T13:54:56.000Z",
+      "hashtags": [
+        "cartoon",
+        "desenhosanimados",
+        "desenho",
+        "desenhoanimado",
+        "animacao"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717422107843497237",
+      "url": "https://www.tiktok.com/@leton_da.start/video/7717422107843497237",
+      "caption": "Fui numa final 😂 #humor #narraçaoengraçada #futbol",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okAtIXByjAOfUm6rZHjQuZyiD47iIC1YAIwArO~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=b6883936&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=gSdjfL8Mje73IAGdfK%2ByVuJzN9c%3D",
+      "author": "leton_da.start",
+      "authorName": "leton_da_start",
+      "authorFollowers": null,
+      "views": 49918,
+      "likes": 7375,
+      "comments": 73,
+      "shares": 86,
+      "durationSec": null,
+      "postedAt": "2026-12-09T21:39:25.000Z",
+      "hashtags": [
+        "humor",
+        "narraçaoengraçada",
+        "futbol"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717432987339459841",
+      "url": "https://www.tiktok.com/@futeboldublado01/video/7717432987339459841",
+      "caption": "SOSA DECIDIU DE NOVO! 😱🔥 Sosa decidiu de novo, sem ângulo nenhum!  😱 Palmeiras 2x1 Toluca na Copa Intercontinental — narração zueira 🎙️😂 #palmeiras #toluca #futebol #dublagem #futeboldublado01",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ok9Wf9iOAAANArofAQLMMUoG3etPAW6IDEEBng~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=202760c2&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=Xagz4mjPdA4Zb%2FZ85HEtcm2crbs%3D",
+      "author": "futeboldublado01",
+      "authorName": "Futebol Dublado",
+      "authorFollowers": null,
+      "views": 60054,
+      "likes": 5209,
+      "comments": 47,
+      "shares": 432,
+      "durationSec": null,
+      "postedAt": "2026-12-09T22:22:13.000Z",
+      "hashtags": [
+        "palmeiras",
+        "toluca",
+        "futebol",
+        "dublagem",
+        "futeboldublado01"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717442529502776597",
+      "url": "https://www.tiktok.com/@frumanity/video/7717442529502776597",
+      "caption": "Parte 2 | Os cabelos foram revelados… #frutas #historia #historiadasfrutas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8YAB3Ia6hEAxIiZkvF9cvqcWFiT3B4PnsX1S~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=08a194b7&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=uYqqxhV6Vejxc0haEiiphBJBhwo%3D",
+      "author": "frumanity",
+      "authorName": "frumanity",
+      "authorFollowers": null,
+      "views": 719315,
+      "likes": 108584,
+      "comments": 930,
+      "shares": 1164,
+      "durationSec": null,
+      "postedAt": "2026-12-09T22:58:40.000Z",
+      "hashtags": [
+        "frutas",
+        "historia",
+        "historiadasfrutas"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717337233736338719",
+      "url": "https://www.tiktok.com/@malanga.kyong/video/7717337233736338719",
+      "caption": "#fruitstory #aistory #aifruit #fruit #frutas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/okWrIQFD4ESbFiNyDBDAQ1GxRjrgfBAE0XEPfW~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=ccfdbe59&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=OAwbLLBSHnPXC37OcB%2B0u1IEvCw%3D",
+      "author": "malanga.kyong",
+      "authorName": "Fruit Drama",
+      "authorFollowers": null,
+      "views": 648535,
+      "likes": 22570,
+      "comments": 75,
+      "shares": 164,
+      "durationSec": null,
+      "postedAt": "2026-12-09T16:10:08.000Z",
+      "hashtags": [
+        "fruitstory",
+        "aistory",
+        "aifruit",
+        "fruit",
+        "frutas"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715256714529869108",
+      "url": "https://www.tiktok.com/@pedrooooo.azedo/video/7715256714529869108",
+      "caption": "#fyp #foryou #boquenilce #ia  #tiktok",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oA8QgfEQkIKMB4rQvFhxE3EvkDpkf6AOREBiAc~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=f2814f7c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=a8FUP3KEuQ5EomXHAZYGD7Fz%2Fnw%3D",
+      "author": "pedrooooo.azedo",
+      "authorName": "• Vieira |🍏🔱‼️ MULTIFANDON",
+      "authorFollowers": null,
+      "views": 158822,
+      "likes": 18740,
+      "comments": 683,
+      "shares": 4303,
+      "durationSec": null,
+      "postedAt": "2026-12-04T01:36:37.000Z",
+      "hashtags": [
+        "fyp",
+        "foryou",
+        "boquenilce",
+        "ia",
+        "tiktok"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715556603524648210",
+      "url": "https://www.tiktok.com/@iauniversal_/video/7715556603524648210",
+      "caption": "#novelinhastiktok #frutas #ia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o07YE2EQQBgrh9Ef7UFUmvoCSemoxEARDByRMy~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=3c3ad6a6&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=fZnzWg6cG4HMTCaDLFSyuOG4sms%3D",
+      "author": "iauniversal_",
+      "authorName": "IAUniversal",
+      "authorFollowers": null,
+      "views": 272224,
+      "likes": 13503,
+      "comments": 176,
+      "shares": 258,
+      "durationSec": null,
+      "postedAt": "2026-12-04T21:00:18.000Z",
+      "hashtags": [
+        "novelinhastiktok",
+        "frutas",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717092466964434183",
+      "url": "https://www.tiktok.com/@g1/video/7717092466964434183",
+      "caption": "Tecnologia e segurança - O presidente da Microsoft cobrou medidas urgentes e cooperação internacional para regular a inteligência artificial. Brad Smith alertou que a IA está saindo do controle e agindo cada vez mais de forma autônoma. O diretor recomendou proibir empresas privadas de usarem ferramentas de IA que consigam furar barreiras de criptografia e fazer ataques cibernéticos. O presidente da Microsoft também pediu que o Congresso americano aprove leis de segurança para o setor no primeiro semestre de 2027. Veja mais no #g1. #tiktoknotícias #inteligênciaartificial #microsoft #regulação",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogAAB7iIEAw1rLjvEniKYYAQIqeoxBAEBBEKAx~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=v3_d287cf3b&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797015600&x-signature=k6o4Pss3XOu2asB5IhkMg7q1Fgw%3D",
+      "author": "g1",
+      "authorName": "g1",
+      "authorFollowers": null,
+      "views": 1493703,
+      "likes": 135345,
+      "comments": 4749,
+      "shares": 15939,
+      "durationSec": null,
+      "postedAt": "2026-12-09T00:20:28.000Z",
+      "hashtags": [
+        "g1",
+        "tiktoknotícias",
+        "inteligênciaartificial",
+        "microsoft",
+        "regulação"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717397842054204711",
+      "url": "https://www.tiktok.com/@aquiaitomate2/video/7717397842054204711",
+      "caption": "🍅 Letizia y Felipe se la gozan, cariños míos! @🌹belinda🌹  #letizia #reyes #felipe  Parodia generada con inteligencia artificial en @magnific_ai",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/ogFRHA2rGAhRDL4AEf8bARtCmgZfIADAE1SQED~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my2&item=7717397842054204711&ps=933b5bde&refresh_token=v3_51155ee8&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797015600&x-signature=CHKLXmaXDQ6n%2B9pdRwQMyaiwZnk%3D",
+      "author": "aquiaitomate2",
+      "authorName": "Aquí AI Tomate",
+      "authorFollowers": null,
+      "views": 1347947,
+      "likes": 73587,
+      "comments": 2127,
+      "shares": 86104,
+      "durationSec": null,
+      "postedAt": "2026-12-09T20:05:16.000Z",
+      "hashtags": [
+        "letizia",
+        "reyes",
+        "felipe"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717118906724289800",
+      "url": "https://www.tiktok.com/@vocemoggaria/video/7717118906724289800",
+      "caption": "CLAUDE E EL GATO #fyp #vocemoggaria #superhero #elhero #elgato",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogkAkiPzIIEXpP4l9YaiBYBXtoisAPxdortA2~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=v3_6a05c4ad&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797015600&x-signature=rpSDXFCpiUQDDFM6Auz7W9EwqKQ%3D",
+      "author": "vocemoggaria",
+      "authorName": "RESENHAVERSE",
+      "authorFollowers": null,
+      "views": 210985,
+      "likes": 65293,
+      "comments": 994,
+      "shares": 27186,
+      "durationSec": null,
+      "postedAt": "2026-12-09T02:03:03.000Z",
+      "hashtags": [
+        "fyp",
+        "vocemoggaria",
+        "superhero",
+        "elhero",
+        "elgato"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716486109231992085",
+      "url": "https://www.tiktok.com/@douglasmaccord/video/7716486109231992085",
+      "caption": "Seu \"obrigado\" pro ChatGPT gasta luz e água. Se 1 em cada 25 mensagens for educada, são 100 milhões por dia: o consumo de umas 6 mil casas brasileiras e 32 caixas d'água de mil litros. O Sam Altman diz que são dezenas de milhões de dólares bem gastos. Nunca se sabe. Você agradece ou vai direto ao ponto? Cenas desenhadas por nós, só para ilustrar. #chatgpt #inteligenciaartificial #curiosidades",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oIqwCezIGGkWLeff7WIdOzI0LFQQ1wGA9U7M5S~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=v3_79b71102&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797015600&x-signature=S7uKB%2BIkcjdFCPF8A%2FCBdKTPogs%3D",
+      "author": "douglasmaccord",
+      "authorName": "Douglas Mac Cord",
+      "authorFollowers": null,
+      "views": 685163,
+      "likes": 59603,
+      "comments": 1099,
+      "shares": 7997,
+      "durationSec": null,
+      "postedAt": "2026-12-07T09:07:09.000Z",
+      "hashtags": [
+        "chatgpt",
+        "inteligenciaartificial",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716273728451054849",
+      "url": "https://www.tiktok.com/@celes_storys5/video/7716273728451054849",
+      "caption": "𝐇𝐢𝐬𝐭𝐨𝐫𝐢𝐚𝐬 𝐝𝐞 𝐭𝐞𝐫𝐫𝐨𝐫 👹┆𝐡𝐨𝐥𝐚𝐚𝐚𝐚 𝐜𝐡𝐢𝐜𝐚𝐬 𝐂𝐨𝐦𝐨 𝐞𝐬 𝐭𝐚𝐧 𝐞𝐬 𝐩𝐞𝐫𝐨 𝐪𝐮𝐞 𝐛𝐢𝐞𝐧 𝐆𝐫𝐚𝐜𝐢𝐚𝐬 𝐩𝐨𝐫 𝐄𝐥 𝐚𝐩𝐨𝐲𝐨𝐨𝐨𝐨 𝐥𝐨𝐬 𝐚𝐦𝐨 𝐲𝐚 𝐥𝐥𝐞𝐛𝐚𝐦𝐨𝐬 𝐚𝐥𝐨𝐬 𝟐𝟎𝟎𝐤 𝐎𝐌𝐆 𝐆𝐫𝐚𝐜𝐢𝐚𝐬𝐬𝐬𝐬𝐬 💗┆CD: Dulcecita💗",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owfRQET4AiHYQpKrquBfQK5bgDFIBrAbF4DcmE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=9193b334&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=g43Kgct6FBm%2FjNk5Jg79CcFWAfE%3D",
+      "author": "celes_storys5",
+      "authorName": "❄️ : ძ᥆᥎ᥱ .ᰔᩚ",
+      "authorFollowers": null,
+      "views": 996885,
+      "likes": 124678,
+      "comments": 1491,
+      "shares": 7258,
+      "durationSec": null,
+      "postedAt": "2026-12-06T19:23:47.000Z",
+      "hashtags": [],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717471357042167062",
+      "url": "https://www.tiktok.com/@daxsps1/video/7717471357042167062",
+      "caption": "Si una lechuza te llama por tu nombre en el rancho de tu abuela… NO le contestes 🦉 Son las 4:59, falta un minuto para que cante el gallo y hay dos abuelas: una tocando la puerta y otra acostada en su cama. Solo una es de verdad. ¿Qué haces? 👇 🅰️ Le abres a la abuela de afuera 🅱️ Le crees a la de adentro y esperas al gallo Comenta A o B y sigo la historia según lo que gane 👀 #historiasdeterror #leyendasmexicanas #mexicocity #curiosidades #latinosenusa",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oM7LmJK5IeWQAaAxLeMfzQf6srA9wGDxZAIAAW~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=6b29b386&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=UyLUTQ40444MfzlOxeMdkI7EMec%3D",
+      "author": "daxsps1",
+      "authorName": "Daxs",
+      "authorFollowers": null,
+      "views": 1321968,
+      "likes": 105871,
+      "comments": 2055,
+      "shares": 7980,
+      "durationSec": null,
+      "postedAt": "2026-12-10T00:50:55.000Z",
+      "hashtags": [
+        "historiasdeterror",
+        "leyendasmexicanas",
+        "mexicocity",
+        "curiosidades",
+        "latinosenusa"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716669397162642694",
+      "url": "https://www.tiktok.com/@falacomamari/video/7716669397162642694",
+      "caption": "E vamos de história paranormal, sobrenatural, de suspense,terror #amigas #terror #paranormal #historia #faculdade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYxIAdLIffqHDoWR2LjRIWISXGUleiA5jCCpko~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=1bc7991a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=37MqozqnM2zrNcn0n1gA2Bk76aA%3D",
+      "author": "falacomamari",
+      "authorName": "Mariana Almeida",
+      "authorFollowers": null,
+      "views": 226048,
+      "likes": 66029,
+      "comments": 640,
+      "shares": 1365,
+      "durationSec": null,
+      "postedAt": "2026-12-07T20:58:37.000Z",
+      "hashtags": [
+        "amigas",
+        "terror",
+        "paranormal",
+        "historia",
+        "faculdade"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717036738249592085",
+      "url": "https://www.tiktok.com/@itk_vida/video/7717036738249592085",
+      "caption": "#mih_angel47🥀🎃 história de terror✨️🎃🔪🥀#creppypasta#gachalife #gachatrend #tendencia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ok5wEUBGADAAbfACAGF2BRrAAExgLCGGInf5YE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=e27a6ee5&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=VhoupSs9xjah9LhD0wxypj9o73Q%3D",
+      "author": "itk_vida",
+      "authorName": "Mih_Angel🥀🎃✨️",
+      "authorFollowers": null,
+      "views": 69031,
+      "likes": 18995,
+      "comments": 221,
+      "shares": 424,
+      "durationSec": null,
+      "postedAt": "2026-12-08T20:44:05.000Z",
+      "hashtags": [
+        "mih_angel47",
+        "creppypasta",
+        "gachalife",
+        "gachatrend",
+        "tendencia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717137676922621204",
+      "url": "https://www.tiktok.com/@giox23.yt/video/7717137676922621204",
+      "caption": "Sobreviví a Santa Claus MALDITO en Minecraft Parte 3 #Minecraft #modsdeminecraft #mods #terror #santaclaus #navidad",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMLkcFDTVCBJMIAiFYEE7FCAsAYgW9AYGrfGeA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=f69ec88b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=gQWYe4CwoB8BhGMId7%2B35%2BrpPB0%3D",
+      "author": "giox23.yt",
+      "authorName": "Giox23YT",
+      "authorFollowers": null,
+      "views": 583467,
+      "likes": 53271,
+      "comments": 480,
+      "shares": 1207,
+      "durationSec": null,
+      "postedAt": "2026-12-09T16:00:00.000Z",
+      "hashtags": [
+        "minecraft",
+        "modsdeminecraft",
+        "mods",
+        "terror",
+        "santaclaus",
+        "navidad"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717426813282045191",
+      "url": "https://www.tiktok.com/@ree.franco/video/7717426813282045191",
+      "caption": "Conto macabro baseado no curta “Who Goes There?” #filmesdeterror #horrortok #terror #horror #contosmacabros",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogZxeA6IjIJAtoJeDAEAufGWAuNLIDl5EAQ2zM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=c994fbb4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=qTsRRFlC%2Bus6Q%2FNPQfx3EFZW4pA%3D",
+      "author": "ree.franco",
+      "authorName": "Regina Franco",
+      "authorFollowers": null,
+      "views": 184158,
+      "likes": 30433,
+      "comments": 210,
+      "shares": 883,
+      "durationSec": null,
+      "postedAt": "2026-12-09T21:57:41.000Z",
+      "hashtags": [
+        "filmesdeterror",
+        "horrortok",
+        "terror",
+        "horror",
+        "contosmacabros"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716731716664085768",
+      "url": "https://www.tiktok.com/@matthz.emperor/video/7716731716664085768",
+      "caption": "JOGO DO CAPETA ( NOME: LOGO MALIGNO GIGANTE [HORROR]) #roblox #robloxhorror #terror #viralvideo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEI8dhliPpWjvXAAKnAlEhBJAVAPYAgWgAixa~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=29dc3cee&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=gOrwffLC770a1bv4OS6n1FEt%2B%2BY%3D",
+      "author": "matthz.emperor",
+      "authorName": "Matthz",
+      "authorFollowers": null,
+      "views": 117997,
+      "likes": 24834,
+      "comments": 202,
+      "shares": 4654,
+      "durationSec": null,
+      "postedAt": "2026-12-08T01:00:29.000Z",
+      "hashtags": [
+        "roblox",
+        "robloxhorror",
+        "terror",
+        "viralvideo"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715379715099430162",
+      "url": "https://www.tiktok.com/@jacksonsoaress22100/video/7715379715099430162",
+      "caption": "Haunted Tiktok uma criatura assustadora está atrás da porta #assustador #terror #horror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQfVrW6xKh8IEgy6DAgKK8HetyiAeLgGEXgCgs~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=519f9e9c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796950800&x-signature=4nEmDrQAHSciZQgoba1fVgd%2FAck%3D",
+      "author": "jacksonsoaress22100",
+      "authorName": "Jackson Sobrenatural",
+      "authorFollowers": null,
+      "views": 57743,
+      "likes": 2607,
+      "comments": 75,
+      "shares": 77,
+      "durationSec": null,
+      "postedAt": "2026-12-04T09:33:52.000Z",
+      "hashtags": [
+        "assustador",
+        "terror",
+        "horror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
