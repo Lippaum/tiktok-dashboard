@@ -1,0 +1,881 @@
+{
+  "collectedAt": "2026-12-11T10:04:42.138Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 35,
+  "estimatedUsd": 0.0088,
+  "keywords": [
+    "historiareal",
+    "conversasfakes",
+    "narracao",
+    "ia",
+    "inteligenciaartificial"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "historiareal",
+          "conversasfakes",
+          "narracao",
+          "ia",
+          "inteligenciaartificial"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 20
+    }
+  },
+  "items": [
+    {
+      "id": "7715014424301456646",
+      "url": "https://www.tiktok.com/@super.dica.de.prod/video/7715014424301456646",
+      "caption": "Esses fones de ouvido já usando algum tempo falo um pouco sobre a realidade#bluetooth #Fones de ouvido#música #movimento #jogo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osURDEgbImrAt8ENIBRPkUF2fENFPBfTu7AHy9~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_48d6b476&x-expires=1797069600&x-signature=Q3mSIOvdAz%2FANxVbcLLBHzcCDdg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "super.dica.de.prod",
+      "authorName": "Super dica de produto",
+      "authorFollowers": null,
+      "views": 4558684,
+      "likes": 25238,
+      "comments": 216,
+      "shares": 1888,
+      "durationSec": null,
+      "postedAt": "2026-12-03T09:56:29.000Z",
+      "hashtags": [
+        "bluetooth",
+        "fones",
+        "música",
+        "movimento",
+        "jogo"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715436068606053633",
+      "url": "https://www.tiktok.com/@fernandaferreira1033/video/7715436068606053633",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEAuBEErcE0ARRvIwtSfBFvEMDKTarIeEdDSug~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_12f0fa9f&x-expires=1797069600&x-signature=nuPG1lgO%2FKQGS1VSfvjvhrFKEeQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "fernandaferreira1033",
+      "authorName": "Fernanda Ferreira MM",
+      "authorFollowers": null,
+      "views": 503569,
+      "likes": 5864,
+      "comments": 1470,
+      "shares": 951,
+      "durationSec": null,
+      "postedAt": "2026-12-04T13:12:30.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709181802308537613",
+      "url": "https://www.tiktok.com/@bunkermind/video/7709181802308537613",
+      "caption": "A Complete Two-Storey Home Built in a Narrow Gap #DIY #campping #building #Home",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/osjnsHrdA6fQ4LEVaIkFEKifQCSfQvN8PADhIY~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_3faf8800&x-expires=1797069600&x-signature=Bm8HpHks0o1WiXjNabApkCn5eUQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "bunkermind",
+      "authorName": "Bunker Mind.",
+      "authorFollowers": null,
+      "views": 24361435,
+      "likes": 574124,
+      "comments": 9342,
+      "shares": 25588,
+      "durationSec": null,
+      "postedAt": "2026-11-17T16:43:43.000Z",
+      "hashtags": [
+        "diy",
+        "campping",
+        "building",
+        "home"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717951325480307999",
+      "url": "https://www.tiktok.com/@lucy.je0/video/7717951325480307999",
+      "caption": "#musteatinmycity #lunchinmycity",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oIAA0D8guRx6rEAKBrIEabiABuvosmgVi5vRj~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_7d370fda&x-expires=1797069600&x-signature=PeY%2BTXUwA%2BSdPSje%2Fy%2Fjb84Wdyc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lucy.je0",
+      "authorName": "Lucy je",
+      "authorFollowers": null,
+      "views": 49204,
+      "likes": 307,
+      "comments": 5,
+      "shares": 3,
+      "durationSec": null,
+      "postedAt": "2026-12-11T07:53:47.000Z",
+      "hashtags": [
+        "musteatinmycity",
+        "lunchinmycity"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715556447043538183",
+      "url": "https://www.tiktok.com/@qz1nn/video/7715556447043538183",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oEHOGweGQQpb7eWfcKLIIJVlTFcSvINxLUepQA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_f85ffbf3&x-expires=1797069600&x-signature=qmKtlN2h5S5Vq4gcZBlu2pYhCVA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "qz1nn",
+      "authorName": "￴ ￴￴",
+      "authorFollowers": null,
+      "views": 10396346,
+      "likes": 2297408,
+      "comments": 6684,
+      "shares": 225474,
+      "durationSec": null,
+      "postedAt": "2026-12-04T20:59:32.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7685012950817541397",
+      "url": "https://www.tiktok.com/@mariii_shop/video/7685012950817541397",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-v-97b414-sg/oAy4BfdADGSVFZlfemEpUWEaTFAINwFAen7IsP~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_8f419bac&x-expires=1797069600&x-signature=zJ6IzmVGfS64wS8rchaskIg7Xlw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mariii_shop",
+      "authorName": "Mariii Shop",
+      "authorFollowers": null,
+      "views": 46667,
+      "likes": 297,
+      "comments": 12,
+      "shares": 69,
+      "durationSec": null,
+      "postedAt": "2026-09-13T13:35:18.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7696938829533547790",
+      "url": "https://www.tiktok.com/@xxxggrriill6/video/7696938829533547790",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oADR7S3gIBY0JEEzSfRBEOlDBT4QQgmJAeAFFq~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_a8b77cac&x-expires=1797069600&x-signature=OoOmjMTfcGdEUiO0f8oSj3ffmCA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "xxxggrriill6",
+      "authorName": "xxxggrriill6",
+      "authorFollowers": null,
+      "views": 1148201,
+      "likes": 53145,
+      "comments": 1773,
+      "shares": 1163,
+      "durationSec": null,
+      "postedAt": "2026-10-15T16:53:55.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717373557793230101",
+      "url": "https://www.tiktok.com/@sheva.shop82/video/7717373557793230101",
+      "caption": "🤩 Obrigada pelo apoio de vocês 🤗 #fe #tiktokshop #motivaçao #flypシ",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYfRZceADCCE07Ax2zDk4WImMIhpRnjizF6IQf~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_4e803394&x-expires=1797069600&x-signature=%2FU913SC%2F9StJfhVjx26%2BL7gg3DA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "sheva.shop82",
+      "authorName": "🦅 💥Sheva Shop💥 🦅",
+      "authorFollowers": null,
+      "views": 64,
+      "likes": 10,
+      "comments": 6,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-09T18:31:00.000Z",
+      "hashtags": [
+        "fe",
+        "tiktokshop",
+        "motivaçao",
+        "flypシ"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717319491755068678",
+      "url": "https://www.tiktok.com/@linoensina.ingles/video/7717319491755068678",
+      "caption": "5 frases em inglês para falar ao telefone 📞🦁 Quem fala? = Who's this? Pode me ligar de volta? = Can you call me back? Não estou te ouvindo = I can't hear you A ligação caiu = The call dropped Um momento, por favor = One moment, please Comenta: qual você já precisou dizer ao telefone? O Lino está disponível no iPhone e no Android.",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-v-89e0aa-sg/oYEAZi4YajXTBbUAef0CLHv6gci3BAAIn11pED~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_5227dc6e&x-expires=1797069600&x-signature=ibEObITXPwgPYElNA%2BfZ5rxBCtQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "linoensina.ingles",
+      "authorName": "Lino ensina inglês",
+      "authorFollowers": null,
+      "views": 161,
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-09T15:01:02.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717938627036204319",
+      "url": "https://www.tiktok.com/@funs.clips0/video/7717938627036204319",
+      "caption": "https://vm.tiktok.com/ZSGYQpBWP/ This post is shared via TikTok Lite. Download TikTok Lite to enjoy more posts: https://www.tiktok.com/tiktoklite",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oA71fKQIEIAWbKN8eoXqbhwomHDfIIASMC0jAv~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_16368e75&x-expires=1797069600&x-signature=zPx9LTSMJg2NqPs3vb%2F%2B9xEuaGs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "funs.clips0",
+      "authorName": "Funs clips",
+      "authorFollowers": null,
+      "views": 8412,
+      "likes": 302,
+      "comments": 3,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-11T07:04:19.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717669777501703430",
+      "url": "https://www.tiktok.com/@davihair33/video/7717669777501703430",
+      "caption": "#curvatura3c #cobre",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osASAqAjliEAmCVEI1iB89f0IbNIwXBqAqaLWI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ca8e480b&x-expires=1797069600&x-signature=BJnTvdp1qZGLksqSCgOtPR1vNDQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "davihair33",
+      "authorName": "@davihair33",
+      "authorFollowers": null,
+      "views": 38,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-10T13:40:32.000Z",
+      "hashtags": [
+        "curvatura3c",
+        "cobre"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717746378163637512",
+      "url": "https://www.tiktok.com/@marli.mah4/video/7717746378163637512",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooTv1AyeeQEiDIgsoaLeGFAvm4rfHUgpGnGoR1~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_0ff7161c&x-expires=1797069600&x-signature=qQobrLwaBPNByXFUEi9Q6IDaUf8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "marli.mah4",
+      "authorName": "Marli mah",
+      "authorFollowers": null,
+      "views": 8,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-10T18:37:47.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7686291843075591438",
+      "url": "https://www.tiktok.com/@lovecorrre/video/7686291843075591438",
+      "caption": "#lovecore #kittens #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/og4ciBcyrq7L1xqaQwIUUAiMsvgEIax53iDrB~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_9618c949&x-expires=1797069600&x-signature=2Rw6bx8OTZQ1S9jJTIJpnirm0Nc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lovecorrre",
+      "authorName": "lovecorrre",
+      "authorFollowers": null,
+      "views": 8296502,
+      "likes": 481507,
+      "comments": 2165,
+      "shares": 52781,
+      "durationSec": null,
+      "postedAt": "2026-09-17T00:18:16.000Z",
+      "hashtags": [
+        "lovecore",
+        "kittens",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716177149945728262",
+      "url": "https://www.tiktok.com/@somewhere.505/video/7716177149945728262",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocBVAXBiwiAAUBqAE1iB6ivrIA5mweR7AKVLuK~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_e6ea2284&x-expires=1797069600&x-signature=3o6Prua%2FyicT9FckyJCVwXt9fR0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "somewhere.505",
+      "authorName": "￴￴￴￴￴￴￴",
+      "authorFollowers": null,
+      "views": 796754,
+      "likes": 292410,
+      "comments": 1694,
+      "shares": 34619,
+      "durationSec": null,
+      "postedAt": "2026-12-06T13:08:19.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711034302598876437",
+      "url": "https://www.tiktok.com/@mxteuszc/video/7711034302598876437",
+      "caption": "#frases #viral #pretoebranco",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owIRgUrAxgUSPPDDDBIGDAFgvjDBfgfyEGEUQO~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_1013b580&x-expires=1797069600&x-signature=1kkheb7twdoC9F8E6IDWxdqyeS0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mxteuszc",
+      "authorName": "mtpaz",
+      "authorFollowers": null,
+      "views": 907191,
+      "likes": 190172,
+      "comments": 667,
+      "shares": 40873,
+      "durationSec": null,
+      "postedAt": "2026-11-22T16:31:28.000Z",
+      "hashtags": [
+        "frases",
+        "viral",
+        "pretoebranco"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717434406893407506",
+      "url": "https://www.tiktok.com/@itsvictoriahale/video/7717434406893407506",
+      "caption": "O que a socorro de leite viu? #historias #storytime #historiasreais",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEcDEBAFUQPgIRHgboEGiWQd3MqTDffBc9Srzz~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=ec7bd1a3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=HX2YZvl7QR4i%2FqAcvb84zID8XpA%3D",
+      "author": "itsvictoriahale",
+      "authorName": "itsvictoriahale",
+      "authorFollowers": null,
+      "views": 385289,
+      "likes": 71367,
+      "comments": 4131,
+      "shares": 1492,
+      "durationSec": null,
+      "postedAt": "2026-12-09T22:27:17.000Z",
+      "hashtags": [
+        "historias",
+        "storytime",
+        "historiasreais"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717317545463680274",
+      "url": "https://www.tiktok.com/@xandy_1616/video/7717317545463680274",
+      "caption": "MICHAEL JACKSON CHOROU NUM BANHEIRO E CORTOU SEU CABELO EM CRISE??!!✂️😭🎩 para contribuir e ajudar o canal com novos projetos: 🟢pix:cesar.ceresular@gmail.com FANART-1✂️@bouquetofdaisiess FANART-2✂️@ds.santos63 FANART-3✂️fagunmoon200 FANART-4✂️tem de tudo FANART-5✂️anabeatriz.xd FANART-6✂️@ashel_.stend #michael #michaeljackson #yourockmyworld #heavencanwait #FY #fyppppppppppppppppppppppp #viralditiktok #viraltiktok",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/owAAxBAAhWiAYI8rlxAaDAxLaZEPwYoAlailk~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=63d52602&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=Vc8mhhUhHFljxQa%2FVM0K4qWDUwA%3D",
+      "author": "xandy_1616",
+      "authorName": "《XÄNDY》",
+      "authorFollowers": null,
+      "views": 252473,
+      "likes": 53840,
+      "comments": 352,
+      "shares": 1682,
+      "durationSec": null,
+      "postedAt": "2026-12-09T15:20:00.000Z",
+      "hashtags": [
+        "michael",
+        "michaeljackson",
+        "yourockmyworld",
+        "heavencanwait",
+        "fy",
+        "fyppppppppppppppppppppppp",
+        "viralditiktok",
+        "viraltiktok"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717689768171113749",
+      "url": "https://www.tiktok.com/@gessykoliveiraa/video/7717689768171113749",
+      "caption": "A história do batendo coxa é real kkkkkkkkk",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/osydxAQAEIbiiBYBUwiFCIDaVYv8a19gqBivq~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=d4b78be7&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=hGMPJ73xS4OMV2A%2F%2B7Rd4CBijTE%3D",
+      "author": "gessykoliveiraa",
+      "authorName": "gessykoliveiraa",
+      "authorFollowers": null,
+      "views": 363931,
+      "likes": 51587,
+      "comments": 134,
+      "shares": 1022,
+      "durationSec": null,
+      "postedAt": "2026-12-10T14:58:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715839992865524998",
+      "url": "https://www.tiktok.com/@shopbr09/video/7715839992865524998",
+      "caption": "#historiareal #fy #sigame #novelas #historiaemocionante #fypage",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAuEZDYAlia5BqiisXAYAIDQLANAnXv8AAUYx~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=3fa8641a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=oWvKPiOsHQYcjLBjeN4eCnOpg6Q%3D",
+      "author": "shopbr09",
+      "authorName": "Shop Br09",
+      "authorFollowers": null,
+      "views": 232824,
+      "likes": 13172,
+      "comments": 324,
+      "shares": 266,
+      "durationSec": null,
+      "postedAt": "2026-12-05T15:23:12.000Z",
+      "hashtags": [
+        "historiareal",
+        "fy",
+        "sigame",
+        "novelas",
+        "historiaemocionante",
+        "fypage"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716520202107686196",
+      "url": "https://www.tiktok.com/@historiasfakewpp/video/7716520202107686196",
+      "caption": "A \"Madrasta\" PT 2 #historiasfake #fakechatss #historias #historiaswhatsapp #conversasdewhats",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUEfx9EgUlAF0EplA0R9hFfSAWDvBCAIBAbrNW~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=59820e3c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=8CyiHmlWpuhnRfpGsOVBa%2BTE8vk%3D",
+      "author": "historiasfakewpp",
+      "authorName": "Fakechatss",
+      "authorFollowers": null,
+      "views": 51014,
+      "likes": 1919,
+      "comments": 14,
+      "shares": 8,
+      "durationSec": null,
+      "postedAt": "2026-12-07T11:19:32.000Z",
+      "hashtags": [
+        "historiasfake",
+        "fakechatss",
+        "historias",
+        "historiaswhatsapp",
+        "conversasdewhats"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715838735870381318",
+      "url": "https://www.tiktok.com/@historiasfakewpp/video/7715838735870381318",
+      "caption": "Compras para a ex PT Final #fakechatss #historiaswhatsapp #historiasfake #historias #conversasdewhats",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUavBEZA0IYHAAlA0LAqyADiBxMQaBKmi6REU~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=dcb28e5c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=jpa98u9T5ynKqJh6CdRSLH7xPMc%3D",
+      "author": "historiasfakewpp",
+      "authorName": "Fakechatss",
+      "authorFollowers": null,
+      "views": 26363,
+      "likes": 1394,
+      "comments": 17,
+      "shares": 5,
+      "durationSec": null,
+      "postedAt": "2026-12-05T15:15:07.000Z",
+      "hashtags": [
+        "fakechatss",
+        "historiaswhatsapp",
+        "historiasfake",
+        "historias",
+        "conversasdewhats"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716916316036254996",
+      "url": "https://www.tiktok.com/@historiasfakewpp/video/7716916316036254996",
+      "caption": "A \"Madrasta\" PT Final #historiaswhatsapp #conversasdewhats #historiasfake #fakechatss #historias",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oolIIffvGAcjDWAQAR2EAXE4fDLFI81qWp5wAA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=c38792d9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=JOzxjs9LaD35dHqETycqhT21MJs%3D",
+      "author": "historiasfakewpp",
+      "authorName": "Fakechatss",
+      "authorFollowers": null,
+      "views": 21180,
+      "likes": 1107,
+      "comments": 10,
+      "shares": 3,
+      "durationSec": null,
+      "postedAt": "2026-12-08T12:56:38.000Z",
+      "hashtags": [
+        "historiaswhatsapp",
+        "conversasdewhats",
+        "historiasfake",
+        "fakechatss",
+        "historias"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716584224387566855",
+      "url": "https://www.tiktok.com/@gta.vi086/video/7716584224387566855",
+      "caption": "Penúltima parte #fakechat #foryou #viral #historias",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owDbAoAfIEzNpEE6nfjOI9qDrTKenAjXAOAAFW~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=86082b84&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=9Gsdk1%2BY2UDfnxyFntSZGgYUFG4%3D",
+      "author": "gta.vi086",
+      "authorName": "Kyo_kyo",
+      "authorFollowers": null,
+      "views": 7559,
+      "likes": 283,
+      "comments": 4,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-07T15:28:05.000Z",
+      "hashtags": [
+        "fakechat",
+        "foryou",
+        "viral",
+        "historias"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715896838020189448",
+      "url": "https://www.tiktok.com/@mundonarrado._/video/7715896838020189448",
+      "caption": "Publicação 1 | Na minha cidade, sua sombra entrega de quem você gosta 👀 E aí, quem tava na janela?  #mundonarrado #historiasanimadas #animacao #historia #amor",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4sIBiwTIx1CTOC2IAUPoqimJinsXAvi6UAPet~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=fa0d430f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=A1%2FknPjQd3gvaR1hGCpsKDpv1oo%3D",
+      "author": "mundonarrado._",
+      "authorName": "Mundo Narrado",
+      "authorFollowers": null,
+      "views": 231350,
+      "likes": 18435,
+      "comments": 326,
+      "shares": 611,
+      "durationSec": null,
+      "postedAt": "2026-12-05T19:00:38.000Z",
+      "hashtags": [
+        "mundonarrado",
+        "historiasanimadas",
+        "animacao",
+        "historia",
+        "amor"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717422107843497237",
+      "url": "https://www.tiktok.com/@leton_da.start/video/7717422107843497237",
+      "caption": "Fui numa final 😂 #humor #narraçaoengraçada #futbol",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okAtIXByjAOfUm6rZHjQuZyiD47iIC1YAIwArO~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=decd578c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=pphdVD2Q%2FasBUlnUWrb6KHFDk5g%3D",
+      "author": "leton_da.start",
+      "authorName": "leton_da_start",
+      "authorFollowers": null,
+      "views": 56991,
+      "likes": 8342,
+      "comments": 80,
+      "shares": 103,
+      "durationSec": null,
+      "postedAt": "2026-12-09T21:39:25.000Z",
+      "hashtags": [
+        "humor",
+        "narraçaoengraçada",
+        "futbol"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717432987339459841",
+      "url": "https://www.tiktok.com/@futeboldublado01/video/7717432987339459841",
+      "caption": "SOSA DECIDIU DE NOVO! 😱🔥 Sosa decidiu de novo, sem ângulo nenhum!  😱 Palmeiras 2x1 Toluca na Copa Intercontinental — narração zueira 🎙️😂 #palmeiras #toluca #futebol #dublagem #futeboldublado01",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ok9Wf9iOAAANArofAQLMMUoG3etPAW6IDEEBng~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=b4b5fa4a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=%2F0j0Buwx4s80KPhhy%2BXCDMUMIu0%3D",
+      "author": "futeboldublado01",
+      "authorName": "Futebol Dublado",
+      "authorFollowers": null,
+      "views": 61856,
+      "likes": 5372,
+      "comments": 49,
+      "shares": 452,
+      "durationSec": null,
+      "postedAt": "2026-12-09T22:22:13.000Z",
+      "hashtags": [
+        "palmeiras",
+        "toluca",
+        "futebol",
+        "dublagem",
+        "futeboldublado01"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717298592117001473",
+      "url": "https://www.tiktok.com/@puranarracao/video/7717298592117001473",
+      "caption": "“Olha a napa dele. Já tá cheirando a primavera do ano que vem!” 😂😂😂 O jogo para o mestre @silvioluizbarbas era só um detalhe! Saudades dessa lenda!  Imagens: TV Record YouTube: Arquivo Santista #silvioluiz #raiz #anos80 #locutor #puranarracao",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4AiwW8iE99CKZjBgZ9BfAqI0XAiAAKwAMg1Is~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=a86f3fbc&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=Vy3wnqWfvKJR69%2B5II9qRcPggBw%3D",
+      "author": "puranarracao",
+      "authorName": "Pura Narração",
+      "authorFollowers": null,
+      "views": 167391,
+      "likes": 5102,
+      "comments": 432,
+      "shares": 1331,
+      "durationSec": null,
+      "postedAt": "2026-12-09T13:40:03.000Z",
+      "hashtags": [
+        "silvioluiz",
+        "raiz",
+        "anos80",
+        "locutor",
+        "puranarracao"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717687262271606036",
+      "url": "https://www.tiktok.com/@instantia_/video/7717687262271606036",
+      "caption": "O sabonete - Temporada 2 Parte 9 #ia #frutas #viral #trend #viralizar",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ow5EefratgbRD6AIA55EAWCcuBGFEOttryu7AA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=25db2c4c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=2rc1Um4CX44ITQSOrgTEiaMOBwY%3D",
+      "author": "instantia_",
+      "authorName": "Instant IA",
+      "authorFollowers": null,
+      "views": 363033,
+      "likes": 54368,
+      "comments": 734,
+      "shares": 1103,
+      "durationSec": null,
+      "postedAt": "2026-12-10T14:48:19.000Z",
+      "hashtags": [
+        "ia",
+        "frutas",
+        "viral",
+        "trend",
+        "viralizar"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717112688823782677",
+      "url": "https://www.tiktok.com/@obillysabe3/video/7717112688823782677",
+      "caption": "A Inteligência artificial do tiktok ta POSSUÍDA! #inteligenciaartificial #investigandovideos",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEHMDf3eIE9oIPsexAWAFEsYE2jWAAxBAD4AIW~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=3c490ae5&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=SzPJZf18bU2t0u%2FTeXcvgMLEG6Y%3D",
+      "author": "obillysabe3",
+      "authorName": "O Billy Sabe",
+      "authorFollowers": null,
+      "views": 174309,
+      "likes": 11112,
+      "comments": 21483,
+      "shares": 907,
+      "durationSec": null,
+      "postedAt": "2026-12-09T01:38:43.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "investigandovideos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717705132552506625",
+      "url": "https://www.tiktok.com/@hw.jokeria/video/7717705132552506625",
+      "caption": "A saga do sabonete do 1 ao 10 #IA #cenas #trechos #novelasdeia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEfDadLAAABiADwM9pB5O1IRjEASHyIHWiPCAy~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=2a0e1051&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=m3HzQCW0vbaYS7P5a6bJ9LN%2BcF8%3D",
+      "author": "hw.jokeria",
+      "authorName": "Joker ai",
+      "authorFollowers": null,
+      "views": 84049,
+      "likes": 5117,
+      "comments": 70,
+      "shares": 312,
+      "durationSec": null,
+      "postedAt": "2026-12-10T15:57:56.000Z",
+      "hashtags": [
+        "ia",
+        "cenas",
+        "trechos",
+        "novelasdeia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717024686000934162",
+      "url": "https://www.tiktok.com/@toonverseia_x/video/7717024686000934162",
+      "caption": "Ele escondeu sua verdadeira beleza pra provar sua namorada | parte 4 #fyp #viral #foryou #ia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogQAeBfEsgGRrZKcQICERiA1AYEmFhEAD5AGYY~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=67e92deb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=qda2m21WQiAJ2heI8D2SDIUKGbY%3D",
+      "author": "toonverseia_x",
+      "authorName": "ToonVerseIA",
+      "authorFollowers": null,
+      "views": 188624,
+      "likes": 20471,
+      "comments": 121,
+      "shares": 249,
+      "durationSec": null,
+      "postedAt": "2026-12-08T20:30:00.000Z",
+      "hashtags": [
+        "fyp",
+        "viral",
+        "foryou",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715949797558996245",
+      "url": "https://www.tiktok.com/@bylauraviana/video/7715949797558996245",
+      "caption": "COMPARTILHEM E COPIEM O LINK!! #ia #natureza #onu #impactoambiental #foryou",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/os4URrmUFQcEEjZOBAQfW15fUGXgoFQDGZpB4I~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=b9d8b070&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=GR9z52f9GQ254%2BlmK3vVZlvQPe8%3D",
+      "author": "bylauraviana",
+      "authorName": "laura viana",
+      "authorFollowers": null,
+      "views": 2216213,
+      "likes": 784529,
+      "comments": 33481,
+      "shares": 108836,
+      "durationSec": null,
+      "postedAt": "2026-12-05T22:26:05.000Z",
+      "hashtags": [
+        "ia",
+        "natureza",
+        "onu",
+        "impactoambiental",
+        "foryou"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717092466964434183",
+      "url": "https://www.tiktok.com/@g1/video/7717092466964434183",
+      "caption": "Tecnologia e segurança - O presidente da Microsoft cobrou medidas urgentes e cooperação internacional para regular a inteligência artificial. Brad Smith alertou que a IA está saindo do controle e agindo cada vez mais de forma autônoma. O diretor recomendou proibir empresas privadas de usarem ferramentas de IA que consigam furar barreiras de criptografia e fazer ataques cibernéticos. O presidente da Microsoft também pediu que o Congresso americano aprove leis de segurança para o setor no primeiro semestre de 2027. Veja mais no #g1. #tiktoknotícias #inteligênciaartificial #microsoft #regulação",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogAAB7iIEAw1rLjvEniKYYAQIqeoxBAEBBEKAx~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=e09a56f4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=Pj3SsAW%2FaROpHiEZyLLGxvrQojU%3D",
+      "author": "g1",
+      "authorName": "g1",
+      "authorFollowers": null,
+      "views": 1670311,
+      "likes": 150751,
+      "comments": 5233,
+      "shares": 17749,
+      "durationSec": null,
+      "postedAt": "2026-12-09T00:20:28.000Z",
+      "hashtags": [
+        "g1",
+        "tiktoknotícias",
+        "inteligênciaartificial",
+        "microsoft",
+        "regulação"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716486109231992085",
+      "url": "https://www.tiktok.com/@douglasmaccord/video/7716486109231992085",
+      "caption": "Seu \"obrigado\" pro ChatGPT gasta luz e água. Se 1 em cada 25 mensagens for educada, são 100 milhões por dia: o consumo de umas 6 mil casas brasileiras e 32 caixas d'água de mil litros. O Sam Altman diz que são dezenas de milhões de dólares bem gastos. Nunca se sabe. Você agradece ou vai direto ao ponto? Cenas desenhadas por nós, só para ilustrar. #chatgpt #inteligenciaartificial #curiosidades",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oIqwCezIGGkWLeff7WIdOzI0LFQQ1wGA9U7M5S~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=07a00913&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=8cpwVoOFkgBZE4v7DroMG7huBDo%3D",
+      "author": "douglasmaccord",
+      "authorName": "Douglas Mac Cord",
+      "authorFollowers": null,
+      "views": 697785,
+      "likes": 60540,
+      "comments": 1116,
+      "shares": 8172,
+      "durationSec": null,
+      "postedAt": "2026-12-07T09:07:09.000Z",
+      "hashtags": [
+        "chatgpt",
+        "inteligenciaartificial",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717092446395518226",
+      "url": "https://www.tiktok.com/@izabela.anholett/video/7717092446395518226",
+      "caption": "Raul Victor, de 16 anos, aluno de escola pública no interior do Ceará, criou uma IA com 94,5 por cento de precisão para prever chuvas e foi para a maior competição científica do mundo. Ele cruzou mais de 40 mil dados meteorológicos de 44 anos com o conhecimento dos Profetas da Chuva do sertão, transformando sinais de animais, plantas e clima em um sistema que ajuda pequenos agricultores a plantar na hora certa. Com isso, venceu o Prêmio Jovem Cientista 2025 e conquistou vaga na Regeneron ISEF. Enquanto muita gente subestima a escola pública, um adolescente cearense transformou tradição popular em ciência premiada no mundo inteiro. Mande este vídeo agora para aquele amigo ou primo que precisa de inspiração para levar os estudos a sério. #InteligenciaArtificial #Ceara #EscolaPublica #Ciencia #Tecnologia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8nB0vEYxwrKBhAIAD6iAeBKnAjiE7Nv128yAA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=a4b36dc6&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797004800&x-signature=ZDZaU2MSR0zV985hc3df0RzDFm8%3D",
+      "author": "izabela.anholett",
+      "authorName": "Izabela Anholett",
+      "authorFollowers": null,
+      "views": 297809,
+      "likes": 40333,
+      "comments": 968,
+      "shares": 5596,
+      "durationSec": null,
+      "postedAt": "2026-12-09T10:45:00.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "ceara",
+        "escolapublica",
+        "ciencia",
+        "tecnologia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
