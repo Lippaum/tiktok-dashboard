@@ -1,0 +1,908 @@
+{
+  "collectedAt": "2026-12-13T12:55:15.086Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 35,
+  "estimatedUsd": 0.0088,
+  "keywords": [
+    "creepypasta",
+    "historiareal",
+    "conversasfakes",
+    "narracao",
+    "ia"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "creepypasta",
+          "historiareal",
+          "conversasfakes",
+          "narracao",
+          "ia"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 20
+    }
+  },
+  "items": [
+    {
+      "id": "7710605516992498965",
+      "url": "https://www.tiktok.com/@alayschaves/video/7710605516992498965",
+      "caption": "#ad Meu chocolate favorito da vida em versão panetone! 🤎🎄 O Panettone Língua de Gato da Kopenhagen já ganhou um lugar especial no meu Natal. E, pra mim, não existe combinação melhor do que uma fatia generosa acompanhada de um cafezinho. ☕🍫 Além de delicioso, ainda tem uma apresentação linda, daqueles presentes que deixam o Natal ainda mais especial! @Kopenhagen #NatalKopenhagen #NatalKopMIS #presentedenatal #panetone",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oICLeAcDrCJmOpNFEAAZ3AIOEBQDfAhgqRQcAk~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_cdfd492d&x-expires=1797242400&x-signature=ZMbMroim3hu9fLR7XVJRAiL%2BOa0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "alayschaves",
+      "authorName": "Lays Chaves",
+      "authorFollowers": null,
+      "views": 7915890,
+      "likes": 4773,
+      "comments": 8,
+      "shares": 144,
+      "durationSec": null,
+      "postedAt": "2026-11-21T12:47:35.000Z",
+      "hashtags": [
+        "ad",
+        "natalkopenhagen",
+        "natalkopmis",
+        "presentedenatal",
+        "panetone"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718279529944419591",
+      "url": "https://www.tiktok.com/@victory.nasc/video/7718279529944419591",
+      "caption": "❤️‍🩹#fyyyyyyyyyyyyyyyy #fypシ゚viral #foryoupage",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/7130ad98181a462aa9b24ee254745bf6~tplv-photomode-image-cover:640:0:q70.webp?dr=17580&refresh_token=v3_5b585d49&x-expires=1798452000&x-signature=c7JzuVMc7jzaM%2FkBpyrsoUzo4VY%3D&t=5897f7ec&ps=d5b8ac02&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&biz_tag=tt_photomode&sc=cover",
+      "author": "victory.nasc",
+      "authorName": "negona original",
+      "authorFollowers": null,
+      "views": 1844836,
+      "likes": 550101,
+      "comments": 1457,
+      "shares": 8984,
+      "durationSec": null,
+      "postedAt": "2026-12-12T05:06:47.000Z",
+      "hashtags": [
+        "fyyyyyyyyyyyyyyyy",
+        "fypシ",
+        "foryoupage"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718190809106877703",
+      "url": "https://www.tiktok.com/@ihmikael/video/7718190809106877703",
+      "caption": "CELA QUER TIRAR MÚSICA DE MC JVILA DAS PLATAFORMAS APÓS CITAÇÃO EM LETRA! 👀🔥 A polêmica ganhou mais um capítulo! Cela e seu novo namorado afirmaram que pretendem tomar medidas judiciais para retirar das plataformas digitais a música “Geme Baixo”, de MC Jvila, que faz referência à influenciadora. Segundo o casal, a intenção é remover tanto a versão original quanto a versão em arrocha, que também vem ganhando destaque no projeto Resenha. A situação repercutiu nas redes sociais e dividiu opiniões entre os internautas. Agora fica a pergunta: será que a música realmente vai sair do ar? 👀 #MCJvila #Cela #GemeBaixo #Funk #Polêmica",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocIkcrLEdBI7SgRelBIAcFEBWhDG7HCGgfAlbc~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_2114408b&x-expires=1797242400&x-signature=EyU6wYBCjQKu0k%2BHOHM9vdGKey0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "ihmikael",
+      "authorName": "Mikael 🥷",
+      "authorFollowers": null,
+      "views": 4480292,
+      "likes": 271320,
+      "comments": 4419,
+      "shares": 11879,
+      "durationSec": null,
+      "postedAt": "2026-12-11T23:22:23.000Z",
+      "hashtags": [
+        "mcjvila",
+        "cela",
+        "gemebaixo",
+        "funk",
+        "polêmica"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718506097266527509",
+      "url": "https://www.tiktok.com/@cazetv/video/7718506097266527509",
+      "caption": "QUE MARRA DO ZAGUEIRÃO DO MAMELODI... 🚨 ESTAMOS AO VIVO COM PALMEIRAS X MAMELODI SUNDOWNS PELA CHALLENGER CUP! 🐷 AO VIVO E COM IMAGENS NA TELA DA CAZÉTV 🔥 MUNDIAL DE CLUBES É NA CAZÉTV! 🏆🌎 🎙️ @luisinho  #MundialNaCazéTV #TempoRealCazéTV #Palmeiras #MamelodiSundowns #FutBr #cztv08",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEidVdREAEVqAIXEoCFrApADgJcaABVFfaHC2f~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_3609f2a9&x-expires=1797242400&x-signature=%2FmqDLNu3nIArBU6RiMTTu%2BJXo3Y%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "cazetv",
+      "authorName": "CazéTV",
+      "authorFollowers": null,
+      "views": 1518377,
+      "likes": 222385,
+      "comments": 4341,
+      "shares": 9660,
+      "durationSec": null,
+      "postedAt": "2026-12-12T19:45:52.000Z",
+      "hashtags": [
+        "mundialnacazétv",
+        "temporealcazétv",
+        "palmeiras",
+        "mamelodisundowns",
+        "futbr",
+        "cztv08"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718139152495168788",
+      "url": "https://www.tiktok.com/@user2815515699337/video/7718139152495168788",
+      "caption": "Explica aí",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYAiX5wlkQBIxB3BiDVEcacwYWIY7rEPzAx5a~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_c70a1d63&x-expires=1797242400&x-signature=u%2ByvhV5XyoI%2BvjYAwqPf1u52AYs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "user2815515699337",
+      "authorName": "jaquelinerigozz",
+      "authorFollowers": null,
+      "views": 2369090,
+      "likes": 172531,
+      "comments": 3876,
+      "shares": 17418,
+      "durationSec": null,
+      "postedAt": "2026-12-11T20:02:05.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7697389019457391892",
+      "url": "https://www.tiktok.com/@desenvolvesp/video/7697389019457391892",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYVOglMIAGIpRAebEPeCeLSxxD4pFgrIjTpjqJ~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_4517b077&x-expires=1797242400&x-signature=nUDlTKJW11NEgkyxyHFfXE2SzEQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "desenvolvesp",
+      "authorName": "Desenvolve SP",
+      "authorFollowers": null,
+      "views": 8286678,
+      "likes": 4484,
+      "comments": 50,
+      "shares": 201,
+      "durationSec": null,
+      "postedAt": "2026-10-16T22:00:48.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718046874489359623",
+      "url": "https://www.tiktok.com/@gabi_arttt/video/7718046874489359623",
+      "caption": "Em defesa dele, o querido pesava 2,5kg, tava com icterícia e conjuntivite KKKKKKKKK☠️   #fyp #trend #foryou #maternidade #bebês",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/beb07ac46d7e488ab2816753afa8789a~tplv-photomode-image-cover:640:0:q70.webp?dr=17580&refresh_token=v3_f113fcf6&x-expires=1798452000&x-signature=HrV3xPNDy%2Fbi%2BMrXBiQw%2BLQcvU4%3D&t=5897f7ec&ps=d5b8ac02&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&biz_tag=tt_photomode&sc=cover",
+      "author": "gabi_arttt",
+      "authorName": "gabi🪭",
+      "authorFollowers": null,
+      "views": 1983683,
+      "likes": 392627,
+      "comments": 6866,
+      "shares": 77777,
+      "durationSec": null,
+      "postedAt": "2026-12-11T14:03:46.000Z",
+      "hashtags": [
+        "fyp",
+        "trend",
+        "foryou",
+        "maternidade",
+        "bebês"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7708818044700855573",
+      "url": "https://www.tiktok.com/@ceravebrasil/video/7708818044700855573",
+      "caption": "Estamos em uma missão para hidratar os lugares mais secos. Conseguem adivinhar onde? 👀",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYfV7XIADFCEulAvtrDFoVQTeQdkOOjSzFEIfp~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_2941e227&x-expires=1797242400&x-signature=EyeeDY%2BmUfE6FbeT%2FRdN4V6HmV8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "ceravebrasil",
+      "authorName": "Cerave Brasil",
+      "authorFollowers": null,
+      "views": 8781937,
+      "likes": 7700,
+      "comments": 33,
+      "shares": 374,
+      "durationSec": null,
+      "postedAt": "2026-11-16T17:11:13.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714342991946697990",
+      "url": "https://www.tiktok.com/@nubank/video/7714342991946697990",
+      "caption": "Natal com Nubank e Boti: cupom de até 50% OFF nas lojas físicas de O Boticário. Limitado a R$30.",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/okQHGe6nGIX4gCtFiDWALCXdQfbbAeLwoDYwDd~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_dc55aaf8&x-expires=1797242400&x-signature=I4YYZMx%2BWez6zrZ5QS4YsG2opS4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "nubank",
+      "authorName": "Nubank",
+      "authorFollowers": null,
+      "views": 29105485,
+      "likes": 59495,
+      "comments": 154,
+      "shares": 2226,
+      "durationSec": null,
+      "postedAt": "2026-12-01T14:30:44.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717359336342703381",
+      "url": "https://www.tiktok.com/@dengoso/video/7717359336342703381",
+      "caption": "#ad #Publicidade EU CONSEGUI 22 VITÓRIAS SEGUIDAS E DESBLOQUEEI O MJOLNIR NO FORTNITE! #EpicPartner #FortniteInfinito #FortniteBrasil",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocf8yXF9AXVjNMyPgUkDbffCoVQIMWKgAGCZQ4~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_bb24e857&x-expires=1797242400&x-signature=T9WjObORFHOQtxFvxgjD341JyzE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "dengoso",
+      "authorName": "Dengoso",
+      "authorFollowers": null,
+      "views": 6308187,
+      "likes": 63240,
+      "comments": 758,
+      "shares": 1419,
+      "durationSec": null,
+      "postedAt": "2026-12-09T17:35:49.000Z",
+      "hashtags": [
+        "ad",
+        "publicidade",
+        "epicpartner",
+        "fortniteinfinito",
+        "fortnitebrasil"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718472841561181448",
+      "url": "https://www.tiktok.com/@series_das_frutas00/video/7718472841561181448",
+      "caption": "O KARMA QUE ELE VAI PAGAR POR ESSA TRAIÇÃO É PIOR DO QUE ELE POSSA IMAGINAR / Parte 6  #frutasfalantes #frutas #historia",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocx4eAGOehADRLjeWkRtoA4IAE3dE3aIAA8wI9~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_b29874d6&x-expires=1797242400&x-signature=6KT0lg%2B7UOSgp20BqopzMbn4vXY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "series_das_frutas00",
+      "authorName": "𝑺𝑬𝑹I𝑬 𝑫A𝑺 𝑭R𝑼𝙏𝑨𝑺 🍓",
+      "authorFollowers": null,
+      "views": 1591442,
+      "likes": 265983,
+      "comments": 1781,
+      "shares": 5436,
+      "durationSec": null,
+      "postedAt": "2026-12-12T17:36:54.000Z",
+      "hashtags": [
+        "frutasfalantes",
+        "frutas",
+        "historia"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715154835867208968",
+      "url": "https://www.tiktok.com/@leandrosilvadantas/video/7715154835867208968",
+      "caption": "#ad #publi  Comentar as premiações e participar delas é algo completamente diferente, e aqui no TikTok Awards eu tenho Fanta Laranja Zero Açúcar, o que deixa tudo ainda mais incrível @Fanta  #Fanta #FantaZero #FantaNoTikTokAwards",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oM3ICIAAeXnfAE4A8WzNj0AAjQEF8DeMIRvGaC~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_9daddaf8&x-expires=1797242400&x-signature=TLwmmOP4DM0OzqZ%2BrKytlqYdiAY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "leandrosilvadantas",
+      "authorName": "Leandro Silva Dantas",
+      "authorFollowers": null,
+      "views": 15047696,
+      "likes": 15535,
+      "comments": 47,
+      "shares": 353,
+      "durationSec": null,
+      "postedAt": "2026-12-03T19:01:13.000Z",
+      "hashtags": [
+        "ad",
+        "publi",
+        "fanta",
+        "fantazero",
+        "fantanotiktokawards"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718151670584151317",
+      "url": "https://www.tiktok.com/@tvglobo/video/7718151670584151317",
+      "caption": "O ESCULACHO, MEU PAI! 🗣️ Rock fez questão de dar um exposed bonito da Josiane na frente da Vivi 🫣 #ADonaDoPedaço #ValeAPenaVerDeNovo #TVGlobo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIHEKMYAlia0B5imipAAAIhxYAEAnGvXAAcIx~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_fdff6510&x-expires=1797246000&x-signature=ZHQ1BnrqgsSL33biK8GLcWCHdyg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "tvglobo",
+      "authorName": "TV Globo",
+      "authorFollowers": null,
+      "views": 959598,
+      "likes": 123073,
+      "comments": 204,
+      "shares": 337,
+      "durationSec": null,
+      "postedAt": "2026-12-11T20:50:32.000Z",
+      "hashtags": [
+        "adonadopedaço",
+        "valeapenaverdenovo",
+        "tvglobo"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718486876046282002",
+      "url": "https://www.tiktok.com/@lili_cangaceira/video/7718486876046282002",
+      "caption": "Testam minha paciência 😒",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIsV2p1YovAIBitSqx6kEZviXkwwBmaBRdOIA~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_89f41718&x-expires=1797246000&x-signature=D7eLKNjHL%2Fg2%2B4%2FIj81em2eUJBU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lili_cangaceira",
+      "authorName": "Lili_cangaçeira",
+      "authorFollowers": null,
+      "views": 379530,
+      "likes": 30958,
+      "comments": 270,
+      "shares": 396,
+      "durationSec": null,
+      "postedAt": "2026-12-12T18:31:20.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706926845832350982",
+      "url": "https://www.tiktok.com/@jefdicastech/video/7706926845832350982",
+      "caption": "Cuidado não atualize seu WhatsApp por mensagem, se proteja fazendo isso #dicas #whatsapp #tecnologia #seguranca #jefdicastech",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okECIUbfISEIfqERbg9qyDFC4DGDR3gBAQ010B~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_1d2865ef&x-expires=1797246000&x-signature=gM39S71wg2Eee95c5tEAPO%2BM5SM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "jefdicastech",
+      "authorName": "Jef Dicas Tech 📱Tecnologia",
+      "authorFollowers": null,
+      "views": 1258209,
+      "likes": 32519,
+      "comments": 541,
+      "shares": 38629,
+      "durationSec": null,
+      "postedAt": "2026-11-11T14:52:24.000Z",
+      "hashtags": [
+        "dicas",
+        "whatsapp",
+        "tecnologia",
+        "seguranca",
+        "jefdicastech"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718324254068231442",
+      "url": "https://www.tiktok.com/@kill3r_lol/video/7718324254068231442",
+      "caption": "ERROR SOULD NOT FOUND|| Ben Drowned . . . . . El personaje que sale al inicio susupone que es \"Y/N\" pero olvide su papelito que lo recalca :'| #animationmeme #animation #creepypasta #bendrowned #jeffthekiller",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYAQffSPMQAx85V4AeXAwTGpeJ8QsAGIQOA7Rc~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=5168a37f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=RcTXe6wyIFLV6FWu%2Fc5ogK8z0ZE%3D",
+      "author": "kill3r_lol",
+      "authorName": "Killer",
+      "authorFollowers": null,
+      "views": 186881,
+      "likes": 72550,
+      "comments": 228,
+      "shares": 3611,
+      "durationSec": null,
+      "postedAt": "2026-12-12T08:00:24.000Z",
+      "hashtags": [
+        "animationmeme",
+        "animation",
+        "creepypasta",
+        "bendrowned",
+        "jeffthekiller"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718269010596384033",
+      "url": "https://www.tiktok.com/@317amstoriess/video/7718269010596384033",
+      "caption": "PART 2 🧺 The laundromat lady is measuring your neck. Your husband comes over the counter… and she grabs HIS zipper instead. FACE or PHONE? 👇 #scarystory #horrorstory #creepy #creepypasta #storytime",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oUfRQE0jw4plIe6cJSBIQzIzQEFTDrAMHFDmdE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=4369d6d2&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=LMcyLskhiPFDwBeTSKZTYzaoG%2F4%3D",
+      "author": "317amstoriess",
+      "authorName": "3:17 AM Stories",
+      "authorFollowers": null,
+      "views": 501239,
+      "likes": 38803,
+      "comments": 744,
+      "shares": 1238,
+      "durationSec": null,
+      "postedAt": "2026-12-12T04:27:28.000Z",
+      "hashtags": [
+        "scarystory",
+        "horrorstory",
+        "creepy",
+        "creepypasta",
+        "storytime"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718153503335648526",
+      "url": "https://www.tiktok.com/@sznsob/video/7718153503335648526",
+      "caption": "December 11 - Rainbow Dash Rainbow Factory | this one took longer i kept changing my mind abt stuff, could’ve turned out better but wtv #rainbowdash #creepypasta #rainbowfactory #mlp #lore",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/okA8AxgBATyEcAPi0TAaiAlExjDO48TxYBI5k~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=1b6dc519&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=2gDjkfyqwWrk5Gz1zi7nOXTsdiM%3D",
+      "author": "sznsob",
+      "authorName": "sob",
+      "authorFollowers": null,
+      "views": 208679,
+      "likes": 35527,
+      "comments": 122,
+      "shares": 1317,
+      "durationSec": null,
+      "postedAt": "2026-12-11T20:57:42.000Z",
+      "hashtags": [
+        "rainbowdash",
+        "creepypasta",
+        "rainbowfactory",
+        "mlp",
+        "lore"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718507227451100437",
+      "url": "https://www.tiktok.com/@hamster_bestart/video/7718507227451100437",
+      "caption": "scaring players ❌️players scaring me✅️#artworkout #game #multiplayer #creepypasta #jeffthekiller #horror #freak #lovestory",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUvWnEBRawAAAA2BAYAIpilXUpd55aBEtlxAi~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=9dd3f0d4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=tjmuM7DNz%2FUFYRQPkZCsJoffTk0%3D",
+      "author": "hamster_bestart",
+      "authorName": "hamster_art",
+      "authorFollowers": null,
+      "views": 125692,
+      "likes": 30923,
+      "comments": 212,
+      "shares": 3570,
+      "durationSec": null,
+      "postedAt": "2026-12-12T19:50:18.000Z",
+      "hashtags": [
+        "artworkout",
+        "game",
+        "multiplayer",
+        "creepypasta",
+        "jeffthekiller",
+        "horror",
+        "freak",
+        "lovestory"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718388846936870196",
+      "url": "https://www.tiktok.com/@semfiltrobr7/video/7718388846936870196",
+      "caption": "Parte: 1 | caso Vitoria Regina de Cajamar. #truecrimetiktok #truecrime #casocriminal #casosreais",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQdAozAjiA5A0r6xBYyBapOiEAXBci76PlIAE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=5f9cf4e2&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=lFeS5dZ1BgmByiUOYl9ub4LxQ90%3D",
+      "author": "semfiltrobr7",
+      "authorName": "semfiltrobr7",
+      "authorFollowers": null,
+      "views": 367018,
+      "likes": 15373,
+      "comments": 71,
+      "shares": 146,
+      "durationSec": null,
+      "postedAt": "2026-12-12T12:10:56.000Z",
+      "hashtags": [
+        "truecrimetiktok",
+        "truecrime",
+        "casocriminal",
+        "casosreais"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718403341109267730",
+      "url": "https://www.tiktok.com/@chicobeicoo/video/7718403341109267730",
+      "caption": "😂 O PASTOR LALAU COBIÇOU O PERUZÃO DO IRMÃO MARCELO! Tentou conseguir a ceia de Natal de graça usando a fé, mas o irmão Marcelo também recebeu uma revelação! 🦃 #NovelasIA #vidareal #historiasemocionantes #novelinhas",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEBQEADqAwd6GAA1vAqR5AAliravSqYXGixIl~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=cdcf5dcb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=TiT0qX%2BBNxSYyZoW4jioy1nmLjo%3D",
+      "author": "chicobeicoo",
+      "authorName": "CHICO BEIÇO",
+      "authorFollowers": null,
+      "views": 111160,
+      "likes": 12190,
+      "comments": 282,
+      "shares": 1184,
+      "durationSec": null,
+      "postedAt": "2026-12-12T18:30:00.000Z",
+      "hashtags": [
+        "novelasia",
+        "vidareal",
+        "historiasemocionantes",
+        "novelinhas"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718618245036657951",
+      "url": "https://www.tiktok.com/@gre198343/video/7718618245036657951",
+      "caption": "#HistoriasReales Vaya pa'la verga no jodas jejejejejeje.-",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oc6RAeflGIgWLRSIdeICBzInPCqQVCoADNjlRA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=f9b06779&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=iyasSbYthnIpnVqxtFH32ZZt%2Bd0%3D",
+      "author": "gre198343",
+      "authorName": "Gre1983",
+      "authorFollowers": null,
+      "views": 81418,
+      "likes": 6810,
+      "comments": 54,
+      "shares": 1374,
+      "durationSec": null,
+      "postedAt": "2026-12-13T03:01:08.000Z",
+      "hashtags": [
+        "historiasreales"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716726984411319553",
+      "url": "https://www.tiktok.com/@otherone860/video/7716726984411319553",
+      "caption": "A Quarta Cadeira #historias #terror #suspense #History #scary #historiareal #historiasdeterror #viraltiktok #viralvideo #foryou #foryoupagee",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4yXNagIEhDAFcHF1SCeArUKyAQBVCAAE3q0fP~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=e3867cbb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=BS4Vs6000OGwEdXSs5CCClKJRrw%3D",
+      "author": "otherone860",
+      "authorName": "FioDeHistórias",
+      "authorFollowers": null,
+      "views": 106027,
+      "likes": 6476,
+      "comments": 147,
+      "shares": 105,
+      "durationSec": null,
+      "postedAt": "2026-12-11T23:00:00.000Z",
+      "hashtags": [
+        "historias",
+        "terror",
+        "suspense",
+        "history",
+        "scary",
+        "historiareal",
+        "historiasdeterror",
+        "viraltiktok",
+        "viralvideo",
+        "foryou",
+        "foryoupagee"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716520202107686196",
+      "url": "https://www.tiktok.com/@historiasfakewpp/video/7716520202107686196",
+      "caption": "A \"Madrasta\" PT 2 #historiasfake #fakechatss #historias #historiaswhatsapp #conversasdewhats",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUEfx9EgUlAF0EplA0R9hFfSAWDvBCAIBAbrNW~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=1a111d34&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=CS4S0%2BGn7h7wXt5QVgfBINs3wqs%3D",
+      "author": "historiasfakewpp",
+      "authorName": "Fakechatss",
+      "authorFollowers": null,
+      "views": 53370,
+      "likes": 1966,
+      "comments": 14,
+      "shares": 8,
+      "durationSec": null,
+      "postedAt": "2026-12-07T11:19:32.000Z",
+      "hashtags": [
+        "historiasfake",
+        "fakechatss",
+        "historias",
+        "historiaswhatsapp",
+        "conversasdewhats"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717714579475795252",
+      "url": "https://www.tiktok.com/@dudaguimaraes.4/video/7717714579475795252",
+      "caption": "FAKE CHAT :) #Viral #Fyp #Fakechat #asmr #Songs",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owfIICo08x7Q4kSaE9AUIKj1wCiJA1AWjFBuMi~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=95529638&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=V9YhzO8%2BhRDKJzuGpZcJb0mUF4Q%3D",
+      "author": "dudaguimaraes.4",
+      "authorName": "🧊 ꜱᴏᴜɴᴅꜱ ᴀꜱᴍʀ 🧊",
+      "authorFollowers": null,
+      "views": 10125,
+      "likes": 333,
+      "comments": 10,
+      "shares": 13,
+      "durationSec": null,
+      "postedAt": "2026-12-10T16:34:27.000Z",
+      "hashtags": [
+        "viral",
+        "fyp",
+        "fakechat",
+        "asmr",
+        "songs"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716584224387566855",
+      "url": "https://www.tiktok.com/@gta.vi086/video/7716584224387566855",
+      "caption": "Penúltima parte #fakechat #foryou #viral #historias",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/owDbAoAfIEzNpEE6nfjOI9qDrTKenAjXAOAAFW~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=ca5b60bf&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=mv6UnWCtgz44JV8ZdcpCO67YpGY%3D",
+      "author": "gta.vi086",
+      "authorName": "Kyo_kyo",
+      "authorFollowers": null,
+      "views": 7727,
+      "likes": 289,
+      "comments": 4,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-07T15:28:05.000Z",
+      "hashtags": [
+        "fakechat",
+        "foryou",
+        "viral",
+        "historias"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716495171617099030",
+      "url": "https://www.tiktok.com/@user1488396951556/video/7716495171617099030",
+      "caption": "Part 4 minha amiga me ligou... mas ela morreu a duas semanas ☠️😰⚰️ #fypシ゚viral #fakechat #chatsmock",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ocs8fLDrIGWALKE7fA1CA84IIe2pOQLIj1Q1PB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=3298b6ac&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=v2HBkVIodsacwByOzZD5gZlJEjU%3D",
+      "author": "user1488396951556",
+      "authorName": "user1488396951556",
+      "authorFollowers": null,
+      "views": 4774,
+      "likes": 69,
+      "comments": 4,
+      "shares": 6,
+      "durationSec": null,
+      "postedAt": "2026-12-07T09:42:30.000Z",
+      "hashtags": [
+        "fypシ",
+        "fakechat",
+        "chatsmock"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716772946848582932",
+      "url": "https://www.tiktok.com/@bieldubs2/video/7716772946848582932",
+      "caption": "futebol Vc Vai Pagar Outro Kkkk- ib: @Marcellean💎 e @Narrando.fc  #momentosengraçados  #narracao #fyyyyyyyyyyyyyy",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocniVIXufQMXfiBAt09A8TQeYuQQNQcMIWDefN~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=4263c281&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=iC0UH%2Fp%2F%2BRixBvap1yJxSfXMcrw%3D",
+      "author": "bieldubs2",
+      "authorName": "Biel Dubs  🍋 🎤",
+      "authorFollowers": null,
+      "views": 62399,
+      "likes": 1766,
+      "comments": 51,
+      "shares": 208,
+      "durationSec": null,
+      "postedAt": "2026-12-08T03:40:21.000Z",
+      "hashtags": [
+        "momentosengraçados",
+        "narracao",
+        "fyyyyyyyyyyyyyy"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717051057574071559",
+      "url": "https://www.tiktok.com/@narracaomaxima/video/7717051057574071559",
+      "caption": "#cinema #cenas #narrastars #ftv",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIQ4Y4eGeQWpR8JGIsdA6eG9LbeFAFlLwQpwJU~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=de4c38e8&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=V3WOTfJHN%2FckJ2NRniQhqugX4GE%3D",
+      "author": "narracaomaxima",
+      "authorName": "Narração Máxima",
+      "authorFollowers": null,
+      "views": 4332,
+      "likes": 230,
+      "comments": 3,
+      "shares": 3,
+      "durationSec": null,
+      "postedAt": "2026-12-08T21:39:37.000Z",
+      "hashtags": [
+        "cinema",
+        "cenas",
+        "narrastars",
+        "ftv"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716579012419554567",
+      "url": "https://www.tiktok.com/@narracaomaxima/video/7716579012419554567",
+      "caption": "#cinema #cenas #narrastars #ftv",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oM3sfABibygA8iI81axUXEqCwIMWA65IrA22iZ~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=567f72f2&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=AC%2Fau1CHLEuiAEpGvcHZHAWiVus%3D",
+      "author": "narracaomaxima",
+      "authorName": "Narração Máxima",
+      "authorFollowers": null,
+      "views": 4653,
+      "likes": 230,
+      "comments": 2,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-07T15:07:46.000Z",
+      "hashtags": [
+        "cinema",
+        "cenas",
+        "narrastars",
+        "ftv"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718571955196054802",
+      "url": "https://www.tiktok.com/@nevesthaue/video/7718571955196054802",
+      "caption": "Tá aí a movimentação!! Cristiano Ronaldo é diferente. Gol 989 do 🤖.  Narrei no @canalgoatbr 🐐 ao lado de @gonzagavini e @vinisiupe @riqueveiga da @centralarabao  #narração #cristianoronaldo #989",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAUGLDLW8I4bvIC7QF6MIeIhSwO9WQAf9DDjAe~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=dc5b32bb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=3lLRYV2pLmg7gMnUm2GhHQqa1Qo%3D",
+      "author": "nevesthaue",
+      "authorName": "Thauê Neves",
+      "authorFollowers": null,
+      "views": 998,
+      "likes": 169,
+      "comments": 4,
+      "shares": 6,
+      "durationSec": null,
+      "postedAt": "2026-12-13T00:01:37.000Z",
+      "hashtags": [
+        "narração",
+        "cristianoronaldo",
+        "989"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717319731677498631",
+      "url": "https://www.tiktok.com/@frutatreta.ia/video/7717319731677498631",
+      "caption": "Ela tentou destruir a própria irmã 😱Parte 1 #novelinha #drama #frutas #historia #ia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMMHBaXIvlUxiA2iLBB7tAYZtFXqZAbrEU4dI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=d9a6e09f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=HfyMLtIoe84ggMwvuF0d%2FqJf4Z0%3D",
+      "author": "frutatreta.ia",
+      "authorName": "Fruta Treta 🎭",
+      "authorFollowers": null,
+      "views": 261264,
+      "likes": 20238,
+      "comments": 742,
+      "shares": 279,
+      "durationSec": null,
+      "postedAt": "2026-12-09T15:02:05.000Z",
+      "hashtags": [
+        "novelinha",
+        "drama",
+        "frutas",
+        "historia",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717112688823782677",
+      "url": "https://www.tiktok.com/@obillysabe3/video/7717112688823782677",
+      "caption": "A Inteligência artificial do tiktok ta POSSUÍDA! #inteligenciaartificial #investigandovideos",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEHMDf3eIE9oIPsexAWAFEsYE2jWAAxBAD4AIW~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=14e7eccc&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=g12geiUImX1XdUzY4M3dKZrltRQ%3D",
+      "author": "obillysabe3",
+      "authorName": "O Billy Sabe",
+      "authorFollowers": null,
+      "views": 205324,
+      "likes": 12627,
+      "comments": 24579,
+      "shares": 1021,
+      "durationSec": null,
+      "postedAt": "2026-12-09T01:38:43.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "investigandovideos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717775054334856469",
+      "url": "https://www.tiktok.com/@doidaofrutas10/video/7717775054334856469",
+      "caption": "#fruta #ia #historia #novelas #novelinhas",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/owbSkYi6OATs0LBAiXhxoCacZBIGGI2vNIEsl~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=1a43ff2b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=ilAiIZmRRUho%2FMEvr9lAkc5EOhA%3D",
+      "author": "doidaofrutas10",
+      "authorName": "Doidão Frutas",
+      "authorFollowers": null,
+      "views": 135491,
+      "likes": 7007,
+      "comments": 124,
+      "shares": 280,
+      "durationSec": null,
+      "postedAt": "2026-12-10T20:29:05.000Z",
+      "hashtags": [
+        "fruta",
+        "ia",
+        "historia",
+        "novelas",
+        "novelinhas"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718229501817179393",
+      "url": "https://www.tiktok.com/@filmorizando_42/video/7718229501817179393",
+      "caption": "parte 1 #frutas #ia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osEAcrzC9CKAQgV0leIAAFEBjqDxXHAYofCmOU~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=17db87f5&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797184800&x-signature=YRnB6JtTZs300pEMlAYL8cRymik%3D",
+      "author": "filmorizando_42",
+      "authorName": "Filmorizando",
+      "authorFollowers": null,
+      "views": 36329,
+      "likes": 2884,
+      "comments": 60,
+      "shares": 45,
+      "durationSec": null,
+      "postedAt": "2026-12-12T01:52:50.000Z",
+      "hashtags": [
+        "frutas",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
