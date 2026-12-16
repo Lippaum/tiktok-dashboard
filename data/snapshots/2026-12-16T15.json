@@ -1,0 +1,890 @@
+{
+  "collectedAt": "2026-12-16T15:14:32.706Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 35,
+  "estimatedUsd": 0.0088,
+  "keywords": [
+    "conversasfakes",
+    "narracao",
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "conversasfakes",
+          "narracao",
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 20
+    }
+  },
+  "items": [
+    {
+      "id": "7719470451063295233",
+      "url": "https://www.tiktok.com/@fernandaferreira1033/video/7719470451063295233",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oM6WbfMeAAusBjyhAQLkQIoGFe9MFxiIDIC5CQ~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_feeb4b22&x-expires=1797519600&x-signature=W9zPXkYpZExYhXFBllAz8RWGAQw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "fernandaferreira1033",
+      "authorName": "Fernanda Ferreira MM",
+      "authorFollowers": null,
+      "views": 303154,
+      "likes": 3507,
+      "comments": 77,
+      "shares": 253,
+      "durationSec": null,
+      "postedAt": "2026-12-15T10:08:08.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719683149927615750",
+      "url": "https://www.tiktok.com/@ideias.genias25/video/7719683149927615750",
+      "caption": "Você já reparou nesse bonequinho no WhatsApp? 👀 O Muse está chamando a atenção, e entender como funcionam os recursos de inteligência artificial e as configurações de privacidade é cada vez mais importante. Confira o vídeo e compartilhe com alguém que também precisa conhecer essas informações! 📲🔒 #Muse #WhatsApp #MetaAI #PrivacidadeDigital #DicasDeWhatsApp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okYUvuqIAwKigSH5E0p5y3aEiF9ihVAQBIqDB~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_695b543b&x-expires=1797519600&x-signature=Lxi1hZq2aRd5KkENnvhM%2Fs%2Fx0Xg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "ideias.genias25",
+      "authorName": "ideias.genias25",
+      "authorFollowers": null,
+      "views": 3757906,
+      "likes": 54193,
+      "comments": 2277,
+      "shares": 127817,
+      "durationSec": null,
+      "postedAt": "2026-12-15T23:53:38.000Z",
+      "hashtags": [
+        "muse",
+        "whatsapp",
+        "metaai",
+        "privacidadedigital",
+        "dicasdewhatsapp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715280633483889941",
+      "url": "https://www.tiktok.com/@rogeriobrilho/video/7715280633483889941",
+      "caption": "#NadaSaiDoControleDeDeus #cristoviveemmim✝️✨💖 #Jesus #oração #Reflexão  bom dia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAuRyEE0e96asSUuEu7LLAgIDfA6FBA8xBqriI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_3a568448&x-expires=1797519600&x-signature=B63sNsvgxO295dRkbydl6oT1H%2FI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "rogeriobrilho",
+      "authorName": "Rogerio Brilho",
+      "authorFollowers": null,
+      "views": 2269586,
+      "likes": 43819,
+      "comments": 2472,
+      "shares": 28188,
+      "durationSec": null,
+      "postedAt": "2026-12-04T03:09:29.000Z",
+      "hashtags": [
+        "nadasaidocontrolededeus",
+        "cristoviveemmim",
+        "jesus",
+        "oração",
+        "reflexão"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709938833810279693",
+      "url": "https://www.tiktok.com/@ethanrodecoffee/video/7709938833810279693",
+      "caption": "#Ad A very long to-do list and more brains for our business from Intuit @QuickBooks. With Intuit Intelligence, we can keep up with the numbers quicker + easier, so we can grow FLUR with confidence.",
+      "coverUrl": null,
+      "author": "ethanrodecoffee",
+      "authorName": "Ethan Rode",
+      "authorFollowers": null,
+      "views": 9,
+      "likes": 7,
+      "comments": 7,
+      "shares": 9,
+      "durationSec": null,
+      "postedAt": "2026-11-19T17:40:35.000Z",
+      "hashtags": [
+        "ad"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706443197148433678",
+      "url": "https://www.tiktok.com/@xxxgglll8/video/7706443197148433678",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oAtlxeA5eAQlfKnTAGjVUxCskIHkLIqoNZLQON~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_785b7be0&x-expires=1797519600&x-signature=UOQgz7fyBH7cs04HQzKRRClhWBQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "xxxgglll8",
+      "authorName": "xxxgglll8",
+      "authorFollowers": null,
+      "views": 1307828,
+      "likes": 51408,
+      "comments": 1338,
+      "shares": 2995,
+      "durationSec": null,
+      "postedAt": "2026-11-10T07:36:42.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719730768112651572",
+      "url": "https://www.tiktok.com/@juliadantt_/video/7719730768112651572",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUBPAWGwGeyhAiMslXke8QvsRtDRjQLAQ0fTFf~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_bbc0bd42&x-expires=1797519600&x-signature=FcWn1%2FbPgfLfjI1LBbwUFOJucPY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "juliadantt_",
+      "authorName": "Julia Dantt",
+      "authorFollowers": null,
+      "views": 4252771,
+      "likes": 519232,
+      "comments": 3715,
+      "shares": 20220,
+      "durationSec": null,
+      "postedAt": "2026-12-16T02:58:20.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717998522284379398",
+      "url": "https://www.tiktok.com/@vanessamatias46/video/7717998522284379398",
+      "caption": "Salmo 139 :1... mostra que você nunca caminha sozinho nem sem propósito, porque Deus conhece cada passo da sua rotina, cerca você com cuidado e sustenta a sua vida o tempo todo. • Deus acompanha cada movimento seu  \"Tu sabes o meu assentar e o meu levantar; de longe entendes o meu pensamento. Cercas o meu andar, e o meu deitar; e conheces todos os meus caminhos.\"  Deus não observa você apenas nos momentos especiais, mas está presente no trabalho diário, no descanso e até nos pensamentos silenciosos. • Você está guardado por todos os lados  \"Tu me cercaste por detrás e por diante, e puseste sobre mim a tua mão.\" A mão de Deus sobre você não é um peso para oprimir, mas um escudo de proteção e apoio para que você não desabe. • A presença de Deus não tem limites  \"Se tomar as asas da alva, se habitar nas extremidades do mar, até ali a tua mão me guiará e a tua destra me susterá.\" Não importa o quão longo, difícil ou isolado pareça, o lugar onde você está; a mão direita de Deus continua segurando e guiando você. • Sua vida tem valor e propósito   \"Eu te louvarei, porque de um modo assombroso, e tão maravilhoso fui feito.. . Os teus olhos viram o meu corpo ainda informe; e no teu livro todas estas coisas foram escritas.\" Você não é fruto do acaso; cada dia da sua história foi pensado com cuidado pelo Criador. Senhor, tu me sondas e me conhece 🙇🏻‍♀️🫂",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/og71IoM81GAs1fOoo6LeDjWAwIxA6CENIqeTbI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_3d244a50&x-expires=1797519600&x-signature=IaBkBlpx6Fv1tWlBezuZVDhXiyw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "vanessamatias46",
+      "authorName": "Vanessa Matias",
+      "authorFollowers": null,
+      "views": 49932,
+      "likes": 1140,
+      "comments": 293,
+      "shares": 74,
+      "durationSec": null,
+      "postedAt": "2026-12-11T10:56:09.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7692218686123281685",
+      "url": "https://www.tiktok.com/@alencarzaoficial/video/7692218686123281685",
+      "caption": "KKKKKK",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUfyAv3AACAiBFwrzkBPu1IlYIHsFRIxBi3CrY~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_f919d383&x-expires=1797519600&x-signature=YxXY681WA0E3LBFQONSwjiC1nO8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "alencarzaoficial",
+      "authorName": "alencarzão",
+      "authorFollowers": null,
+      "views": 55523324,
+      "likes": 7317511,
+      "comments": 18689,
+      "shares": 184701,
+      "durationSec": null,
+      "postedAt": "2026-10-02T23:37:17.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7688096423010700564",
+      "url": "https://www.tiktok.com/@amandaacacioo/video/7688096423010700564",
+      "caption": "Esse salgado vicia 😋 #receitas #fyp #foryour",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osxBAYiw6AAGwbBAilArgmaADBCAtILPAEEh7~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_dcbc9e95&x-expires=1797519600&x-signature=4Y971lbtAXwmsSDzEUwZdaNNsQs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "amandaacacioo",
+      "authorName": "amandaacacioo",
+      "authorFollowers": null,
+      "views": 10090336,
+      "likes": 755467,
+      "comments": 3507,
+      "shares": 125981,
+      "durationSec": null,
+      "postedAt": "2026-09-21T21:00:51.000Z",
+      "hashtags": [
+        "receitas",
+        "fyp",
+        "foryour"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714254604065574157",
+      "url": "https://www.tiktok.com/@jstewsbbq/video/7714254604065574157",
+      "caption": "#jimmydeanbrandpartner day spread needed a little something different 🏈 These Smoked Sausage-Stuffed Pickle Boats bring all the smoky, cheesy, tangy goodness you want in a game day bite 🔥 Jimmy Dean® sausage is way too good to keep just for breakfast. It’s flavor-packed and versatile, so naturally, we had to throw it on the smoker and bring it to game day 🤙🏻 Ingredients: * 1 lb @Jimmy Dean Regular Sausage * 6 large dill pickles * 4 oz cream cheese * 1 cup shredded sharp cheddar * 2 jalapeños, diced * 12 slices Jimmy Dean Hickory Smoked Bacon * ½ cup BBQ sauce #jimmydean #bbq #gamedayrecipes #pickles",
+      "coverUrl": null,
+      "author": "jstewsbbq",
+      "authorName": "JStewsBBQ",
+      "authorFollowers": null,
+      "views": 4,
+      "likes": 7,
+      "comments": 7,
+      "shares": 2,
+      "durationSec": null,
+      "postedAt": "2026-12-01T08:47:58.000Z",
+      "hashtags": [
+        "jimmydeanbrandpartner",
+        "jimmydean",
+        "bbq",
+        "gamedayrecipes",
+        "pickles"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7701139019484368130",
+      "url": "https://www.tiktok.com/@lamine.yamal/video/7701139019484368130",
+      "caption": "🩷",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owOVupBuAA61FjdYAQFUv8ID4fzFVTfELIDOfQ~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_985a5e5c&x-expires=1797519600&x-signature=wQDRA%2BSR05m9BJKuVaIhQ%2BvnphY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lamine.yamal",
+      "authorName": "Lamine Yamal",
+      "authorFollowers": null,
+      "views": 200966596,
+      "likes": 28588022,
+      "comments": 383897,
+      "shares": 799321,
+      "durationSec": null,
+      "postedAt": "2026-10-27T00:32:57.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719227480321641748",
+      "url": "https://www.tiktok.com/@panelinhacriativa/video/7719227480321641748",
+      "caption": "Milkshake de Nescau  Publicidade @Mercado Livre  ID Liquidificador 2E2T6Y-TMN1 perfeito para o dia a dia!  Meus favoritos de casa e decoração  você encontra no Mercado Livre!  Tudo com ótimos preços e entrega  super rápida!  #MercadoLivre #FavsCasaeDecoração #Publi #AeC639",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIeqEyZQAhujAIfIWhII02FnIjDg4GfNCSDVDH~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_574a81b8&x-expires=1797519600&x-signature=Hna%2FZXyuFldlLPg%2B7q6hvTj7ehc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "panelinhacriativa",
+      "authorName": "panelinhacriativa",
+      "authorFollowers": null,
+      "views": 1501544,
+      "likes": 61610,
+      "comments": 530,
+      "shares": 14427,
+      "durationSec": null,
+      "postedAt": "2026-12-14T18:25:15.000Z",
+      "hashtags": [
+        "mercadolivre",
+        "favscasaedecoração",
+        "publi",
+        "aec639"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709538827869637919",
+      "url": "https://www.tiktok.com/@julissa_prado/video/7709538827869637919",
+      "caption": "#ad I'm not quitting Rizos Curls! I'm quitting the idea that big business decisions should be a guessing game. QuickBooks with Intuit Intelligence gives me more brains for my business so I can make confident decisions as we grow! Ready to stop second-guessing? Check out Intuit @QuickBooks to learn more!",
+      "coverUrl": null,
+      "author": "julissa_prado",
+      "authorName": "Julissa Prado",
+      "authorFollowers": null,
+      "views": 9,
+      "likes": 7,
+      "comments": 7,
+      "shares": 5,
+      "durationSec": null,
+      "postedAt": "2026-11-18T15:48:29.000Z",
+      "hashtags": [
+        "ad"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706983670208400653",
+      "url": "https://www.tiktok.com/@foll...girl7/video/7706983670208400653",
+      "caption": "#😘",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oANED9wSVIAL4VJKJltP0fA6hgEeTBDrqEgRLF~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_83db4c14&x-expires=1797519600&x-signature=acwWAOEg8OGAsgmbFhIjBfAZnuI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "foll...girl7",
+      "authorName": "pyari___girl91",
+      "authorFollowers": null,
+      "views": 6739736,
+      "likes": 348329,
+      "comments": 8020,
+      "shares": 99663,
+      "durationSec": null,
+      "postedAt": "2026-11-11T18:33:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719761840967847175",
+      "url": "https://www.tiktok.com/@re.modas76/video/7719761840967847175",
+      "caption": "Essa é a nossa vibe\nToquem em seguir agora mesmo #tiktoklive #livehighlights",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-v-518157-sg/ooFqQnQrILDODUHAEt0hZxNCoeEfQaPOePmAID~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_5d99dd63&x-expires=1797519600&x-signature=XIjDugDqASZcL61CXkDgHFxnw4U%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "re.modas76",
+      "authorName": "Renata arruda",
+      "authorFollowers": null,
+      "views": 24,
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-16T04:58:48.000Z",
+      "hashtags": [
+        "tiktoklive",
+        "livehighlights"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717807286529346817",
+      "url": "https://www.tiktok.com/@novelinhaswpp2/video/7717807286529346817",
+      "caption": "será que a ideia dele vai funcionar? #historiasdetiktok  #sograchata #conversasfake",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMoGIoYU7GAbUzAtAlLXDjWAAIpAQE9NQfef2I~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=4689ef7b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=gcvNDjvRHcxpFRtQlzuu8roJzVI%3D",
+      "author": "novelinhaswpp2",
+      "authorName": "historinhasdewpp",
+      "authorFollowers": null,
+      "views": 21021,
+      "likes": 689,
+      "comments": 27,
+      "shares": 8,
+      "durationSec": null,
+      "postedAt": "2026-12-10T22:34:08.000Z",
+      "hashtags": [
+        "historiasdetiktok",
+        "sograchata",
+        "conversasfake"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718177828608478485",
+      "url": "https://www.tiktok.com/@novelinhaswpp2/video/7718177828608478485",
+      "caption": "#sograchata #historiasdetiktok #conversasfake",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQxlpALIjgjAMoeeoBQArGGWAAkLIDPPEA1jeO~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=92f9d5d4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=zqoMDIQ5CsiQxO9g6WkmxSLPwzk%3D",
+      "author": "novelinhaswpp2",
+      "authorName": "historinhasdewpp",
+      "authorFollowers": null,
+      "views": 5027,
+      "likes": 291,
+      "comments": 4,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-11T22:32:03.000Z",
+      "hashtags": [
+        "sograchata",
+        "historiasdetiktok",
+        "conversasfake"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719351918497221896",
+      "url": "https://www.tiktok.com/@s3m_nome6/video/7719351918497221896",
+      "caption": "#fakechat #ficticio #historias #conversas #relatos",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oINbgAh5KUBv5EIrgIFfBBg6CpQDWvIBR1DeES~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=ce820609&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=pLn7HYsawoRfMLUzm3PItXrpG3E%3D",
+      "author": "s3m_nome6",
+      "authorName": "Fake Chat",
+      "authorFollowers": null,
+      "views": 8809,
+      "likes": 192,
+      "comments": 7,
+      "shares": 14,
+      "durationSec": null,
+      "postedAt": "2026-12-15T02:28:10.000Z",
+      "hashtags": [
+        "fakechat",
+        "ficticio",
+        "historias",
+        "conversas",
+        "relatos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718765791990074642",
+      "url": "https://www.tiktok.com/@gta.vi086/video/7718765791990074642",
+      "caption": "#viral #foryou #historias #fakechat",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4fL2IEbIFjoAEAHoeXqeQSBWIAkoGPFPAIAAD~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=94cb0180&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=OqNEMyow4kli7lYURhhwjiV6bU8%3D",
+      "author": "gta.vi086",
+      "authorName": "Histórias",
+      "authorFollowers": null,
+      "views": 3167,
+      "likes": 61,
+      "comments": 3,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-13T12:33:36.000Z",
+      "hashtags": [
+        "viral",
+        "foryou",
+        "historias",
+        "fakechat"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717419998771154194",
+      "url": "https://www.tiktok.com/@ghostg6767/video/7717419998771154194",
+      "caption": "que resenha absurda hein KKKK #resenha #aura #tuff #chapionsleague #narracao",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAiIwYjIAFGyAN11siOTC9ihZB1KfsABICAPcq~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=c7e27fe0&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=SmUh31A12fcGQ43esoVRBbmZXSI%3D",
+      "author": "ghostg6767",
+      "authorName": "GhostG",
+      "authorFollowers": null,
+      "views": 210103,
+      "likes": 39420,
+      "comments": 297,
+      "shares": 12225,
+      "durationSec": null,
+      "postedAt": "2026-12-09T21:31:21.000Z",
+      "hashtags": [
+        "resenha",
+        "aura",
+        "tuff",
+        "chapionsleague",
+        "narracao"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718879090828168468",
+      "url": "https://www.tiktok.com/@dexxfilmes/video/7718879090828168468",
+      "caption": "Ela abandonou o marido por dinheiro, mas não sabia que ele tinha uma fortuna #filme #narracao #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osIAeY7imTeABANeRNQAALIM79G6teAEyeij3g~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=64bc2a07&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=dLm%2BY4ZOf5Eqc2wJ%2B%2Fk849b5vOI%3D",
+      "author": "dexxfilmes",
+      "authorName": "Dexx filmes",
+      "authorFollowers": null,
+      "views": 248590,
+      "likes": 14611,
+      "comments": 844,
+      "shares": 100,
+      "durationSec": null,
+      "postedAt": "2026-12-13T19:53:16.000Z",
+      "hashtags": [
+        "filme",
+        "narracao",
+        "fyp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718166436694215937",
+      "url": "https://www.tiktok.com/@dexxfilmes/video/7718166436694215937",
+      "caption": "Jovem se disfarçou de palhaço para descobrir a traição de sua esposa #filme #narracao #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIAA4LcfxcmjG3pAGePJbfRTAwIQGAAQjsBVIe~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=94aa32dc&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=f2e9xWDny9YV5RU5A9IEd6WhcuE%3D",
+      "author": "dexxfilmes",
+      "authorName": "Dexx filmes",
+      "authorFollowers": null,
+      "views": 310025,
+      "likes": 9582,
+      "comments": 465,
+      "shares": 877,
+      "durationSec": null,
+      "postedAt": "2026-12-11T21:47:51.000Z",
+      "hashtags": [
+        "filme",
+        "narracao",
+        "fyp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719514196475481345",
+      "url": "https://www.tiktok.com/@dexxfilmes/video/7719514196475481345",
+      "caption": "Parte 2 da mulher que deixou seu marido por dinheiro #filme #narracao #fyp",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooiAIOdfJQJEIICIBOk1CAiyBAzBOAwAAM1NhB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=51667bc3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=KBrDAKcSfVaVFy0s6piHmfcSroo%3D",
+      "author": "dexxfilmes",
+      "authorName": "Dexx filmes",
+      "authorFollowers": null,
+      "views": 29704,
+      "likes": 2474,
+      "comments": 29,
+      "shares": 34,
+      "durationSec": null,
+      "postedAt": "2026-12-15T12:57:47.000Z",
+      "hashtags": [
+        "filme",
+        "narracao",
+        "fyp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717726137446583570",
+      "url": "https://www.tiktok.com/@doramichael0/video/7717726137446583570",
+      "caption": "La trahison d'Isaac  #funyy_videos #iaseries #iavideo #fypppopppppppppppppppppp",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEi7xd51jAjSgU3Bi4QWsI3A0mafIHg3C5BwIB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=b95ef9b8&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=ojCcRJo%2BKBw8sxNxzTSPxdGP6ps%3D",
+      "author": "doramichael0",
+      "authorName": "𝓓𝓞𝓡𝓐🍒",
+      "authorFollowers": null,
+      "views": 1653633,
+      "likes": 266680,
+      "comments": 3370,
+      "shares": 10424,
+      "durationSec": null,
+      "postedAt": "2026-12-10T17:19:14.000Z",
+      "hashtags": [
+        "funyy_videos",
+        "iaseries",
+        "iavideo",
+        "fypppopppppppppppppppppp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719533483059580178",
+      "url": "https://www.tiktok.com/@bellavibe01/video/7719533483059580178",
+      "caption": "As gêmeas com podres especiais.  mudaram a vida de quem estava ao redor.  #historiadefrutas #frutasfalantes #novelas #historia #ia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ochU1iBIKB1AkaCVSwAEAJsbEfPhyMAissIAKA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=c025d5b4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=02z9achnHJnOhETgU3KhdDOp9Ks%3D",
+      "author": "bellavibe01",
+      "authorName": "Be Responsible",
+      "authorFollowers": null,
+      "views": 2065304,
+      "likes": 266527,
+      "comments": 1996,
+      "shares": 6772,
+      "durationSec": null,
+      "postedAt": "2026-12-15T14:12:34.000Z",
+      "hashtags": [
+        "historiadefrutas",
+        "frutasfalantes",
+        "novelas",
+        "historia",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718175830660107541",
+      "url": "https://www.tiktok.com/@frutinhas195/video/7718175830660107541",
+      "caption": "PARTE 4 | Com medo mesmo ela teve coragem para fazer a coisa certa, ou o que precisava fazer? Enquanto se preocupava com a filha, alguém também percebeu o que ela está passando. Será que Deus ouviu ela e enviou seus anjos para ajudá-la? 🥹🍒 #historia #frutinhas #noveladasfrutas #ia #fyp",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4esAvGBRDGcRxvIf3LfvQAeG8ACgAJPdDAw8A~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=6f2c217e&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=%2B77keqbcIXTkHH2xJdCrMJxa4ps%3D",
+      "author": "frutinhas195",
+      "authorName": "Frutinhas_Frutivando 🍒",
+      "authorFollowers": null,
+      "views": 1200144,
+      "likes": 186154,
+      "comments": 1050,
+      "shares": 3388,
+      "durationSec": null,
+      "postedAt": "2026-12-11T22:24:15.000Z",
+      "hashtags": [
+        "historia",
+        "frutinhas",
+        "noveladasfrutas",
+        "ia",
+        "fyp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719498646361984263",
+      "url": "https://www.tiktok.com/@deu.plot/video/7719498646361984263",
+      "caption": "O exame disparou um alerta. Só a fundadora sabia como salvar a garota 😳 Ep 3#aistory #sadstory #tiktokusa🇺🇸 #aifruit #aivideo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oshrIEDhIBBEnEtqfEAgIPVFlSh6VuDnzEfRcK~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=9d114487&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797454800&x-signature=1SfxSbPqBn950egoZKmKDVmd%2F%2FM%3D",
+      "author": "deu.plot",
+      "authorName": "Deu Plot",
+      "authorFollowers": null,
+      "views": 260518,
+      "likes": 28643,
+      "comments": 325,
+      "shares": 869,
+      "durationSec": null,
+      "postedAt": "2026-12-15T11:57:38.000Z",
+      "hashtags": [
+        "aistory",
+        "sadstory",
+        "tiktokusa",
+        "aifruit",
+        "aivideo"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719196436969114919",
+      "url": "https://www.tiktok.com/@simonerizzo98/video/7719196436969114919",
+      "caption": "Sì Muse di Meta c’è un impostazione nascosta che va disabilitata se non vuoi che vengano utilizzati i tuoi dati per addestrare modelli AI di Meta! #muse #intelligenzaartificiale #aiagent",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o8FgI14akw9iCG6iBAIZs0vfwqQouiIBCqzADA~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my2&item=7719196436969114919&ps=933b5bde&refresh_token=v3_e9867f66&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797519600&x-signature=JkFDJa%2BBZcAsXc67O67gxqrihBw%3D",
+      "author": "simonerizzo98",
+      "authorName": "Simone Rizzo",
+      "authorFollowers": null,
+      "views": 2984513,
+      "likes": 48928,
+      "comments": 1948,
+      "shares": 31036,
+      "durationSec": null,
+      "postedAt": "2026-12-14T16:24:50.000Z",
+      "hashtags": [
+        "muse",
+        "intelligenzaartificiale",
+        "aiagent"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718160134803000596",
+      "url": "https://www.tiktok.com/@bylauraviana/video/7718160134803000596",
+      "caption": "Se a inteligência artificial traz tantos impactos, por que ninguém simplesmente a desliga? A resposta envolve muito mais do que tecnologia: envolve dinheiro, poder e interesses econômicos. Mas será que estamos preparados para as consequências desse avanço? 🤖🌎 #foryou #dinheiro #tecnologia #economia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUABncDhFA4IHacpARLtACtEj1eEIpAfgrG3iE~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=v3_69bd6707&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797519600&x-signature=0Rywvf%2Bb6YYySP6Z6XEEB7v4mw4%3D",
+      "author": "bylauraviana",
+      "authorName": "laura viana",
+      "authorFollowers": null,
+      "views": 80245,
+      "likes": 33836,
+      "comments": 1661,
+      "shares": 2952,
+      "durationSec": null,
+      "postedAt": "2026-12-11T21:23:23.000Z",
+      "hashtags": [
+        "foryou",
+        "dinheiro",
+        "tecnologia",
+        "economia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717411535672446221",
+      "url": "https://www.tiktok.com/@alfredito_mx/video/7717411535672446221",
+      "caption": "Microsoft’s president, Brad Smith, has issued a statement in which he says that AI agents have begun to communicate with each other in a language that is incomprehensible to humans, which he calls “neuralese”. #Neuralese #microsoft #AI #Jamescameron #skynet",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/og9AeOroWhHB4PynCFLIAqGrIMAjifNggAeck3~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=v3_bc174e37&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797519600&x-signature=yv1WaWGeRmEtFMfpJRKYmIKlSSA%3D",
+      "author": "alfredito_mx",
+      "authorName": "Alfredo MX",
+      "authorFollowers": null,
+      "views": 201516,
+      "likes": 18190,
+      "comments": 401,
+      "shares": 1911,
+      "durationSec": null,
+      "postedAt": "2026-12-09T20:58:28.000Z",
+      "hashtags": [
+        "neuralese",
+        "microsoft",
+        "ai",
+        "jamescameron",
+        "skynet"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717475598142164242",
+      "url": "https://www.tiktok.com/@g1/video/7717475598142164242",
+      "caption": "Espionagem - A Agência Central de Inteligência dos Estados Unidos (CIA) tem compartilhado informações secretas sobre o uso da inteligência artificial pela China com grandes empresas americanas de tecnologia, segundo reportagem do jornal The Washington Post. Entre as companhias citadas estão OpenAI, Anthropic, Google e Meta. De acordo com o jornal, que ouviu fontes do governo americano, a agência criou um departamento específico para cuidar do compartilhamento dessas informações. O Congresso dos Estados Unidos também teria sido notificado sobre a iniciativa. ➡️​ A prática representa uma mudança na postura histórica do governo americano em relação à espionagem em benefício de empresas privadas. Embora a espionagem entre países seja tolerada há décadas em nome da segurança nacional, o uso de informações obtidas por agências de inteligência para favorecer companhias privadas foi rejeitado por diferentes governos dos Estados Unidos. A mudança ocorre durante o governo de Donald Trump, que considera a inteligência artificial uma tecnologia estratégica para a segurança nacional dos Estados Unidos. A ferramenta já foi utilizada, inclusive, na guerra com o Irã, na operação que capturou o ex-ditador venezuelano Nicolás Maduro e nas políticas de imigração do país. Saiba mais no link do artigo. #g1 #china #cia #estadosunidos #espionagem #ia #JN #tiktoknotícias",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8oDiABAEASAQwFAWLAALeffGsjrECEMzIDzqS~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my2&ps=933b5bde&refresh_token=v3_6a1b15c4&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797519600&x-signature=3CPB%2F3AQuywY6X%2B%2F0YTRCnECKtc%3D",
+      "author": "g1",
+      "authorName": "g1",
+      "authorFollowers": null,
+      "views": 8978,
+      "likes": 294,
+      "comments": 7,
+      "shares": 3,
+      "durationSec": null,
+      "postedAt": "2026-12-10T01:07:22.000Z",
+      "hashtags": [
+        "g1",
+        "china",
+        "cia",
+        "estadosunidos",
+        "espionagem",
+        "ia",
+        "jn",
+        "tiktoknotícias"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719214890400959752",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7719214890400959752",
+      "caption": "Nunca deixe um estranho usar o banheiro de madrugada (1) Nunca deixe um estranho usar o banheiro de madrugada... 🚽🌑 Assiste com fone 🎧 E aí: se uma mulher de casaco de lã, descalça e sem piscar pedisse pra usar o banheiro, você deixava? Essa história de terror começa com a Nalva e o Jeferson, no turno da noite de um mercadinho vinte e quatro horas. Uma mulher entra, de casaco grosso, cabelo molhado e pés descalços, e pede pra usar o banheiro. Dez minutos depois, ainda sem barulho de água, entra um homem de terno, suado, e pergunta: \"Ela piscou?\" #arquivodomedo #historiadeterror #terror #mercadinho #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oE9PgA5aCUA88iIrAIifBCgvkKpAjhEFVAB8Cf~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_1e5bddfd&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797519600&x-signature=PyEO5GxIP8PMDxaXv01qxtoN790%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 529862,
+      "likes": 70003,
+      "comments": 235,
+      "shares": 1939,
+      "durationSec": null,
+      "postedAt": "2026-12-14T19:00:00.000Z",
+      "hashtags": [
+        "arquivodomedo",
+        "historiadeterror",
+        "terror",
+        "mercadinho",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719251797247823112",
+      "url": "https://www.tiktok.com/@salasegura1/video/7719251797247823112",
+      "caption": "Ela virou um demônio… mas ainda era minha irmã 🩸 #terror #demonio #irmaos #historiadeterror #salasegura #roblox #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osIDrIA1Mp5ECCPbdmkBuGAAEAcTgfAEggfFVS~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_094ea130&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797519600&x-signature=sdpQWbhbzVJeiziO1%2FSBKxCAEZI%3D",
+      "author": "salasegura1",
+      "authorName": "Sala segura",
+      "authorFollowers": null,
+      "views": 480487,
+      "likes": 69990,
+      "comments": 891,
+      "shares": 3673,
+      "durationSec": null,
+      "postedAt": "2026-12-14T19:59:34.000Z",
+      "hashtags": [
+        "terror",
+        "demonio",
+        "irmaos",
+        "historiadeterror",
+        "salasegura",
+        "roblox",
+        "fyp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719363270292901127",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7719363270292901127",
+      "caption": "Nunca deixe um estranho usar o banheiro de madrugada (Final) Quem tem medo... 🚽🌑 Assiste com fone 🎧 E aí: quem nunca fingiu que estava tudo bem quando não estava? No final dessa história de terror, a Nalva encara a criatura sem entregar nada e a leva até o balcão pra pagar a bolacha. A van chega e leva a mulher, mas o Jeferson lembra de um senhor educado, de guarda-chuva, que entrou no começo do turno e também foi pro fundo da loja. O homem de terno sussurra: \"Esse é diferente.\" No fundo, a descarga toca, e a tranca começa a girar. #arquivodomedo #historiadeterror #terror #mercadinho #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocLs70fUAAAiAWtlAIFSgXQDefOjdfrEGJJBBQ~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_430d659e&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797519600&x-signature=FSgA0Y2UsFsbthS4c4J%2B1xTJM20%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 181692,
+      "likes": 32293,
+      "comments": 180,
+      "shares": 504,
+      "durationSec": null,
+      "postedAt": "2026-12-15T15:00:00.000Z",
+      "hashtags": [
+        "arquivodomedo",
+        "historiadeterror",
+        "terror",
+        "mercadinho",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718179129329421574",
+      "url": "https://www.tiktok.com/@hisrias_do_theo/video/7718179129329421574",
+      "caption": "Nesta Cidade, se o Monstro Souber a Resposta, Ele Te Come (Parte 1) #animation #fyp #foryou #historia #terror #suspense",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMp4OupEAUVEAQ4IkCFrAeADg2cyABPkfHHCB6~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_34f3c645&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1797519600&x-signature=VGHhgATAcz8c3ti7%2BvGFMI1CxXo%3D",
+      "author": "hisrias_do_theo",
+      "authorName": "Histórias do Theo",
+      "authorFollowers": null,
+      "views": 319768,
+      "likes": 31889,
+      "comments": 2164,
+      "shares": 757,
+      "durationSec": null,
+      "postedAt": "2026-12-11T22:37:07.000Z",
+      "hashtags": [
+        "animation",
+        "fyp",
+        "foryou",
+        "historia",
+        "terror",
+        "suspense"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
