@@ -1,0 +1,461 @@
+{
+  "collectedAt": "2026-12-18T14:50:58.435Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 17,
+  "estimatedUsd": 0.0043,
+  "keywords": [
+    "terror",
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos",
+    "creepypasta"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "terror",
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos",
+          "creepypasta"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 2
+    }
+  },
+  "items": [
+    {
+      "id": "7720449817247337748",
+      "url": "https://www.tiktok.com/@carolanagass/video/7720449817247337748",
+      "caption": "Emocionante e engraçado ao mesmo tempo 🥺😂 do jeitinho que gosto que a vida seja 🙏🏻",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/osIIUIj5gAxiBHluRFfgIrDBD8JZAEEeFq6FFk~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_73886afc&x-expires=1797685200&x-signature=23k7O67DG%2BYbMZGRJ4kEtWjl9g0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "carolanagass",
+      "authorName": "Carol Gass",
+      "authorFollowers": null,
+      "views": 1638392,
+      "likes": 450513,
+      "comments": 2514,
+      "shares": 44875,
+      "durationSec": null,
+      "postedAt": "2026-12-18T01:28:41.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719936046628130066",
+      "url": "https://www.tiktok.com/@vidas.e.historias5/video/7719936046628130066",
+      "caption": "Ele só tinha arroz com ovo na marmita. Enquanto isso, os colegas saboreavam picanha e faziam questão de humilhá-lo. Mas eles ainda não imaginavam o que estava por trás daquela história. #ArrozComOvo #Novelinha #HistóriaDeVida #Humildade #NovelaRural",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMf3AaOBsr8dIgE6k8nF5CfDC1AgIQVFh5cAAB~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_268b48b5&x-expires=1797685200&x-signature=NU6YzFVoSWOtgJboo%2FacbvtivPI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "vidas.e.historias5",
+      "authorName": "Vidas e Historias",
+      "authorFollowers": null,
+      "views": 1370921,
+      "likes": 117115,
+      "comments": 1695,
+      "shares": 3487,
+      "durationSec": null,
+      "postedAt": "2026-12-16T16:14:46.000Z",
+      "hashtags": [
+        "arrozcomovo",
+        "novelinha",
+        "históriadevida",
+        "humildade",
+        "novelarural"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719869211476086038",
+      "url": "https://www.tiktok.com/@rishtacenterlahore738/video/7719869211476086038",
+      "caption": "Tailbone + Backpain Chiropractic medical treatment Adjustments #backpain_relief #chiropractic_medical_treatment #boday_cracks #asmr_sound #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oA2QAIYCjclIWAfeE3cRJPCaOeEGIDLnIC8L7g~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_e0ef61df&x-expires=1797685200&x-signature=EuOVRLfTEpEmsxsdmwxO8Mho%2F5k%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "rishtacenterlahore738",
+      "authorName": "Spinecare Center US",
+      "authorFollowers": null,
+      "views": 10733573,
+      "likes": 199968,
+      "comments": 4775,
+      "shares": 59119,
+      "durationSec": null,
+      "postedAt": "2026-12-16T11:55:27.000Z",
+      "hashtags": [
+        "backpain_relief",
+        "chiropractic_medical_treatment",
+        "boday_cracks",
+        "asmr_sound",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720361343341137173",
+      "url": "https://www.tiktok.com/@irmaspina_oficial/video/7720361343341137173",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYEkISgIEwDAJciFDkB0MrOux3xBREF4IA8ffO~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_2ea2af56&x-expires=1797685200&x-signature=P4HwzR1jZj6v%2FDtNFhEcrYF%2F5Ak%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "irmaspina_oficial",
+      "authorName": "irmas.pina",
+      "authorFollowers": null,
+      "views": 466120,
+      "likes": 58286,
+      "comments": 269,
+      "shares": 370,
+      "durationSec": null,
+      "postedAt": "2026-12-17T19:45:10.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720425293810289926",
+      "url": "https://www.tiktok.com/@gabrielebrendaa/video/7720425293810289926",
+      "caption": "Eu pensei que eu ia ter que ir no hospital 😫  ##cuidado##lentes##lentesdecontacto##atencao",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owKWt9iIIAw1SOkf6diukZg5PgrUXCARBAjIEy~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_17ceec70&x-expires=1797685200&x-signature=0GtlONBHRlQAqqgeC4UU5sOC74U%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "gabrielebrendaa",
+      "authorName": "Gabriele Brenda✿",
+      "authorFollowers": null,
+      "views": 419507,
+      "likes": 34761,
+      "comments": 421,
+      "shares": 789,
+      "durationSec": null,
+      "postedAt": "2026-12-17T23:53:32.000Z",
+      "hashtags": [
+        "cuidado",
+        "lentes",
+        "lentesdecontacto",
+        "atencao"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720356116416171285",
+      "url": "https://www.tiktok.com/@onirotv/video/7720356116416171285",
+      "caption": "Você teria ido? #creepypasta #analoghorror #skinwalker  mais um do ASSOMBROSO.VLOG",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooAPx2AXukBIlYnF0AAnHik8GApyNiEaAQoAT~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_2460e45d&x-expires=1797685200&x-signature=Wv7u7q3pfroiBhC7xlSgqfkSB%2FY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "onirotv",
+      "authorName": "Oniro",
+      "authorFollowers": null,
+      "views": 445588,
+      "likes": 65205,
+      "comments": 2697,
+      "shares": 11382,
+      "durationSec": null,
+      "postedAt": "2026-12-17T21:20:00.000Z",
+      "hashtags": [
+        "creepypasta",
+        "analoghorror",
+        "skinwalker"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720357731307212040",
+      "url": "https://www.tiktok.com/@gabriella_jacinto0/video/7720357731307212040",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4fIICwnA4nusIKknMAiIGwOwFiJA1AhkDBqFi~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_8620bb10&x-expires=1797685200&x-signature=d3UmrG1rAcG3jqON7qu6UlElqBs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "gabriella_jacinto0",
+      "authorName": "gabriellajacinto",
+      "authorFollowers": null,
+      "views": 609617,
+      "likes": 119295,
+      "comments": 321,
+      "shares": 886,
+      "durationSec": null,
+      "postedAt": "2026-12-17T19:31:13.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719950638167231762",
+      "url": "https://www.tiktok.com/@danidanip/video/7719950638167231762",
+      "caption": "Ainda bem que ele não tem tiktok 👀 Me sigam no insta _dailypimentel_ #fyp",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYslXzFEQIeS5hKDYxWIiGjCRQK3odfeAAZLEj~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_18ba6d80&x-expires=1797685200&x-signature=xVx%2BeDu8%2FIahqxHmflfaX0OzrGA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "danidanip",
+      "authorName": "danizinha",
+      "authorFollowers": null,
+      "views": 656497,
+      "likes": 114233,
+      "comments": 2126,
+      "shares": 6038,
+      "durationSec": null,
+      "postedAt": "2026-12-16T17:11:25.000Z",
+      "hashtags": [
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720062942569368854",
+      "url": "https://www.tiktok.com/@j.e.k.a.s/video/7720062942569368854",
+      "caption": "e só Deus sabe o que eu daria para voltar a este tempo… #familia #fy #foryoupagе #saudade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oImjxrSLExbyAFQseAkEogFLcNxIBLDkEIGfRI~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_01d5f3c2&x-expires=1797685200&x-signature=1H8vzl1a8C%2B%2BCLBgP%2BwaWxr0GcI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "j.e.k.a.s",
+      "authorName": "jess",
+      "authorFollowers": null,
+      "views": 798780,
+      "likes": 281539,
+      "comments": 981,
+      "shares": 11157,
+      "durationSec": null,
+      "postedAt": "2026-12-17T00:27:24.000Z",
+      "hashtags": [
+        "familia",
+        "fy",
+        "foryoupagе",
+        "saudade"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719689364686540052",
+      "url": "https://www.tiktok.com/@milene_vitoriaa/video/7719689364686540052",
+      "caption": "🕊️🕊️ #arte #mileninhavt",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oULsWLHUrxBbBrNDB2FEgcD5EIARfvhQQhf8Ud~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_d4535ab0&x-expires=1797685200&x-signature=gOitmnyCc1reQ1gtUP7XWMeIb0s%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "milene_vitoriaa",
+      "authorName": "mileninhavt 🕊️",
+      "authorFollowers": null,
+      "views": 1715553,
+      "likes": 112633,
+      "comments": 309,
+      "shares": 707,
+      "durationSec": null,
+      "postedAt": "2026-12-16T00:17:37.000Z",
+      "hashtags": [
+        "arte",
+        "mileninhavt"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7710717183206100245",
+      "url": "https://www.tiktok.com/@garnetlim/video/7710717183206100245",
+      "caption": "#ad Temporada de panettone oficialmente aberta! 🎄🍫 Comecei com o novo Duplo Recheio de Chocolate Amargo com Frutas Vermelhas da Kopenhagen. Uma ideia para presentear ou abrir e compartilhar o melhor pedaço do ano! ❤️ @Kopenhagen #NatalKopenhagen #NatalKopMIS #publi",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owAADLljDBjHGeQAGeaJfERJAQIoGAAQTsqeII~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_d57f7e2c&x-expires=1797685200&x-signature=5J1riq28Gb1qdgRs%2B63tMSXwjVI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "garnetlim",
+      "authorName": "Garnet",
+      "authorFollowers": null,
+      "views": 7086272,
+      "likes": 4082,
+      "comments": 29,
+      "shares": 94,
+      "durationSec": null,
+      "postedAt": "2026-11-21T20:00:52.000Z",
+      "hashtags": [
+        "ad",
+        "natalkopenhagen",
+        "natalkopmis",
+        "publi"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716566157846842631",
+      "url": "https://www.tiktok.com/@nataliakreuser/video/7716566157846842631",
+      "caption": "#ad Zendaya dançando, foto com Denis Villeneuve, atriz de obsessão cantando em português. Que isso, um filme? Se foi, eu fui PROTAGONISTA SIM! Tudo que rolou na Premiere Global de #DunaParte3 e levei comigo o Cerapotão garante 120h de hidratação para a sua pele, imagina em Arrakis, ein? É coisa de Lisan Al Gaib! @Cerave Brasil | #DefyTheDry #DuneMovie #DesafieORessecamento Parceria*",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMB2WAfAASX21iACTq9BAFOjiiIAwEhwIAAAsZ~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_e4a4291b&x-expires=1797685200&x-signature=1dYTPAmKEpwqU%2B9eHkfZYzsHOSI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "nataliakreuser",
+      "authorName": "Natalia Kreuser",
+      "authorFollowers": null,
+      "views": 10067789,
+      "likes": 41100,
+      "comments": 101,
+      "shares": 422,
+      "durationSec": null,
+      "postedAt": "2026-12-07T14:17:52.000Z",
+      "hashtags": [
+        "ad",
+        "dunaparte3",
+        "defythedry",
+        "dunemovie",
+        "desafieoressecamento"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720637951641718037",
+      "url": "https://www.tiktok.com/@theain.naing4/video/7720637951641718037",
+      "caption": "#Smule karaoke #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osIeFJEAoqALfImNAkjolSec05GSDCPI1A1WOl~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_12c1b318&x-expires=1797688800&x-signature=rpHxOwRukpTmVTSknoeGJWZ%2BP7k%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "theain.naing4",
+      "authorName": "noetoo39",
+      "authorFollowers": null,
+      "views": 19772,
+      "likes": 409,
+      "comments": 2,
+      "shares": 2,
+      "durationSec": null,
+      "postedAt": "2026-12-18T13:38:34.000Z",
+      "hashtags": [
+        "smule",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717294769189276959",
+      "url": "https://www.tiktok.com/@gamingchamp40/video/7717294769189276959",
+      "caption": "mini game brain fun filter #brainfun #GamingTikTok #PuzzleChallenge #Elephant #BrainTeaser #IQTest #MindChallenge #TikTokPuzzle #canyousolveit",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oAFYsJurGA2YEfbBE27VoRVBVAZfIIvAEMcAED~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_6dbdf9fb&x-expires=1797688800&x-signature=Lnc3iZAJeRlbacgfs5IMdeKUUM0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "gamingchamp40",
+      "authorName": "Gaming Champ",
+      "authorFollowers": null,
+      "views": 2621231,
+      "likes": 17140,
+      "comments": 160,
+      "shares": 355,
+      "durationSec": null,
+      "postedAt": "2026-12-09T13:25:21.000Z",
+      "hashtags": [
+        "brainfun",
+        "gamingtiktok",
+        "puzzlechallenge",
+        "elephant",
+        "brainteaser",
+        "iqtest",
+        "mindchallenge",
+        "tiktokpuzzle",
+        "canyousolveit"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719896357175070004",
+      "url": "https://www.tiktok.com/@historias.que.aco2/video/7719896357175070004",
+      "caption": "Ele mandou o homem de camiseta suja esperar na calçada. Uma hora depois, ligou pro cirurgião da mãe dele, e o telefone tocou no banco. #novela #historiasemocionantes #reflexao #hospital #humildade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYlSleAXAIALrAxWAfAtIkEieSEAbED4vGorRL~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_e153d8e9&x-expires=1797688800&x-signature=vUyRSXJtKDtKDQcdhhdJ0hjcoqU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "historias.que.aco2",
+      "authorName": "Historias que Acolhem",
+      "authorFollowers": null,
+      "views": 4739756,
+      "likes": 450467,
+      "comments": 19796,
+      "shares": 42624,
+      "durationSec": null,
+      "postedAt": "2026-12-16T13:40:45.000Z",
+      "hashtags": [
+        "novela",
+        "historiasemocionantes",
+        "reflexao",
+        "hospital",
+        "humildade"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719575646434872579",
+      "url": "https://www.tiktok.com/@nullnuclearbr/video/7719575646434872579",
+      "caption": "Would you have stopped clapping? 👏 One of the dictators has escaped… and now you live under Joseph Stalin. Moscow, 1937: during the Great Terror, a factory director was reportedly the first to sit down after an 11-minute ovation for Stalin. That same night, he was arrested. 👇 #stalin #history #sovietunion #greatterror #dictator #historytok #scarystories #creepy",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUWEjEYAlia1BFiEx6AXAIRFcBGApDPNAAhoy~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=ee065064&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797624000&x-signature=m9X3eIO%2FcgGv1eRdNZ9HfM6FJHw%3D",
+      "author": "nullnuclearbr",
+      "authorName": "NULL Nuclear",
+      "authorFollowers": null,
+      "views": 5443135,
+      "likes": 426535,
+      "comments": 2295,
+      "shares": 63145,
+      "durationSec": null,
+      "postedAt": "2026-12-16T19:00:00.000Z",
+      "hashtags": [
+        "stalin",
+        "history",
+        "sovietunion",
+        "greatterror",
+        "dictator",
+        "historytok",
+        "scarystories",
+        "creepy"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720006585283644693",
+      "url": "https://www.tiktok.com/@naminhacidade_/video/7720006585283644693",
+      "caption": "A única voz que os monstros não conseguem imitar Na minha cidade, os monstros imitam qualquer voz. Menos uma. Quando a sirene tocar, tranque a porta. E se ouvir três batidinhas... não abra. 👉 Continua na Parte 2. Você abriria a porta? Comente aqui. #terror #historiadeterror #monstros #animacao #shorts",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o46HesABeAJrA0GTJQZFIeQAoLWkfitAOwIIGw~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=05a9f4fd&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797624000&x-signature=kMzsmdok9MjPd01J%2F3JRO0UFHBI%3D",
+      "author": "naminhacidade_",
+      "authorName": "na minha cidade",
+      "authorFollowers": null,
+      "views": 466920,
+      "likes": 79289,
+      "comments": 922,
+      "shares": 2217,
+      "durationSec": null,
+      "postedAt": "2026-12-16T23:00:00.000Z",
+      "hashtags": [
+        "terror",
+        "historiadeterror",
+        "monstros",
+        "animacao",
+        "shorts"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
