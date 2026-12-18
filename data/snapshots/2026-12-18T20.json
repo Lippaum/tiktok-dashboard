@@ -1,0 +1,467 @@
+{
+  "collectedAt": "2026-12-18T20:26:24.716Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 18,
+  "estimatedUsd": 0.0045,
+  "keywords": [
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 3
+    }
+  },
+  "items": [
+    {
+      "id": "7687590355545509136",
+      "url": "https://www.tiktok.com/@juntan_hd2/video/7687590355545509136",
+      "caption": "#Smule",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIpvfoAXfAIgP12kADjVftCTzED4FInv65bIZs~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_885596d7&x-expires=1797710400&x-signature=pT2VyZaz13FqcORZTlaKJWg2pS4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "juntan_hd2",
+      "authorName": "Juntan🏡",
+      "authorFollowers": null,
+      "views": 861846,
+      "likes": 17675,
+      "comments": 219,
+      "shares": 414,
+      "durationSec": null,
+      "postedAt": "2026-09-20T12:17:25.000Z",
+      "hashtags": [
+        "smule"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720378083970157855",
+      "url": "https://www.tiktok.com/@jyt/video/7720378083970157855",
+      "caption": "LUDA @Ludacris #jyt #boyband #whichone #dancechallenge",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/ocCIXfGXLAk1SKRfAj0AAE2Il14QgqAeAWJU7I~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_81ef4124&x-expires=1797710400&x-signature=9ACqF3IRzF6VnSo43%2FIty6MAxTM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "jyt",
+      "authorName": "JYT",
+      "authorFollowers": null,
+      "views": 1284639,
+      "likes": 230587,
+      "comments": 2816,
+      "shares": 3575,
+      "durationSec": null,
+      "postedAt": "2026-12-17T20:50:05.000Z",
+      "hashtags": [
+        "jyt",
+        "boyband",
+        "whichone",
+        "dancechallenge"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7698497653558103314",
+      "url": "https://www.tiktok.com/@euwalesdeluca/video/7698497653558103314",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oouXIKFOtuUQCacWBCDAI71gRtqgjBTEIoEefj~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_1b27bcfe&x-expires=1797710400&x-signature=ogS5YB5ijhG1dzGSXcWX9c1TV%2F8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "euwalesdeluca",
+      "authorName": "Wales De Luca",
+      "authorFollowers": null,
+      "views": 31039820,
+      "likes": 513549,
+      "comments": 9589,
+      "shares": 15815,
+      "durationSec": null,
+      "postedAt": "2026-10-19T21:42:57.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719216253906275605",
+      "url": "https://www.tiktok.com/@gustavodecastrooo/video/7719216253906275605",
+      "caption": "MUSEU DE ARTE DA PAMPULHA - BH #arquitetura #arquitectura #turismo #bh #pampulha #nature #museu #museum",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4AvLqBkzgBIEYV4nz4SViL9hAlyKiIaAAqdn~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_45515fa5&x-expires=1797710400&x-signature=1RuuNXqPejpCkanZ7iBfBVTygaQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "gustavodecastrooo",
+      "authorName": "GustavoDeCastro",
+      "authorFollowers": null,
+      "views": 86,
+      "likes": 13,
+      "comments": 3,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-14T17:41:37.000Z",
+      "hashtags": [
+        "arquitetura",
+        "arquitectura",
+        "turismo",
+        "bh",
+        "pampulha",
+        "nature",
+        "museu",
+        "museum"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714770279347670292",
+      "url": "https://www.tiktok.com/@creepystories2029/video/7714770279347670292",
+      "caption": "Um acidente acaba transformando ela em uma empresária das pipocas #novelinha #humor #noveladefrutas #historias #drama",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIA7A1CB247iCWiILBIAWGAOsXwfhQ0QAAiEaB~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_c3bc6c8f&x-expires=1797710400&x-signature=AlOO6xaSS3rO6Khqq912J%2FQiL3I%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "creepystories2029",
+      "authorName": "Creepystories2029",
+      "authorFollowers": null,
+      "views": 2364702,
+      "likes": 257482,
+      "comments": 1620,
+      "shares": 7662,
+      "durationSec": null,
+      "postedAt": "2026-12-02T18:08:56.000Z",
+      "hashtags": [
+        "novelinha",
+        "humor",
+        "noveladefrutas",
+        "historias",
+        "drama"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719596985094901025",
+      "url": "https://www.tiktok.com/@peterpool90/video/7719596985094901025",
+      "caption": "Just Goofin out here 🤷🏻‍♂️ #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oUqHDfWEBB01iZBCohihM0IJkAzIWMZox5IYIA~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_42bb439a&x-expires=1797710400&x-signature=uYSd8n7XMQQ4tUX%2FHQr2SGDkN6g%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover&item=7719596985094901025",
+      "author": "peterpool90",
+      "authorName": "PeterPool",
+      "authorFollowers": null,
+      "views": 22382149,
+      "likes": 926564,
+      "comments": 17142,
+      "shares": 347894,
+      "durationSec": null,
+      "postedAt": "2026-12-15T18:19:05.000Z",
+      "hashtags": [
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709552172706336014",
+      "url": "https://www.tiktok.com/@zotik_6/video/7709552172706336014",
+      "caption": "Странный он какой то",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oYQIBfd9LATjDHmICnzEAICk1HfFIdmPVlRfAz~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_c098f17d&x-expires=1797710400&x-signature=%2BD5rwnBa6S5QTZf9KK8XK8jIsd0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "zotik_6",
+      "authorName": "тгк:zot110",
+      "authorFollowers": null,
+      "views": 123526637,
+      "likes": 9340970,
+      "comments": 56687,
+      "shares": 779643,
+      "durationSec": null,
+      "postedAt": "2026-11-18T16:40:34.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714829782189427982",
+      "url": "https://www.tiktok.com/@turbotax/video/7714829782189427982",
+      "caption": "The good news is you don’t have to wait any longer. Use the TurboTax Refund Calculator to see your estimated refund online today.",
+      "coverUrl": null,
+      "author": "turbotax",
+      "authorName": "Intuit TurboTax",
+      "authorFollowers": null,
+      "views": 4,
+      "likes": 7,
+      "comments": 7,
+      "shares": 8,
+      "durationSec": null,
+      "postedAt": "2026-12-02T22:00:00.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711122338082835726",
+      "url": "https://www.tiktok.com/@creativestorydiy/video/7711122338082835726",
+      "caption": "The full story, start to finish 🎬 Dad poured gold on one son and mud on the other… ten years later, one candle explains everything. 🕯️ #drama #tungtungtungsahur #tungworld",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oMDxgADAAIrAFA8jSSfCVZ2NP1wba2CYAEDejE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_90ce48ba&x-expires=1797710400&x-signature=0hJUYsfDV7W8fptBO%2Bx1yy56Mzc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "creativestorydiy",
+      "authorName": "Creative DIY Story",
+      "authorFollowers": null,
+      "views": 7029219,
+      "likes": 541914,
+      "comments": 2869,
+      "shares": 46219,
+      "durationSec": null,
+      "postedAt": "2026-11-22T22:13:23.000Z",
+      "hashtags": [
+        "drama",
+        "tungtungtungsahur",
+        "tungworld"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7694026088770440469",
+      "url": "https://www.tiktok.com/@iamurhope/video/7694026088770440469",
+      "caption": "Peru, yall readyyy!  우리지미니 틱톡 가르쳐주깅 @jimin",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooMNgQfgMFnfVTrpAQ8fAeAAfWlWAWMiUYANla~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_2442ccf7&x-expires=1797710400&x-signature=V7Y4rshM%2BjcblBzJG9IEAZvVIdo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "iamurhope",
+      "authorName": "hobipower",
+      "authorFollowers": null,
+      "views": 67566136,
+      "likes": 15782462,
+      "comments": 253471,
+      "shares": 984338,
+      "durationSec": null,
+      "postedAt": "2026-10-07T20:30:58.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719256242161569054",
+      "url": "https://www.tiktok.com/@victoohcd8u/video/7719256242161569054",
+      "caption": "#fyp #foryou #edit",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-85c255-tx/ocrIxm6nQZEaBT0wQBlAJDEeFBFYvSfQbgcD7E~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_0ab81f9c&x-expires=1797710400&x-signature=gJVp1hlsM0VhTNmwC2HsiiSZzV4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "victoohcd8u",
+      "authorName": "victoohcd8u",
+      "authorFollowers": null,
+      "views": 59974,
+      "likes": 2821,
+      "comments": 168,
+      "shares": 38,
+      "durationSec": null,
+      "postedAt": "2026-12-14T20:16:59.000Z",
+      "hashtags": [
+        "fyp",
+        "foryou",
+        "edit"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7691313334947155220",
+      "url": "https://www.tiktok.com/@thanhtrungchupanh/video/7691313334947155220",
+      "caption": "Lens FE 85mm f1.8 siêu xoá phông #sonyzve10 #mayanh #chupanh #photography #xuhuong",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUCGCoVaBIyM394QAViCuWI71AfX1iAIicwmCX~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_616949db&x-expires=1797710400&x-signature=9tkaxdGlV78vjhOaPvg75ERpoe8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "thanhtrungchupanh",
+      "authorName": "Thành Trung",
+      "authorFollowers": null,
+      "views": 118587,
+      "likes": 4410,
+      "comments": 94,
+      "shares": 206,
+      "durationSec": null,
+      "postedAt": "2026-09-30T13:03:59.000Z",
+      "hashtags": [
+        "sonyzve10",
+        "mayanh",
+        "chupanh",
+        "photography",
+        "xuhuong"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717488477130067221",
+      "url": "https://www.tiktok.com/@info_marcy_/video/7717488477130067221",
+      "caption": "#マルシィ #凪",
+      "coverUrl": null,
+      "author": "info_marcy_",
+      "authorName": "マルシィ",
+      "authorFollowers": null,
+      "views": 7,
+      "likes": 7,
+      "comments": 7,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-10T01:57:00.000Z",
+      "hashtags": [
+        "マルシィ",
+        "凪"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7701139019484368130",
+      "url": "https://www.tiktok.com/@lamine.yamal/video/7701139019484368130",
+      "caption": "🩷",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owOVupBuAA61FjdYAQFUv8ID4fzFVTfELIDOfQ~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_228643dc&x-expires=1797710400&x-signature=0tiq2ZvVZ%2BHh70ftPRbhm7hjsj4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lamine.yamal",
+      "authorName": "Lamine Yamal",
+      "authorFollowers": null,
+      "views": 202508184,
+      "likes": 28827395,
+      "comments": 388631,
+      "shares": 803930,
+      "durationSec": null,
+      "postedAt": "2026-10-27T00:32:57.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717721873924082951",
+      "url": "https://www.tiktok.com/@parreiraakn/video/7717721873924082951",
+      "caption": "KKKKKKKKKKKKKKK #fyp #viral #engracado #humor #foryou",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQWCRjAAyiASABOAV10TILwA2iErfA1BIa2yda~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_81a308be&x-expires=1797710400&x-signature=Yu7cYQPu8N07DU%2BQLvz8BY7TKuM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "parreiraakn",
+      "authorName": "parreiraakn'",
+      "authorFollowers": null,
+      "views": 443685,
+      "likes": 74007,
+      "comments": 855,
+      "shares": 13439,
+      "durationSec": null,
+      "postedAt": "2026-12-10T17:02:39.000Z",
+      "hashtags": [
+        "fyp",
+        "viral",
+        "engracado",
+        "humor",
+        "foryou"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720331847279873298",
+      "url": "https://www.tiktok.com/@dantemoranparanormal/video/7720331847279873298",
+      "caption": "Las brujas también van misa #dantemoran #paranormal #historiasdeterror",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUCrBkkxEoPFZcIAMgjIJMRoRCziDBDmEfgIec~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=c666c220&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797645600&x-signature=ktWToue5zn%2Bce7eLDAGeQheydYo%3D",
+      "author": "dantemoranparanormal",
+      "authorName": "Dante Morán",
+      "authorFollowers": null,
+      "views": 987862,
+      "likes": 105760,
+      "comments": 1417,
+      "shares": 15274,
+      "durationSec": null,
+      "postedAt": "2026-12-17T17:50:43.000Z",
+      "hashtags": [
+        "dantemoran",
+        "paranormal",
+        "historiasdeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720439441868868903",
+      "url": "https://www.tiktok.com/@ojonocturno2/video/7720439441868868903",
+      "caption": "El trato de Doble M. El hombre de las botas vino por don Anselmo, pero no contaba con que Mateo regresaría por su abuelo. Un machete, una cruz y una decisión que le costó la fama. ¿Tú habrías regresado por tu familia? #historiasdeterror  #creepy #miedo  #rancho",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oUCSMQ5gM8B2PFfKgQ8bAmAACXfEAWGIeIgjNR~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=9f834777&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797645600&x-signature=hNxHuAWItg9dfoa2aqYRRf%2FiFRI%3D",
+      "author": "ojonocturno2",
+      "authorName": "Ojo Nocturno",
+      "authorFollowers": null,
+      "views": 757247,
+      "likes": 101371,
+      "comments": 257,
+      "shares": 3141,
+      "durationSec": null,
+      "postedAt": "2026-12-18T00:48:20.000Z",
+      "hashtags": [
+        "historiasdeterror",
+        "creepy",
+        "miedo",
+        "rancho"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719965414788238599",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7719965414788238599",
+      "caption": "Dorme, nenê, que a Cuca vem pegar (2) Dorme, nenê, que a Cuca vem pegar... 🚪🌑 Assiste com fone 🎧 E aí: você conseguia ficar de olho fechado ou ia espiar? Nessa parte da história de terror, a avó do Joaquim tranca a casa inteira, coisa que ela nunca fez, e conta a regra: a Cuca só pega quem fica acordado, olhando pra ela. O problema é que ele já olhou. Agora ele precisa fingir que dorme, enquanto passos molhados param na porta da cozinha, dão a volta na casa e chegam bem na janela do quarto. E aí a avó para de cantar. #arquivodomedo #historiadeterror #terror #cuca #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEEGPylBAi3AiA2YjaOILpACAMAcATJiAS0in~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=9c38fffc&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797645600&x-signature=HgKEgU3g46roIVgL4H9S69hkYUI%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 681244,
+      "likes": 91595,
+      "comments": 610,
+      "shares": 2454,
+      "durationSec": null,
+      "postedAt": "2026-12-16T22:00:00.000Z",
+      "hashtags": [
+        "arquivodomedo",
+        "historiadeterror",
+        "terror",
+        "cuca",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
