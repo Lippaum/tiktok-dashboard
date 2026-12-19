@@ -1,0 +1,477 @@
+{
+  "collectedAt": "2026-12-19T04:44:55.679Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 19,
+  "estimatedUsd": 0.0048,
+  "keywords": [
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7703595535009156383",
+      "url": "https://www.tiktok.com/@mrbeast/video/7703595535009156383",
+      "caption": "Bro really juan that challenge",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/o8fwAh3DKqRREAEAqofFKESDCXAE6IRotjVAAE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_5479bf85&x-expires=1797739200&x-signature=qgWVU8iz9D7ePexgEY52IDsRmDY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "mrbeast",
+      "authorName": "MrBeast",
+      "authorFollowers": null,
+      "views": 51047617,
+      "likes": 5757489,
+      "comments": 94970,
+      "shares": 319798,
+      "durationSec": null,
+      "postedAt": "2026-11-02T15:25:37.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719610714037538062",
+      "url": "https://www.tiktok.com/@tftk001/video/7719610714037538062",
+      "caption": "Beef Roast 🥩🔥 #Recipe #beef #roast #5MinutePlus #outdoorcooking",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/ok4kPV8IgR4iARGzEk3GyAariA2FhkAiBEuAB~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ced66b7c&x-expires=1797739200&x-signature=i%2FvslumsWsR9DnFCsfAwjaElgnY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "tftk001",
+      "authorName": "max",
+      "authorFollowers": null,
+      "views": 10956771,
+      "likes": 927846,
+      "comments": 5259,
+      "shares": 101367,
+      "durationSec": null,
+      "postedAt": "2026-12-15T19:12:30.000Z",
+      "hashtags": [
+        "recipe",
+        "beef",
+        "roast",
+        "5minuteplus",
+        "outdoorcooking"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7708684303412022561",
+      "url": "https://www.tiktok.com/@ariishkaa/video/7708684303412022561",
+      "caption": "Dc??#тренд #танцы #залетит",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oUrVTgfnJAp0BjcIgEibevMBDf7AM5riGIDH6I~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_64a707ed&x-expires=1797739200&x-signature=10YdRQhAr9XQbfYvsL4sBN06688%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover&item=7708684303412022561",
+      "author": "ariishkaa",
+      "authorName": "Тгк:Ari_shaass",
+      "authorFollowers": null,
+      "views": 43125481,
+      "likes": 8082987,
+      "comments": 16423,
+      "shares": 195307,
+      "durationSec": null,
+      "postedAt": "2026-11-16T08:32:20.000Z",
+      "hashtags": [
+        "тренд",
+        "танцы",
+        "залетит"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711435814634392850",
+      "url": "https://www.tiktok.com/@budderstheking/video/7711435814634392850",
+      "caption": "POV: inside a parrot's nest 📸🦜#birds #parrot #dancing #dance #higgsfield",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMABYBDJFAzJBDJXARgaACUEDnoIQUAfgrIGeE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_aeb293af&x-expires=1797739200&x-signature=U%2BbxmqINd5ePeP1iYAL%2BXgoyVqM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "budderstheking",
+      "authorName": "Budderstheking",
+      "authorFollowers": null,
+      "views": 2741814,
+      "likes": 162597,
+      "comments": 2244,
+      "shares": 45047,
+      "durationSec": null,
+      "postedAt": "2026-11-23T18:29:37.000Z",
+      "hashtags": [
+        "birds",
+        "parrot",
+        "dancing",
+        "dance",
+        "higgsfield"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720357317882957095",
+      "url": "https://www.tiktok.com/@caracolplay/video/7720357317882957095",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o8DrBk0XE8BFkwOAtQ0IJlAaRca9DDDfEf0IDm~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_d981ce92&x-expires=1797739200&x-signature=jTLlfdzB8mBDueKKT2TdB4Q8SRo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&item=7720357317882957095&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "caracolplay",
+      "authorName": "Caracolplay",
+      "authorFollowers": null,
+      "views": 1023926,
+      "likes": 12927,
+      "comments": 653,
+      "shares": 21267,
+      "durationSec": null,
+      "postedAt": "2026-12-17T19:29:31.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713388579103247622",
+      "url": "https://www.tiktok.com/@pixelstud1o/video/7713388579103247622",
+      "caption": "Alanzoka sobrevivendo a 2º NOITE no Five Nights at Freddy's ( Animação 3D ) #animation #fivenightsatfreddy #fivenightsatfreddy #fnaf #alanzoka #animation3d",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAfOjYlcDCBFa4GEAIIAfAAVvNwgCrphDCVNEA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_0c55cf98&x-expires=1797739200&x-signature=FThb30C%2FWcFX0SC%2Fh1eaKKy9hJI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "pixelstud1o",
+      "authorName": "PIXEL STUDIO",
+      "authorFollowers": null,
+      "views": 628447,
+      "likes": 241562,
+      "comments": 1009,
+      "shares": 14426,
+      "durationSec": null,
+      "postedAt": "2026-11-29T00:47:16.000Z",
+      "hashtags": [
+        "animation",
+        "fivenightsatfreddy",
+        "fnaf",
+        "alanzoka",
+        "animation3d"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7691731723146611982",
+      "url": "https://www.tiktok.com/@megaamerican/video/7691731723146611982",
+      "caption": "behind the scenes",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oQzQWpIbDDhvjS3eRmF9gSQERAwpG9JfEABq6o~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_5c7df016&x-expires=1797739200&x-signature=REj5uRtIIDEn7XTWGpu1bho3FFU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "megaamerican",
+      "authorName": "mega",
+      "authorFollowers": null,
+      "views": 90582018,
+      "likes": 8743441,
+      "comments": 85851,
+      "shares": 186033,
+      "durationSec": null,
+      "postedAt": "2026-10-01T16:08:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709931927754591501",
+      "url": "https://www.tiktok.com/@evangepetrakis/video/7709931927754591501",
+      "caption": "my day in the life running EP Jewels 🤍 @QuickBooks with Intuit Intelligence gives me more brains for my business, helping me make confident decisions and keep growing while focusing on what I love most - creating & connecting with our commmunity! #ad #business #ditl",
+      "coverUrl": null,
+      "author": "evangepetrakis",
+      "authorName": "evange",
+      "authorFollowers": null,
+      "views": 9,
+      "likes": 7,
+      "comments": 7,
+      "shares": 9,
+      "durationSec": null,
+      "postedAt": "2026-11-19T17:13:44.000Z",
+      "hashtags": [
+        "ad",
+        "business",
+        "ditl"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711475783134383378",
+      "url": "https://www.tiktok.com/@republiqueeh/video/7711475783134383378",
+      "caption": "Ib: @Republicaa_🫠🍪 #creatorsearchinsight #foryoupage #viral #foryou",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oslZAfIKBAc1iaQCGEiql5ImgAqIhOiwwdIQUA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_0c33221a&x-expires=1797739200&x-signature=UbgKaomGDKXu%2FBPEf09z7v8k3to%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "republiqueeh",
+      "authorName": "Republique ! 💛",
+      "authorFollowers": null,
+      "views": 482027,
+      "likes": 37397,
+      "comments": 887,
+      "shares": 3575,
+      "durationSec": null,
+      "postedAt": "2026-11-23T21:04:38.000Z",
+      "hashtags": [
+        "creatorsearchinsight",
+        "foryoupage",
+        "viral",
+        "foryou"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7692218686123281685",
+      "url": "https://www.tiktok.com/@alencarzaoficial/video/7692218686123281685",
+      "caption": "KKKKKK",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUfyAv3AACAiBFwrzkBPu1IlYIHsFRIxBi3CrY~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_dba5dd07&x-expires=1797739200&x-signature=71VIxUUsGa4I616uPvyArBHaAl4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "alencarzaoficial",
+      "authorName": "alencarzão",
+      "authorFollowers": null,
+      "views": 56075884,
+      "likes": 7382715,
+      "comments": 18918,
+      "shares": 67532,
+      "durationSec": null,
+      "postedAt": "2026-10-02T23:37:17.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720857243637304606",
+      "url": "https://www.tiktok.com/@veterantime/video/7720857243637304606",
+      "caption": "",
+      "coverUrl": null,
+      "author": "veterantime",
+      "authorName": "Veterantime",
+      "authorFollowers": null,
+      "views": 0,
+      "likes": 7,
+      "comments": 7,
+      "shares": 8,
+      "durationSec": null,
+      "postedAt": "2026-12-19T03:49:37.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718386062975913237",
+      "url": "https://www.tiktok.com/@mari_fonsecattk/video/7718386062975913237",
+      "caption": "Garrafa térmica de 1 Litro toda em Inox por um precinho incrível! ❤️ #garrafatermica #ofertarelampago",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEvA7i3IBAAdihPphvEzAaYNmxAxE4AlJBa0j~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_2238f323&x-expires=1797739200&x-signature=4Hhp9kEwVqGQPz9AQhWmxxHOE30%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mari_fonsecattk",
+      "authorName": "Mari Fonseca",
+      "authorFollowers": null,
+      "views": 68153,
+      "likes": 403,
+      "comments": 13,
+      "shares": 55,
+      "durationSec": null,
+      "postedAt": "2026-12-12T12:00:02.000Z",
+      "hashtags": [
+        "garrafatermica",
+        "ofertarelampago"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720827505938058504",
+      "url": "https://www.tiktok.com/@anamarta53251/video/7720827505938058504",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0IWKIA1Dkl4GiLjy6EB9wBCqnAfAIymNIoDiv~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_29785a0f&x-expires=1797739200&x-signature=uOgqvbspogVovcGfSvd8ostN%2FGU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "anamarta53251",
+      "authorName": "Anamarta",
+      "authorFollowers": null,
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-19T01:54:25.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720303673443650829",
+      "url": "https://www.tiktok.com/@xxxxxxx7440/video/7720303673443650829",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/okBCki2BwxjABOsifL1IBAAyEKkv1kIwgXVQRp~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_8dd1fd36&x-expires=1797739200&x-signature=HLiF0ph3MgUOx2eYopULwOjus%2BA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "xxxxxxx7440",
+      "authorName": "xxxxxxx",
+      "authorFollowers": null,
+      "views": 1230862,
+      "likes": 20533,
+      "comments": 289,
+      "shares": 2459,
+      "durationSec": null,
+      "postedAt": "2026-12-17T16:01:26.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709938833810279693",
+      "url": "https://www.tiktok.com/@ethanrodecoffee/video/7709938833810279693",
+      "caption": "#Ad A very long to-do list and more brains for our business from Intuit @QuickBooks. With Intuit Intelligence, we can keep up with the numbers quicker + easier, so we can grow FLUR with confidence.",
+      "coverUrl": null,
+      "author": "ethanrodecoffee",
+      "authorName": "Ethan Rode",
+      "authorFollowers": null,
+      "views": 9,
+      "likes": 7,
+      "comments": 7,
+      "shares": 9,
+      "durationSec": null,
+      "postedAt": "2026-11-19T17:40:35.000Z",
+      "hashtags": [
+        "ad"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719683149927615750",
+      "url": "https://www.tiktok.com/@ideias.genias25/video/7719683149927615750",
+      "caption": "Você já reparou nesse bonequinho no WhatsApp? 👀 O Muse está chamando a atenção, e entender como funcionam os recursos de inteligência artificial e as configurações de privacidade é cada vez mais importante. Confira o vídeo e compartilhe com alguém que também precisa conhecer essas informações! 📲🔒 #Muse #WhatsApp #MetaAI #PrivacidadeDigital #DicasDeWhatsApp",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/okYUvuqIAwKigSH5E0p5y3aEiF9ihVAQBIqDB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=09e666d3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797674400&x-signature=GL%2BsBqTom%2Fs58%2F14mCpx2UcVhHU%3D",
+      "author": "ideias.genias25",
+      "authorName": "ideias.genias25",
+      "authorFollowers": null,
+      "views": 11772198,
+      "likes": 170493,
+      "comments": 7061,
+      "shares": 394077,
+      "durationSec": null,
+      "postedAt": "2026-12-15T23:53:38.000Z",
+      "hashtags": [
+        "muse",
+        "whatsapp",
+        "metaai",
+        "privacidadedigital",
+        "dicasdewhatsapp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719916339053284614",
+      "url": "https://www.tiktok.com/@ejecentral/video/7719916339053284614",
+      "caption": "💔 La inteligencia artificial fue utilizada para recrear una escena que ha tocado el corazón de miles: el último adiós a Punch, el monito que se volvió viral por buscar consuelo en un peluche después de perder a su madre. Cibernautas imaginaron su despedida en Japón y compartieron las imágenes. Vía: @hchentretenimiento #Punch #Adiós #VideosVirales",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owliaAalourAYhxcKbEAAaPyAAixirBAp7lKI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=9930d010&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797674400&x-signature=kuvuch7coAQsj4zvfByOSNPPQzU%3D",
+      "author": "ejecentral",
+      "authorName": "EjeCentral",
+      "authorFollowers": null,
+      "views": 1755691,
+      "likes": 163320,
+      "comments": 1322,
+      "shares": 26815,
+      "durationSec": null,
+      "postedAt": "2026-12-16T22:15:00.000Z",
+      "hashtags": [
+        "punch",
+        "adiós",
+        "videosvirales"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720015427711143189",
+      "url": "https://www.tiktok.com/@mipitaocara/video/7720015427711143189",
+      "caption": "VÍDEO DE LULA CANTANDO SOBRE INSETOS, CRIADO COM INTELIGÊNCIA ARTIFICIAL, VIRA MEME NAS REDES SOCIAIS A polêmica envolvendo a menção a insetos comestíveis no Plano Clima do governo federal ganhou um novo capítulo nas redes sociais. Desta vez, um vídeo produzido com inteligência artificial, que mostra o presidente Luiz Inácio Lula da Silva cantando sobre o consumo de insetos em um ritmo inspirado no estilo irreverente dos Mamonas Assassinas, viralizou na internet. A montagem utiliza humor e sátira para ironizar a repercussão do assunto, especialmente após a divulgação de informações sobre a presença de insetos comestíveis entre as alternativas de produção de proteínas mencionadas no documento do governo. O tema ganhou destaque depois que usuários das redes sociais passaram a compartilhar trechos do Plano Clima, levantando questionamentos sobre uma possível substituição da carne bovina por insetos na alimentação dos brasileiros. Entretanto, o governo federal esclareceu que o documento não recomenda que a população substitua a carne por insetos. A menção está relacionada ao incentivo à produção de proteínas alternativas na agricultura familiar. Enquanto a discussão continua, as montagens e os memes envolvendo o presidente seguem circulando nas redes sociais, transformando a polêmica em mais um assunto de repercussão na internet.",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMBiAAgIhFJNOEwEQrED7nfWQkGfgECjBcGzCR~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=d29a8fdd&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797674400&x-signature=yjgWHCI2rXSpOoOu%2FTVtbRTHAsg%3D",
+      "author": "mipitaocara",
+      "authorName": "MIPITAOCARA",
+      "authorFollowers": null,
+      "views": 526473,
+      "likes": 38205,
+      "comments": 1156,
+      "shares": 29391,
+      "durationSec": null,
+      "postedAt": "2026-12-16T21:23:02.000Z",
+      "hashtags": [],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718219414541225236",
+      "url": "https://www.tiktok.com/@izabela.anholett/video/7718219414541225236",
+      "caption": "O presidente da Microsoft pediu uma lei urgente ao governo americano porque agentes de IA criaram uma língua matemática chamada neuralese que nenhum humano entende. Sem palavras e sem gramática, perdemos a chance de vigiar o que elas combinam entre si, como no ataque autônomo de agentes da OpenAI ao Hugging Face. Quando as máquinas abandonam as palavras humanas, a supervisão deixa de existir. Manda esse vídeo para aquele amigo que diz que a IA nunca vai sair do controle. #InteligenciaArtificial #Microsoft #OpenAI #Tecnologia #SegurancaDigital",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYnEbEkDA7AEfe8FfAWrDAAsEgcz5OI5TXcAH4~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=baa6a531&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797674400&x-signature=E5ZyzqpVUc2ykv1AZFul0jQXzD0%3D",
+      "author": "izabela.anholett",
+      "authorName": "Izabela Anholett",
+      "authorFollowers": null,
+      "views": 409429,
+      "likes": 31775,
+      "comments": 967,
+      "shares": 6896,
+      "durationSec": null,
+      "postedAt": "2026-12-12T13:00:00.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "microsoft",
+        "openai",
+        "tecnologia",
+        "segurancadigital"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
