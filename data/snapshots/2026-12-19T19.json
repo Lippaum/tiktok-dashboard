@@ -1,0 +1,473 @@
+{
+  "collectedAt": "2026-12-19T19:40:21.741Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 19,
+  "estimatedUsd": 0.0048,
+  "keywords": [
+    "curiosidades",
+    "fatoscuriosos",
+    "creepypasta",
+    "historiareal",
+    "conversasfakes"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "curiosidades",
+          "fatoscuriosos",
+          "creepypasta",
+          "historiareal",
+          "conversasfakes"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7689936085543095573",
+      "url": "https://www.tiktok.com/@sarakallyni/video/7689936085543095573",
+      "caption": "#tiktokshop",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMieE74ERU2fnPSJJgDC0IbuIAvq56DnL4CBFB~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ed6ebaba&x-expires=1797793200&x-signature=4N8t8HNOYTcM1IBlSP1lHt1G1Kg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "sarakallyni",
+      "authorName": "dicasdasarinha",
+      "authorFollowers": null,
+      "views": 358179,
+      "likes": 1537,
+      "comments": 64,
+      "shares": 182,
+      "durationSec": null,
+      "postedAt": "2026-09-26T19:59:35.000Z",
+      "hashtags": [
+        "tiktokshop"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721098702202408200",
+      "url": "https://www.tiktok.com/@souza.de.assis/video/7721098702202408200",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osIum1uCqA2FvwIl2KIA8iiA02B5LkBi2fctnu~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_59d7d3bd&x-expires=1797793200&x-signature=Tagv9JtR1SHYPdoMS3R5voqGYms%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "souza.de.assis",
+      "authorName": "@🅢🅞🅤🅩🅐 🅓🅔 🅐🅢🅢🅘🅢",
+      "authorFollowers": null,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-19T19:26:47.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712594308825664776",
+      "url": "https://www.tiktok.com/@deusmeouviu91/video/7712594308825664776",
+      "caption": "🤍🎚️ #jesusjeus #filhodedeus #deus",
+      "coverUrl": null,
+      "author": "deusmeouviu91",
+      "authorName": "deusmeouviu",
+      "authorFollowers": null,
+      "views": 87057,
+      "likes": 9302,
+      "comments": 2798,
+      "shares": 384,
+      "durationSec": null,
+      "postedAt": "2026-11-26T21:25:21.000Z",
+      "hashtags": [
+        "jesusjeus",
+        "filhodedeus",
+        "deus"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706677240225959188",
+      "url": "https://www.tiktok.com/@solimar.fn/video/7706677240225959188",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oENClBfEAg8FqnaUhQB4RhAkPiQfFHEID0P5Pn~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_1a9e29ef&x-expires=1797793200&x-signature=K%2B6cvopp6LYQG15JKyMzcdbKst8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "solimar.fn",
+      "authorName": "Solimar",
+      "authorFollowers": null,
+      "views": 1272611,
+      "likes": 28123,
+      "comments": 258,
+      "shares": 3984,
+      "durationSec": null,
+      "postedAt": "2026-11-10T22:43:58.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716691629720997133",
+      "url": "https://www.tiktok.com/@jiilianrosee/video/7716691629720997133",
+      "caption": "finally puffer season #winter #lipsync #brunette #lyrics #fyp",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oACBUZEwpXAi1i5Mk8IczifGbiBHBA1I3Aj1yX~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_3798638f&x-expires=1797793200&x-signature=%2FdpT28vhd9qVRCONnQ4cFCkcb1o%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "jiilianrosee",
+      "authorName": "🧁",
+      "authorFollowers": null,
+      "views": 16647558,
+      "likes": 1698552,
+      "comments": 4284,
+      "shares": 8925,
+      "durationSec": null,
+      "postedAt": "2026-12-07T22:25:04.000Z",
+      "hashtags": [
+        "winter",
+        "lipsync",
+        "brunette",
+        "lyrics",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709392278699379986",
+      "url": "https://www.tiktok.com/@badagdld/video/7709392278699379986",
+      "caption": "Kit Prestobarba Com 22 Refil C",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okUVC9dsEy5F9LQAuAxIfpa0jLqfDDEzIfCIoo~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_2db74cf7&x-expires=1797793200&x-signature=seDh981GOnwkI1knuZHFEPFOPG4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "badagdld",
+      "authorName": "badagdld",
+      "authorFollowers": null,
+      "views": 3405239,
+      "likes": 21106,
+      "comments": 167,
+      "shares": 3784,
+      "durationSec": null,
+      "postedAt": "2026-11-18T06:19:48.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719256242161569054",
+      "url": "https://www.tiktok.com/@victoohcd8u/video/7719256242161569054",
+      "caption": "#fyp #foryou #edit",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-85c255-tx/ocrIxm6nQZEaBT0wQBlAJDEeFBFYvSfQbgcD7E~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_9e6b7d53&x-expires=1797793200&x-signature=1rAFz2iFU%2FC41te2ji1xhhkGiPM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "victoohcd8u",
+      "authorName": "victoohcd8u",
+      "authorFollowers": null,
+      "views": 74093,
+      "likes": 3691,
+      "comments": 194,
+      "shares": 55,
+      "durationSec": null,
+      "postedAt": "2026-12-14T20:16:59.000Z",
+      "hashtags": [
+        "fyp",
+        "foryou",
+        "edit"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715703473433578783",
+      "url": "https://www.tiktok.com/@creditkarma/video/7715703473433578783",
+      "caption": "$0 Federal + $15 State",
+      "coverUrl": null,
+      "author": "creditkarma",
+      "authorName": "Intuit Credit Karma",
+      "authorFollowers": null,
+      "views": 5,
+      "likes": 7,
+      "comments": 7,
+      "shares": 7,
+      "durationSec": null,
+      "postedAt": "2026-12-05T06:30:09.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718032809226423573",
+      "url": "https://www.tiktok.com/@ademilsonalves_24/video/7718032809226423573",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQDnFEmEXQ6NsFUIV4ufg3RfyCDACjAI3WQfAD~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_496f2706&x-expires=1797793200&x-signature=CmaCQFxU95alO2RZpQPd%2FPUlcE4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "ademilsonalves_24",
+      "authorName": "F E E",
+      "authorFollowers": null,
+      "views": 1117408,
+      "likes": 45243,
+      "comments": 1393,
+      "shares": 6970,
+      "durationSec": null,
+      "postedAt": "2026-12-11T13:09:11.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719640002166017288",
+      "url": "https://www.tiktok.com/@reflexoes.diarias1978/video/7719640002166017288",
+      "caption": "🌕✨ A noite em que o céu explodiu em cores sobre a praia! 🌊😱 Me segue pra mais paisagens surreais! #PaisagemSurreal #Lua #Universo #fantasias",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEfvh09ABACEAtgvfuDGUrI7IEAuvqR8aFbEA1~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_4bd2c45f&x-expires=1797793200&x-signature=2h9k3cci7jrTAEU8hEIDWBd9tJU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "reflexoes.diarias1978",
+      "authorName": "reflexões diárias",
+      "authorFollowers": null,
+      "views": 111,
+      "likes": 17,
+      "comments": 2,
+      "shares": 2,
+      "durationSec": null,
+      "postedAt": "2026-12-15T21:06:11.000Z",
+      "hashtags": [
+        "paisagemsurreal",
+        "lua",
+        "universo",
+        "fantasias"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7703565844210519302",
+      "url": "https://www.tiktok.com/@cj.h467/video/7703565844210519302",
+      "caption": "#tiktok",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4yWCeF6IEsYh3CBJkqEoDJB6I0tpJTfgA6FXR~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_4904e123&x-expires=1797793200&x-signature=%2FwsUYGe8wfnCPTFgtwZ5zj799Jw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "cj.h467",
+      "authorName": "Cj H",
+      "authorFollowers": null,
+      "views": 1998639,
+      "likes": 13865,
+      "comments": 162,
+      "shares": 3901,
+      "durationSec": null,
+      "postedAt": "2026-11-02T13:31:01.000Z",
+      "hashtags": [
+        "tiktok"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7708931691154279688",
+      "url": "https://www.tiktok.com/@funnybabychaos/video/7708931691154279688",
+      "caption": "Como não rir?!  #cute #kid #baby #fofo #gta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oc5IdeBjxFOPAC4XVV3kjKAD8EIofDfDI7oJWN~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_c083a3f2&x-expires=1797793200&x-signature=JPoc%2FSuimXNpF7JdA4%2B5A9PqVQU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=sg1&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "funnybabychaos",
+      "authorName": "Funny Baby Chaos",
+      "authorFollowers": null,
+      "views": 681792,
+      "likes": 14263,
+      "comments": 236,
+      "shares": 3965,
+      "durationSec": null,
+      "postedAt": "2026-11-17T00:32:14.000Z",
+      "hashtags": [
+        "cute",
+        "kid",
+        "baby",
+        "fofo",
+        "gta"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721058062940835094",
+      "url": "https://www.tiktok.com/@lihalamj/video/7721058062940835094",
+      "caption": "Mira más de cerca la primera opción y descubre qué hace que valga la pena explorarla.",
+      "coverUrl": null,
+      "author": "lihalamj",
+      "authorName": "Lihala",
+      "authorFollowers": null,
+      "views": 1,
+      "likes": 7,
+      "comments": 7,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-19T16:48:53.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718888494457720082",
+      "url": "https://www.tiktok.com/@tanoshingo0/video/7718888494457720082",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owjvgoLYMAegIoN8cgbE4KpAfjjYfteDAgfAli~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_cffec82b&x-expires=1797793200&x-signature=xkf5UxDLDa%2F6fp68zE7trgtmJXg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "tanoshingo0",
+      "authorName": "👑楽しんご👑",
+      "authorFollowers": null,
+      "views": 222674,
+      "likes": 9727,
+      "comments": 252,
+      "shares": 237,
+      "durationSec": null,
+      "postedAt": "2026-12-13T20:29:53.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717918147860319540",
+      "url": "https://www.tiktok.com/@jabirzakari519/video/7717918147860319540",
+      "caption": "WAs not finished yet💯",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUIEej1aEb1EUlGBvb5DfBYR2VAFBk4gBNDrI2~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_7c27ab88&x-expires=1797793200&x-signature=O3AGN%2BqhRMbP8yzf3nNWl7UYaLk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "jabirzakari519",
+      "authorName": "Jabir Zakari",
+      "authorFollowers": null,
+      "views": 379029,
+      "likes": 15162,
+      "comments": 154,
+      "shares": 814,
+      "durationSec": null,
+      "postedAt": "2026-12-11T05:44:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719701333682556182",
+      "url": "https://www.tiktok.com/@historias.trascendentes/video/7719701333682556182",
+      "caption": "¿Por qué nadie ha podido explorar el fondo del Amazonas? 🌿 Y lo que encontraron debajo de los árboles #curiosidades #datoscuriosos #amazonas #selva #exploracion",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o8PLANWIhAZDbFk4AtI2efEiFEArAAQ122xfAE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=d81f42cc&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797728400&x-signature=wr0XThOnatNvMmAAuU92uU6e060%3D",
+      "author": "historias.trascendentes",
+      "authorName": "Historias Trascendentales",
+      "authorFollowers": null,
+      "views": 4795807,
+      "likes": 559669,
+      "comments": 1442,
+      "shares": 36398,
+      "durationSec": null,
+      "postedAt": "2026-12-16T11:00:00.000Z",
+      "hashtags": [
+        "curiosidades",
+        "datoscuriosos",
+        "amazonas",
+        "selva",
+        "exploracion"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718906461916597524",
+      "url": "https://www.tiktok.com/@gabivy2/video/7718906461916597524",
+      "caption": "#fyp #foryoupage #foryou #viral #curiosidades",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oExBIsppQXAIePXAAjDM41wxiWIeASWeZDc8CS~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=d5c80bdd&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797728400&x-signature=za%2FC1O2F72s072a6ErruUe70vd8%3D",
+      "author": "gabivy2",
+      "authorName": "gabiꨄ",
+      "authorFollowers": null,
+      "views": 348559,
+      "likes": 67117,
+      "comments": 2353,
+      "shares": 2900,
+      "durationSec": null,
+      "postedAt": "2026-12-13T21:39:33.000Z",
+      "hashtags": [
+        "fyp",
+        "foryoupage",
+        "foryou",
+        "viral",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719536190935813397",
+      "url": "https://www.tiktok.com/@curiosodemais15/video/7719536190935813397",
+      "caption": "Posso comer esse jacaré? #curiosidades #jacare",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQ9hzrBmELPUAFKU0FUICgBTEROIBdDfEIWfRK~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=36360c91&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797728400&x-signature=B%2BtMDofFAMTWF54PoX5WqCaeJok%3D",
+      "author": "curiosodemais15",
+      "authorName": "Curioso De mais",
+      "authorFollowers": null,
+      "views": 254224,
+      "likes": 23411,
+      "comments": 201,
+      "shares": 711,
+      "durationSec": null,
+      "postedAt": "2026-12-15T14:23:10.000Z",
+      "hashtags": [
+        "curiosidades",
+        "jacare"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719575251218189569",
+      "url": "https://www.tiktok.com/@cristiane.salamon/video/7719575251218189569",
+      "caption": "#curiosidade#foryou #viral",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/os5LY8XiaP9EpBvWb8vNrAIRh0yBIAFIBciS8~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=1478f7f5&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797728400&x-signature=lheAst4cbCLUd%2BNt%2FQomoRMS2ok%3D",
+      "author": "cristiane.salamon",
+      "authorName": "Cristiane Salamon",
+      "authorFollowers": null,
+      "views": 256788,
+      "likes": 12854,
+      "comments": 1110,
+      "shares": 1869,
+      "durationSec": null,
+      "postedAt": "2026-12-15T16:54:50.000Z",
+      "hashtags": [
+        "curiosidade",
+        "foryou",
+        "viral"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
