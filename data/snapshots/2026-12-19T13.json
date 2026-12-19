@@ -1,0 +1,476 @@
+{
+  "collectedAt": "2026-12-19T13:58:28.197Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 19,
+  "estimatedUsd": 0.0048,
+  "keywords": [
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror",
+    "misterio"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror",
+          "misterio"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7706443197148433678",
+      "url": "https://www.tiktok.com/@xxxgglll8/video/7706443197148433678",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oAtlxeA5eAQlfKnTAGjVUxCskIHkLIqoNZLQON~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_4c1f97b3&x-expires=1797771600&x-signature=uNkEFbBNUMG%2BTQnPDzSppFplqHA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "xxxgglll8",
+      "authorName": "xxxgglll8",
+      "authorFollowers": null,
+      "views": 1625474,
+      "likes": 65668,
+      "comments": 2475,
+      "shares": 2848,
+      "durationSec": null,
+      "postedAt": "2026-11-10T07:36:42.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719276366402768150",
+      "url": "https://www.tiktok.com/@........crow/video/7719276366402768150",
+      "caption": "night in monaco🥹✨️ song name:LUMIRUS (slowed) Dj-samir & Nulteex #monaco  #night  #carspotting  #supercar  #caredit",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQIgIAWJGYSgASGsRLMBeUEffe1RPIQAQ0XQGE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_5b783b42&x-expires=1797771600&x-signature=xiSezh2Ve30Ncm3bYJA%2FIfUDCec%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "........crow",
+      "authorName": "Crow",
+      "authorFollowers": null,
+      "views": 1155160,
+      "likes": 118145,
+      "comments": 108,
+      "shares": 1725,
+      "durationSec": null,
+      "postedAt": "2026-12-14T21:34:53.000Z",
+      "hashtags": [
+        "monaco",
+        "night",
+        "carspotting",
+        "supercar",
+        "caredit"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720997373022883092",
+      "url": "https://www.tiktok.com/@maria_elo45/video/7720997373022883092",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogNyYMfZAylgeMIZIfgWQaQMgKS8YVuZeAMfil~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_03f237ea&x-expires=1797771600&x-signature=sVHByxzhcnBoJJ7iETwtVGkDUZo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "maria_elo45",
+      "authorName": "elo🌸",
+      "authorFollowers": null,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-19T12:53:22.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706983670208400653",
+      "url": "https://www.tiktok.com/@foll...girl7/video/7706983670208400653",
+      "caption": "#😘",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oANED9wSVIAL4VJKJltP0fA6hgEeTBDrqEgRLF~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_cce80e1d&x-expires=1797771600&x-signature=JwXldzUWXxxHajkywaQ%2Fo8BRnqk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "foll...girl7",
+      "authorName": "pyari___girl91",
+      "authorFollowers": null,
+      "views": 6863265,
+      "likes": 363355,
+      "comments": 8439,
+      "shares": 102977,
+      "durationSec": null,
+      "postedAt": "2026-11-11T18:33:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716989154348780821",
+      "url": "https://www.tiktok.com/@rahmatllah.kanduz/video/7716989154348780821",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooMEBGAUkIAE4js4ijQBYfAyMgEeJBDgrIyRlF~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_4a20408f&x-expires=1797771600&x-signature=%2FwNaVYeiOoCaVTm8P7sKCMBGUaY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "rahmatllah.kanduz",
+      "authorName": "Rahmatllah kanduzi",
+      "authorFollowers": null,
+      "views": 191,
+      "likes": 62,
+      "comments": 30,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-08T17:39:22.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720378083970157855",
+      "url": "https://www.tiktok.com/@jyt/video/7720378083970157855",
+      "caption": "LUDA @Ludacris #jyt #boyband #whichone #dancechallenge",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/ocCIXfGXLAk1SKRfAj0AAE2Il14QgqAeAWJU7I~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_132a21ac&x-expires=1797771600&x-signature=BzHkz4WdYb%2BXJv0KSeKAa1Ha5yg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "jyt",
+      "authorName": "JYT",
+      "authorFollowers": null,
+      "views": 3977394,
+      "likes": 452780,
+      "comments": 3400,
+      "shares": 5568,
+      "durationSec": null,
+      "postedAt": "2026-12-17T20:50:05.000Z",
+      "hashtags": [
+        "jyt",
+        "boyband",
+        "whichone",
+        "dancechallenge"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7694026088770440469",
+      "url": "https://www.tiktok.com/@iamurhope/video/7694026088770440469",
+      "caption": "Peru, yall readyyy!  우리지미니 틱톡 가르쳐주깅 @jimin",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooMNgQfgMFnfVTrpAQ8fAeAAfWlWAWMiUYANla~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_e4a4b5b0&x-expires=1797771600&x-signature=GgfZFAzDQwpTJEGrUFnF%2FDfsRiE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "iamurhope",
+      "authorName": "hobipower",
+      "authorFollowers": null,
+      "views": 67656153,
+      "likes": 15803281,
+      "comments": 253620,
+      "shares": 984900,
+      "durationSec": null,
+      "postedAt": "2026-10-07T20:30:58.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7709538827869637919",
+      "url": "https://www.tiktok.com/@julissa_prado/video/7709538827869637919",
+      "caption": "#ad I'm not quitting Rizos Curls! I'm quitting the idea that big business decisions should be a guessing game. QuickBooks with Intuit Intelligence gives me more brains for my business so I can make confident decisions as we grow! Ready to stop second-guessing? Check out Intuit @QuickBooks to learn more!",
+      "coverUrl": null,
+      "author": "julissa_prado",
+      "authorName": "Julissa Prado",
+      "authorFollowers": null,
+      "views": 9,
+      "likes": 7,
+      "comments": 7,
+      "shares": 5,
+      "durationSec": null,
+      "postedAt": "2026-11-18T15:48:29.000Z",
+      "hashtags": [
+        "ad"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7697677827088403733",
+      "url": "https://www.tiktok.com/@xekuroo1/video/7697677827088403733",
+      "caption": "edgeglow effect (waterfall Screen trend) Song title: TURAN - Slowed ASTXR & MC ETERNA ➡️:Place your phone face down, set the brightness to maximum, and turn off the lights, just for fun✨ #edgelighting #waterfallscreen  #stereospeaker #fypage  #geonexiz",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooAiraABiTAzavDEOiPAWlBAiYEIOtcpUl8TN~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_dc8bb1e6&x-expires=1797771600&x-signature=HWaFpcY3WWCSgkgYUUx%2F1eAvP%2BU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "xekuroo1",
+      "authorName": "geonexiz",
+      "authorFollowers": null,
+      "views": 1981352,
+      "likes": 145322,
+      "comments": 1313,
+      "shares": 7673,
+      "durationSec": null,
+      "postedAt": "2026-10-17T16:41:31.000Z",
+      "hashtags": [
+        "edgelighting",
+        "waterfallscreen",
+        "stereospeaker",
+        "fypage",
+        "geonexiz"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715653287764102431",
+      "url": "https://www.tiktok.com/@ishowspeed/video/7715653287764102431",
+      "caption": "#ishowspeed @Balun",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/osefnjzAHUCIjuA3hxGUkWQeJQlLKAjlwLkIQx~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_cc33623b&x-expires=1797771600&x-signature=qcsPMFk9zNKKgoFfJ86q7K9FVgA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "ishowspeed",
+      "authorName": "IShowSpeed",
+      "authorFollowers": null,
+      "views": 106418418,
+      "likes": 17343396,
+      "comments": 258682,
+      "shares": 1188141,
+      "durationSec": null,
+      "postedAt": "2026-12-05T03:15:48.000Z",
+      "hashtags": [
+        "ishowspeed"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718389448550993170",
+      "url": "https://www.tiktok.com/@aabobrinha1/video/7718389448550993170",
+      "caption": "Vem pra minha live #aboboralive #tiktoklive #viral",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owIjeZIdxgBfJsGvCAe0L8A4DPIUlGxrDnOWOI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_fa6936bf&x-expires=1797771600&x-signature=Ekbtrdtf1JKJ0heqk0Nik6rpXN4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "aabobrinha1",
+      "authorName": "Abóbora",
+      "authorFollowers": null,
+      "views": 1359049,
+      "likes": 20597,
+      "comments": 1754,
+      "shares": 541,
+      "durationSec": null,
+      "postedAt": "2026-12-12T12:13:14.000Z",
+      "hashtags": [
+        "aboboralive",
+        "tiktoklive",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7704961006409174279",
+      "url": "https://www.tiktok.com/@its.anaalu.s/video/7704961006409174279",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oY5tvrA2eAITchHUBGjV5UCIhIDoLIX4ewpI6f~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_c94b86cd&x-expires=1797771600&x-signature=tVs0R9ehzhjyn5rDYdeKRr4UgCc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "its.anaalu.s",
+      "authorName": "pinkie.ana 𐙚",
+      "authorFollowers": null,
+      "views": 4723749,
+      "likes": 621770,
+      "comments": 5687,
+      "shares": 9166,
+      "durationSec": null,
+      "postedAt": "2026-11-06T07:44:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715479227251870990",
+      "url": "https://www.tiktok.com/@turbotax/video/7715479227251870990",
+      "caption": "Why manifest when you can KNOW! See your estimated refund for yourself with the TurboTax Refund Calculator online 🔮",
+      "coverUrl": null,
+      "author": "turbotax",
+      "authorName": "Intuit TurboTax",
+      "authorFollowers": null,
+      "views": 5,
+      "likes": 7,
+      "comments": 7,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-04T16:00:00.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7713246599236898100",
+      "url": "https://www.tiktok.com/@mary.cxmpos/video/7713246599236898100",
+      "caption": "🤯😮‍💨 #fyyy #bigben #london #vidareal",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIBT9v9eDIUOGKlNAEFCUWRMXBf6rcBEEZgAEC~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_d7b38f7b&x-expires=1797771600&x-signature=JZFev%2Bu5QT9EQtFOcbxXQ5yXpl8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mary.cxmpos",
+      "authorName": "Mary Campos",
+      "authorFollowers": null,
+      "views": 16277,
+      "likes": 2068,
+      "comments": 24,
+      "shares": 71,
+      "durationSec": null,
+      "postedAt": "2026-11-28T15:36:16.000Z",
+      "hashtags": [
+        "fyyy",
+        "bigben",
+        "london",
+        "vidareal"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718569274683493638",
+      "url": "https://www.tiktok.com/@camidalp/video/7718569274683493638",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osoDteGULfzzOu7NvjnQADZIcVIggSLeAW7acI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_a13ac79f&x-expires=1797771600&x-signature=8XcpmixXex1J6NgqXoJbjsiDH7w%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "camidalp",
+      "authorName": "camila dal",
+      "authorFollowers": null,
+      "views": 3303197,
+      "likes": 686702,
+      "comments": 519,
+      "shares": 20474,
+      "durationSec": null,
+      "postedAt": "2026-12-12T23:50:59.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719017604106439942",
+      "url": "https://www.tiktok.com/@melancia_vermelhaa/video/7719017604106439942",
+      "caption": "parte 1 #ia #animação #novelinhas #frutas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okWAolfhHENIuALrfD0Q4aPAAPEYADeAmtdGIW~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=9018d5b7&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797706800&x-signature=dX3V3mnyb3eeIBdKsa5HoeUBvls%3D",
+      "author": "melancia_vermelhaa",
+      "authorName": "Melanciavermelha",
+      "authorFollowers": null,
+      "views": 10998534,
+      "likes": 531727,
+      "comments": 4351,
+      "shares": 10087,
+      "durationSec": null,
+      "postedAt": "2026-12-14T13:00:00.000Z",
+      "hashtags": [
+        "ia",
+        "animação",
+        "novelinhas",
+        "frutas"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720405895364218120",
+      "url": "https://www.tiktok.com/@chamatorta/video/7720405895364218120",
+      "caption": "#frutasfalantes #frutas #Novelas #ia",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYAiX9QOEVBIyB3HiEZaNakxckIYlIEvbAR97~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=929772fa&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797706800&x-signature=D41rBgXd%2BE9KiO0%2Fov%2BHjmNwPeA%3D",
+      "author": "chamatorta",
+      "authorName": "chamatortta",
+      "authorFollowers": null,
+      "views": 1232353,
+      "likes": 116134,
+      "comments": 1327,
+      "shares": 2349,
+      "durationSec": null,
+      "postedAt": "2026-12-17T22:38:50.000Z",
+      "hashtags": [
+        "frutasfalantes",
+        "frutas",
+        "novelas",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719504521478606088",
+      "url": "https://www.tiktok.com/@iaviralmary/video/7719504521478606088",
+      "caption": "#engracadoshumor #ia #bebesfofinhos #bebestiktoks #entretedimentoemdobro",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8qy7UciYYpVaBx6ImBaEnYEIA6dhIEwABviM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=16c8aa08&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797706800&x-signature=DEGDJtaXudDkBGlWvY9omtWyV1Q%3D",
+      "author": "iaviralmary",
+      "authorName": "IA VIRAL",
+      "authorFollowers": null,
+      "views": 107989,
+      "likes": 14508,
+      "comments": 374,
+      "shares": 1111,
+      "durationSec": null,
+      "postedAt": "2026-12-15T12:20:20.000Z",
+      "hashtags": [
+        "engracadoshumor",
+        "ia",
+        "bebesfofinhos",
+        "bebestiktoks",
+        "entretedimentoemdobro"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720704542677011764",
+      "url": "https://www.tiktok.com/@lola.novelinhas/video/7720704542677011764",
+      "caption": "EP. 01 | VOCÊ NÃO ESTÁ PREPARADO PARA ESSA HISTÓRIA 😳🍿 #noveladefrutas #humor #histórias #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oce0KdPAGAJIACAF5OGqQsQelIAfY5GNcLWRBe~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=07675bf2&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797706800&x-signature=KV%2F1AVzq1OLBDbk8kfyBJWkJl6U%3D",
+      "author": "lola.novelinhas",
+      "authorName": "lola novelinhas",
+      "authorFollowers": null,
+      "views": 40084,
+      "likes": 2412,
+      "comments": 47,
+      "shares": 16,
+      "durationSec": null,
+      "postedAt": "2026-12-18T17:56:59.000Z",
+      "hashtags": [
+        "noveladefrutas",
+        "humor",
+        "histórias",
+        "fyp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
