@@ -1,0 +1,441 @@
+{
+  "collectedAt": "2026-12-20T23:16:49.659Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 17,
+  "estimatedUsd": 0.0043,
+  "keywords": [
+    "creepypasta",
+    "historiareal",
+    "conversasfakes",
+    "narracao",
+    "ia"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "creepypasta",
+          "historiareal",
+          "conversasfakes",
+          "narracao",
+          "ia"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 2
+    }
+  },
+  "items": [
+    {
+      "id": "7712594308825664776",
+      "url": "https://www.tiktok.com/@deusmeouviu91/video/7712594308825664776",
+      "caption": "🤍🎚️ #jesusjeus #filhodedeus #deus",
+      "coverUrl": null,
+      "author": "deusmeouviu91",
+      "authorName": "deusmeouviu",
+      "authorFollowers": null,
+      "views": 102813,
+      "likes": 10899,
+      "comments": 2815,
+      "shares": 451,
+      "durationSec": null,
+      "postedAt": "2026-11-26T21:25:21.000Z",
+      "hashtags": [
+        "jesusjeus",
+        "filhodedeus",
+        "deus"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706677240225959188",
+      "url": "https://www.tiktok.com/@solimar.fn/video/7706677240225959188",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oENClBfEAg8FqnaUhQB4RhAkPiQfFHEID0P5Pn~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_96fb2b99&x-expires=1797894000&x-signature=%2FgLJz%2BAMVVxZi63RBC2%2Blr1poiM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "solimar.fn",
+      "authorName": "Solimar",
+      "authorFollowers": null,
+      "views": 1534211,
+      "likes": 33728,
+      "comments": 326,
+      "shares": 4634,
+      "durationSec": null,
+      "postedAt": "2026-11-10T22:43:58.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715123600314961166",
+      "url": "https://www.tiktok.com/@turbotax/video/7715123600314961166",
+      "caption": "Whatever your tax needs, TurboTax has different ways to file so you can choose the support that works for you today. 📂",
+      "coverUrl": null,
+      "author": "turbotax",
+      "authorName": "Intuit TurboTax",
+      "authorFollowers": null,
+      "views": 5,
+      "likes": 7,
+      "comments": 7,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-03T17:00:00.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7691731723146611982",
+      "url": "https://www.tiktok.com/@megaamerican/video/7691731723146611982",
+      "caption": "behind the scenes",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oQzQWpIbDDhvjS3eRmF9gSQERAwpG9JfEABq6o~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_13115b7e&x-expires=1797894000&x-signature=8z%2FexY%2FpkYvEO0JCzLocC0i7JR0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "megaamerican",
+      "authorName": "mega",
+      "authorFollowers": null,
+      "views": 90816301,
+      "likes": 8767910,
+      "comments": 87348,
+      "shares": 186644,
+      "durationSec": null,
+      "postedAt": "2026-10-01T16:08:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706396212156468501",
+      "url": "https://www.tiktok.com/@eliana.kalogeras/video/7706396212156468501",
+      "caption": "NEW VID OUT",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMIEe5jIQDAepQzyFVfAds00oCLz9n5GTEgp9X~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_7cece8e9&x-expires=1797894000&x-signature=6RLIMUFb%2BI24lb%2B7ZmT5TwNmkmc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "eliana.kalogeras",
+      "authorName": "Eliana Kalogeras",
+      "authorFollowers": null,
+      "views": 24720272,
+      "likes": 4005951,
+      "comments": 8002,
+      "shares": 63106,
+      "durationSec": null,
+      "postedAt": "2026-11-10T04:33:19.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7701371346479107342",
+      "url": "https://www.tiktok.com/@loungefly/video/7701371346479107342",
+      "caption": "Ever wondered what Feyre and Rhysand’s signatures would look like? Our artist Lili got to design all of your favorite ACOTAR character's signatures for the library card inside our figural crossbody and she included so many hidden details! #loungefly #acotar #acourtofthornsandroses #feyre #rhysand",
+      "coverUrl": null,
+      "author": "loungefly",
+      "authorName": "Loungefly",
+      "authorFollowers": null,
+      "views": 1,
+      "likes": 7,
+      "comments": 7,
+      "shares": 3,
+      "durationSec": null,
+      "postedAt": "2026-10-27T15:34:52.000Z",
+      "hashtags": [
+        "loungefly",
+        "acotar",
+        "acourtofthornsandroses",
+        "feyre",
+        "rhysand"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7701139019484368130",
+      "url": "https://www.tiktok.com/@lamine.yamal/video/7701139019484368130",
+      "caption": "🩷",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owOVupBuAA61FjdYAQFUv8ID4fzFVTfELIDOfQ~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_92c1da7f&x-expires=1797894000&x-signature=WVgPQ0hgHfEXuCuRPd1XcroW7lY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "lamine.yamal",
+      "authorName": "Lamine Yamal",
+      "authorFollowers": null,
+      "views": 204261221,
+      "likes": 29077952,
+      "comments": 392348,
+      "shares": 808366,
+      "durationSec": null,
+      "postedAt": "2026-10-27T00:32:57.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7693163107845295390",
+      "url": "https://www.tiktok.com/@smith.liam773/video/7693163107845295390",
+      "caption": "From falling off a livestock truck to becoming a beloved giant baby. Pure destiny! 😭✨🐖#BigPigRescue #GentleGiant #HighwayRescue #MeantToBe #AnimalRescue",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/owC7mhEAKRAiQicmDPIV0YfsA2BMiBAIdA01MD~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_3a227202&x-expires=1797894000&x-signature=uFBy6o3pTQR2sZhPWeO8qgfp44A%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "smith.liam773",
+      "authorName": "Helping animals",
+      "authorFollowers": null,
+      "views": 7199979,
+      "likes": 237681,
+      "comments": 5234,
+      "shares": 28545,
+      "durationSec": null,
+      "postedAt": "2026-10-05T12:42:44.000Z",
+      "hashtags": [
+        "bigpigrescue",
+        "gentlegiant",
+        "highwayrescue",
+        "meanttobe",
+        "animalrescue"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7705839787848011029",
+      "url": "https://www.tiktok.com/@janinalchair/video/7705839787848011029",
+      "caption": "Funcionó la técnica 🤷🏻‍♀️🤣 #risa #humor",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oA8QQc8Y8DAIpbiKJKFsBRqOfEPgZBt8QgfqwE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_e57b548e&x-expires=1797894000&x-signature=EXGamo5oHWNQR%2BP7CCqxmkk%2FtEc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "janinalchair",
+      "authorName": "Janinalchair",
+      "authorFollowers": null,
+      "views": 7601976,
+      "likes": 427663,
+      "comments": 3833,
+      "shares": 15772,
+      "durationSec": null,
+      "postedAt": "2026-11-08T16:34:07.000Z",
+      "hashtags": [
+        "risa",
+        "humor"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719816276830391553",
+      "url": "https://www.tiktok.com/@sumokomwjcl/video/7719816276830391553",
+      "caption": "1人かかると一気に広がる冬の感染症…😷 青学駅伝部も取り入れる、インフルエンザ・感染症対策とは？ #PR #インフルエンザ #青学 #感染症対策 #駅伝",
+      "coverUrl": null,
+      "author": "sumokomwjcl",
+      "authorName": "なんか良いこと✨️【切り抜き】",
+      "authorFollowers": null,
+      "views": 9,
+      "likes": 7,
+      "comments": 7,
+      "shares": 8,
+      "durationSec": null,
+      "postedAt": "2026-12-16T08:30:02.000Z",
+      "hashtags": [
+        "pr",
+        "インフルエンザ",
+        "青学",
+        "感染症対策",
+        "駅伝"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7699846733886459166",
+      "url": "https://www.tiktok.com/@usatravelvideo0/video/7699846733886459166",
+      "caption": "Welcome to the United States of America🇺🇸 Just 1 week until America’s 250th Birthday! 🎉✨ From spectacular fireworks and patriotic celebrations to parades, concerts, festivals and special events across the country, it’s one of the most exciting times to visit the USA❤️🤍💙 Now step into New York City 🗽✨ The city that never sleeps, where iconic landmarks, incredible architecture and unforgettable energy come together around every corner 📍10 Must-Visit Locations in NYC 1️⃣ Statue of Liberty 🗽 The ultimate symbol of freedom and one of America’s most famous landmarks 2️⃣ Central Park 🌳 Escape the city’s hustle with beautiful paths, lakes, and iconic views 3️⃣ Times Square ✨ Bright lights, giant billboards and nonstop energy day and night 4️⃣ Brooklyn Bridge 🌉 Walk across for breathtaking skyline views and unforgettable photos 5️⃣ Empire State Building 🏙️ Experience one of the best panoramic views of New York City 6️⃣ Grand Central Terminal 🚉 A historic masterpiece with one of the world’s most beautiful train halls 7️⃣ The High Line 🌿 An elevated park filled with gardens, art and amazing city views 8️⃣ Rockefeller Center 🌆 Home to the famous observation deck and iconic NYC atmosphere 9️⃣ DUMBO 📸 A charming Brooklyn neighborhood with stunning waterfront and bridge views 🔟 Fifth Avenue 🛍️ The perfect place for iconic architecture, shopping, and classic New York vibes ✅Save this post for your future NYC adventure! 📌❤️Share it with someone who dreams of visiting New York City! 🗽✈️🇺🇸 • • • Follow @alexanewyorkcity for more travel inspiration • • • #newyorkcity #usa #newyork #newyorknewyork #nyc",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/o49FiEB1IYRVOnoLefsE2Q1Jq8xskD1Q2EEAAE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_551a9bd8&x-expires=1797894000&x-signature=sEYmZGGd1EI3GIRiitCs%2B5sP0cY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "usatravelvideo0",
+      "authorName": "🇺🇸 USA travel 🇺🇸",
+      "authorFollowers": null,
+      "views": 4019715,
+      "likes": 576259,
+      "comments": 34097,
+      "shares": 15865,
+      "durationSec": null,
+      "postedAt": "2026-10-23T12:58:17.000Z",
+      "hashtags": [
+        "newyorkcity",
+        "usa",
+        "newyork",
+        "newyorknewyork",
+        "nyc"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7708176751653899538",
+      "url": "https://www.tiktok.com/@moonyaika/video/7708176751653899538",
+      "caption": "Japan hits different in winter. ❄ 📍Japan #fyp #snow #japan #winter #snowboarding",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oc2tHvAAI43I4APioViaibQl0yg6Ypsj8BIUU~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_83fabc3f&x-expires=1797894000&x-signature=tuaZr9fkHCXJrzYL8jOSJ43HNF4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "moonyaika",
+      "authorName": "Aiko Moony",
+      "authorFollowers": null,
+      "views": 1523980,
+      "likes": 78026,
+      "comments": 318,
+      "shares": 9522,
+      "durationSec": null,
+      "postedAt": "2026-11-14T23:42:45.000Z",
+      "hashtags": [
+        "fyp",
+        "snow",
+        "japan",
+        "winter",
+        "snowboarding"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715179402744679701",
+      "url": "https://www.tiktok.com/@user9113659070761/video/7715179402744679701",
+      "caption": "",
+      "coverUrl": null,
+      "author": "user9113659070761",
+      "authorName": "فضل المول ودالبذعي",
+      "authorFollowers": null,
+      "views": 28593,
+      "likes": 6159,
+      "comments": 106,
+      "shares": 131,
+      "durationSec": null,
+      "postedAt": "2026-12-03T20:36:36.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7688184075261103378",
+      "url": "https://www.tiktok.com/@chachaaa._.08/video/7688184075261103378",
+      "caption": "ngono tok angele eramm😩#kenshuuseijapan🇮🇩🇯🇵 #fyppppppppppppppppppppppp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMEqxAe74YQGU1jdIVABQfLIjGW7WVjYGSD9Ce~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_30b6b36d&x-expires=1797894000&x-signature=%2BbYQPm6XShxxAJUCu818NTLnWlo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "chachaaa._.08",
+      "authorName": "ini.akuuuuu🤏",
+      "authorFollowers": null,
+      "views": 31295,
+      "likes": 1715,
+      "comments": 24,
+      "shares": 277,
+      "durationSec": null,
+      "postedAt": "2026-09-22T02:41:01.000Z",
+      "hashtags": [
+        "kenshuuseijapan",
+        "fyppppppppppppppppppppppp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719256242161569054",
+      "url": "https://www.tiktok.com/@victoohcd8u/video/7719256242161569054",
+      "caption": "#fyp #foryou #edit",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-85c255-tx/ocrIxm6nQZEaBT0wQBlAJDEeFBFYvSfQbgcD7E~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_17bf9751&x-expires=1797894000&x-signature=zcVaT3OTyY5ChAOBQECZOOXvmWI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "victoohcd8u",
+      "authorName": "victoohcd8u",
+      "authorFollowers": null,
+      "views": 85080,
+      "likes": 4295,
+      "comments": 216,
+      "shares": 65,
+      "durationSec": null,
+      "postedAt": "2026-12-14T20:16:59.000Z",
+      "hashtags": [
+        "fyp",
+        "foryou",
+        "edit"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719445898102721810",
+      "url": "https://www.tiktok.com/@blacknebular6006/video/7719445898102721810",
+      "caption": "⚠️✨- ESTO ES UN RESUBIDO -✨⚠️ Debido a que mire muchos comentarios de gente diciéndome que el vídeo de Jack había desaparecido decidí resubirlo para que no esté desaparecido el vídeo, espero que no se repita de nuevo y para aclarar yo nunca lo borré ni tampoco sé por qué pasó esto 😭 espero y lo disfruten los que lo estaban esperando 😺✨ #fyp #parati #creepypasta #eyelessjack #animatic",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEqPy5gIXEAohAhrAAAyQeIBfsEBICBc7D2RIF~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=ed112d4f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797829200&x-signature=Z%2By0OR3ZxBCshtcrGXVbZqSpADs%3D",
+      "author": "blacknebular6006",
+      "authorName": "☆| 𝐁𝐥𝐚𝐜𝐤𝐍𝐞𝐛𝐮𝐥𝐚 |☆",
+      "authorFollowers": null,
+      "views": 1410689,
+      "likes": 550571,
+      "comments": 3002,
+      "shares": 91723,
+      "durationSec": null,
+      "postedAt": "2026-12-15T08:32:54.000Z",
+      "hashtags": [
+        "fyp",
+        "parati",
+        "creepypasta",
+        "eyelessjack",
+        "animatic"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719214890400959752",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7719214890400959752",
+      "caption": "Nunca deixe um estranho usar o banheiro de madrugada (1) Nunca deixe um estranho usar o banheiro de madrugada... 🚽🌑 Assiste com fone 🎧 E aí: se uma mulher de casaco de lã, descalça e sem piscar pedisse pra usar o banheiro, você deixava? Essa história de terror começa com a Nalva e o Jeferson, no turno da noite de um mercadinho vinte e quatro horas. Uma mulher entra, de casaco grosso, cabelo molhado e pés descalços, e pede pra usar o banheiro. Dez minutos depois, ainda sem barulho de água, entra um homem de terno, suado, e pergunta: \"Ela piscou?\" #arquivodomedo #historiadeterror #terror #mercadinho #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oE9PgA5aCUA88iIrAIifBCgvkKpAjhEFVAB8Cf~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=f355501a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797829200&x-signature=MwjRgo0nx21uDL%2Fs59CH4Ykp4ag%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 740883,
+      "likes": 93415,
+      "comments": 287,
+      "shares": 2665,
+      "durationSec": null,
+      "postedAt": "2026-12-14T19:00:00.000Z",
+      "hashtags": [
+        "arquivodomedo",
+        "historiadeterror",
+        "terror",
+        "mercadinho",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
