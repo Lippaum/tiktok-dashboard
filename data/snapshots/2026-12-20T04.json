@@ -1,0 +1,489 @@
+{
+  "collectedAt": "2026-12-20T04:34:34.074Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 18,
+  "estimatedUsd": 0.0045,
+  "keywords": [
+    "conversasfakes",
+    "narracao",
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "conversasfakes",
+          "narracao",
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 3
+    }
+  },
+  "items": [
+    {
+      "id": "7711396533983251732",
+      "url": "https://www.tiktok.com/@rolas_angel/video/7711396533983251732",
+      "caption": "etiqueta 🏷  #paradedicar #dedicar #parejas #amor #paraestados",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oks5Y1u8fAAkAlBSClaEEqIwCiISjgiXZqiIAI~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_d5446794&x-expires=1797825600&x-signature=K4Eise0jSH9SZwrSl4Ke6tvPxaY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=d61b6ae1&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "rolas_angel",
+      "authorName": "𝓡𝓸𝓵𝓪𝓼_𝓪𝓷𝓰𝓮𝓵",
+      "authorFollowers": null,
+      "views": 857653,
+      "likes": 215320,
+      "comments": 1868,
+      "shares": 9794,
+      "durationSec": null,
+      "postedAt": "2026-11-23T15:57:02.000Z",
+      "hashtags": [
+        "paradedicar",
+        "dedicar",
+        "parejas",
+        "amor",
+        "paraestados"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7701139019484368130",
+      "url": "https://www.tiktok.com/@lamine.yamal/video/7701139019484368130",
+      "caption": "🩷",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owOVupBuAA61FjdYAQFUv8ID4fzFVTfELIDOfQ~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_49190970&x-expires=1797825600&x-signature=K9IddyxVbN8Fpf%2Fi2PhsYPWKg8o%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=d61b6ae1&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lamine.yamal",
+      "authorName": "Lamine Yamal",
+      "authorFollowers": null,
+      "views": 203489653,
+      "likes": 28967649,
+      "comments": 390687,
+      "shares": 806460,
+      "durationSec": null,
+      "postedAt": "2026-10-27T00:32:57.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7692032794767133985",
+      "url": "https://www.tiktok.com/@wildvanta0/video/7692032794767133985",
+      "caption": "Building a Hidden Underground Shelter Deep in the Forest 🌲🔥 | Part 1 #Survival #Bushcraft #Wilderness #SurvivalSkills #OutdoorLife",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oMRYaDIAYRALuIylFFGe5fedAsGTNKAQ1AYqZf~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_42efbda1&x-expires=1797825600&x-signature=1RZhEPPoP4vHdCN7f0vz54gsM%2BM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=d61b6ae1&idc=my2&sc=cover&item=7692032794767133985&biz_tag=tt_video&s=FEED",
+      "author": "wildvanta0",
+      "authorName": "WILDVANTA",
+      "authorFollowers": null,
+      "views": 137690969,
+      "likes": 5527124,
+      "comments": 39610,
+      "shares": 198264,
+      "durationSec": null,
+      "postedAt": "2026-10-02T11:35:51.000Z",
+      "hashtags": [
+        "survival",
+        "bushcraft",
+        "wilderness",
+        "survivalskills",
+        "outdoorlife"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716691629720997133",
+      "url": "https://www.tiktok.com/@jiilianrosee/video/7716691629720997133",
+      "caption": "finally puffer season #winter #lipsync #brunette #lyrics #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oACBUZEwpXAi1i5Mk8IczifGbiBHBA1I3Aj1yX~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_8e4beddd&x-expires=1797825600&x-signature=D5M%2Berfbs8np5dzcyuntdMRK5Fg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=d61b6ae1&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "jiilianrosee",
+      "authorName": "🧁",
+      "authorFollowers": null,
+      "views": 16750529,
+      "likes": 1706670,
+      "comments": 4308,
+      "shares": 9018,
+      "durationSec": null,
+      "postedAt": "2026-12-07T22:25:04.000Z",
+      "hashtags": [
+        "winter",
+        "lipsync",
+        "brunette",
+        "lyrics",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7694011624914488589",
+      "url": "https://www.tiktok.com/@tftk001/video/7694011624914488589",
+      "caption": "Enjoy the best outdoor cooking videos of this season 🍔🔥 . . . . #Recipe #tiktokrecipecontest #burger #outdoorcooking #cookingasmr",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oEfIEC9MX10GDAOGhhBmIVwnwAiuB1A0YJBJAi~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_b31581b3&x-expires=1797825600&x-signature=XZb8xag%2BIWGTr%2BhbW5YFvGYTJNg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "tftk001",
+      "authorName": "max",
+      "authorFollowers": null,
+      "views": 115402,
+      "likes": 11153,
+      "comments": 164,
+      "shares": 1028,
+      "durationSec": null,
+      "postedAt": "2026-10-07T19:35:08.000Z",
+      "hashtags": [
+        "recipe",
+        "tiktokrecipecontest",
+        "burger",
+        "outdoorcooking",
+        "cookingasmr"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712971606217215239",
+      "url": "https://www.tiktok.com/@maisreceitas/video/7712971606217215239",
+      "caption": "Uma receita por dia até o Natal e a de hoje é bombom de uva trufado de travessa  Ingredientes  2 creme de leite  1 xícara de leite em pó (xícara de 240ml) 1 leite condensado  1 colher de sopa de manteiga  250g de chocolate  1 creme de leite  Comprei duas cartelas de uvas, mas sobrou um pouco  50g de chocolate branco para finalizar com arabesco  Modo de preparo: vídeo  ##receitas##sobremesadenatal##delicioso",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owjABDYQAxAQ8AtWSfoFErPEIEzfnAjTlADeIu~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_702b7248&x-expires=1797825600&x-signature=uIuOBrP20mjyU%2F2iBwSNktveqZ8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "maisreceitas",
+      "authorName": "Delismar Cardoso",
+      "authorFollowers": null,
+      "views": 4624644,
+      "likes": 412347,
+      "comments": 926,
+      "shares": 53105,
+      "durationSec": null,
+      "postedAt": "2026-11-27T21:49:14.000Z",
+      "hashtags": [
+        "receitas",
+        "sobremesadenatal",
+        "delicioso"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7704837699840036104",
+      "url": "https://www.tiktok.com/@dailydataai0/video/7704837699840036104",
+      "caption": "Hotel Transilvânia (2012) 🧛🏻‍♂️🦇 Drácula é o dono de um hotel criado especialmente para monstros descansarem longe dos humanos. Superprotetor, ele faz de tudo para manter sua filha Mavis segura, principalmente quando ela completa 118 anos e começa a desejar conhecer o mundo fora do hotel. Tudo muda quando um jovem humano chamado Jonathan aparece inesperadamente no local e acaba se apaixonando por Mavis. Desesperado para esconder a presença do rapaz, Drácula tenta disfarçá-lo de monstro, mas acaba se envolvendo em várias confusões. Uma animação divertida sobre amor, família, amizade e aceitação das diferenças. ❤️🧛🏻‍♂️ #HotelTransilvania ##fyp #foryou #viral #filmes",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owOWi2adwq5IAEzR1AIDS0i5CNAtKofFBJAhBA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_e61ff138&x-expires=1797825600&x-signature=UCHd6EApDAm1yW7J1CP%2B%2BflwaPU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "dailydataai0",
+      "authorName": "🧚🏼‍♀️",
+      "authorFollowers": null,
+      "views": 233999,
+      "likes": 27538,
+      "comments": 102,
+      "shares": 1036,
+      "durationSec": null,
+      "postedAt": "2026-11-05T23:45:41.000Z",
+      "hashtags": [
+        "hoteltransilvania",
+        "fyp",
+        "foryou",
+        "viral",
+        "filmes"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719905209702518038",
+      "url": "https://www.tiktok.com/@crowzfx/video/7719905209702518038",
+      "caption": "QUALITY IN BIO || Did you like this ending? || Game of Thrones Daenerys Targaryen edit Song: SOLITAIRE - Alan Walker, Khalid, ERA ib: @BLACKF1RE #gameofthrones #edit #daenerystargaryen #got #dracarys",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okBkR1DnIApfz8Ifi3m5kNkEBn3FIEr8FIgAPD~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ea7102a3&x-expires=1797825600&x-signature=aE%2BEFfWeGiVaV3gQEyARWDagUqA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "crowzfx",
+      "authorName": "crowzfx",
+      "authorFollowers": null,
+      "views": 3657582,
+      "likes": 177558,
+      "comments": 267,
+      "shares": 2933,
+      "durationSec": null,
+      "postedAt": "2026-12-16T14:15:06.000Z",
+      "hashtags": [
+        "gameofthrones",
+        "edit",
+        "daenerystargaryen",
+        "got",
+        "dracarys"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718569274683493638",
+      "url": "https://www.tiktok.com/@camidalp/video/7718569274683493638",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osoDteGULfzzOu7NvjnQADZIcVIggSLeAW7acI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_a4647250&x-expires=1797825600&x-signature=SlAQ%2FTF94HXWvcEayLaSfNPW87E%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "camidalp",
+      "authorName": "camila dal",
+      "authorFollowers": null,
+      "views": 3579085,
+      "likes": 736034,
+      "comments": 580,
+      "shares": 22214,
+      "durationSec": null,
+      "postedAt": "2026-12-12T23:50:59.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7691135960544808222",
+      "url": "https://www.tiktok.com/@highjack905/video/7691135960544808222",
+      "caption": "#targetaudience #luxery #money #rich #Lifestyle",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oEb8RG0AqEV6EHEsZBvFVSdEIfDAzHAknAf83g~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_13e3aa44&x-expires=1797825600&x-signature=%2FnIQI77LJ8xPXibQxwY9VWskSL8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "highjack905",
+      "authorName": "highjack",
+      "authorFollowers": null,
+      "views": 5928768,
+      "likes": 1463153,
+      "comments": 11515,
+      "shares": 88970,
+      "durationSec": null,
+      "postedAt": "2026-09-30T01:35:45.000Z",
+      "hashtags": [
+        "targetaudience",
+        "luxery",
+        "money",
+        "rich",
+        "lifestyle"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719276366402768150",
+      "url": "https://www.tiktok.com/@........crow/video/7719276366402768150",
+      "caption": "night in monaco🥹✨️ song name:LUMIRUS (slowed) Dj-samir & Nulteex #monaco  #night  #carspotting  #supercar  #caredit",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQIgIAWJGYSgASGsRLMBeUEffe1RPIQAQ0XQGE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_3b4b7061&x-expires=1797825600&x-signature=hdvLdlyn6WblMpatacCEkIRx0Lc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "........crow",
+      "authorName": "Crow",
+      "authorFollowers": null,
+      "views": 1834635,
+      "likes": 195349,
+      "comments": 187,
+      "shares": 2750,
+      "durationSec": null,
+      "postedAt": "2026-12-14T21:34:53.000Z",
+      "hashtags": [
+        "monaco",
+        "night",
+        "carspotting",
+        "supercar",
+        "caredit"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715123600314961166",
+      "url": "https://www.tiktok.com/@turbotax/video/7715123600314961166",
+      "caption": "Whatever your tax needs, TurboTax has different ways to file so you can choose the support that works for you today. 📂",
+      "coverUrl": null,
+      "author": "turbotax",
+      "authorName": "Intuit TurboTax",
+      "authorFollowers": null,
+      "views": 5,
+      "likes": 7,
+      "comments": 7,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-03T17:00:00.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720834032983870772",
+      "url": "https://www.tiktok.com/@dextermentalistbr/video/7720834032983870772",
+      "caption": "In the Christmas spirit #patrickjane #coreografia #dexter #mentalist #dextermorgan",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oY6z1AanaEIV6Yn4AqBYiqAIAABivyvlapAXE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_bb9a94ae&x-expires=1797825600&x-signature=LXm4Sf4L%2BE5yh1MQn74km2PwyQI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "dextermentalistbr",
+      "authorName": "Dexter Jane",
+      "authorFollowers": null,
+      "views": 606517,
+      "likes": 59278,
+      "comments": 738,
+      "shares": 8581,
+      "durationSec": null,
+      "postedAt": "2026-12-19T02:19:31.000Z",
+      "hashtags": [
+        "patrickjane",
+        "coreografia",
+        "dexter",
+        "mentalist",
+        "dextermorgan"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715652180765658388",
+      "url": "https://www.tiktok.com/@frutascmd/video/7715652180765658388",
+      "caption": "PARTE 1 #frutas #frutasfalantes #drama #novelas #novelasdefrutas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4SzmAZo3cAV8EQrAEFfBCgPGfTA8II3VADiC1~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_0e2908db&x-expires=1797825600&x-signature=keefkK%2FD%2BkHd7BMhtwFPBan8muQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my3&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "frutascmd",
+      "authorName": "FrutasCmd",
+      "authorFollowers": null,
+      "views": 1338926,
+      "likes": 83955,
+      "comments": 1335,
+      "shares": 1471,
+      "durationSec": null,
+      "postedAt": "2026-12-05T15:00:00.000Z",
+      "hashtags": [
+        "frutas",
+        "frutasfalantes",
+        "drama",
+        "novelas",
+        "novelasdefrutas"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712594308825664776",
+      "url": "https://www.tiktok.com/@deusmeouviu91/video/7712594308825664776",
+      "caption": "🤍🎚️ #jesusjeus #filhodedeus #deus",
+      "coverUrl": null,
+      "author": "deusmeouviu91",
+      "authorName": "deusmeouviu",
+      "authorFollowers": null,
+      "views": 93168,
+      "likes": 9905,
+      "comments": 2803,
+      "shares": 399,
+      "durationSec": null,
+      "postedAt": "2026-11-26T21:25:21.000Z",
+      "hashtags": [
+        "jesusjeus",
+        "filhodedeus",
+        "deus"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720720060406402310",
+      "url": "https://www.tiktok.com/@historiasfakewpp/video/7720720060406402310",
+      "caption": "Mãe folgada PT 1 #historiasfake #fakechatss #historias #conversasdewhats #historiaswhatsapp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQAJAeOlGDCWLA1IXWIBweQ6SEogwMnAgejHPA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=5a48e50f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797760800&x-signature=PlCVvLTtl85xU%2BzpFLbAV9u8IMI%3D",
+      "author": "historiasfakewpp",
+      "authorName": "Fakechatss",
+      "authorFollowers": null,
+      "views": 18745,
+      "likes": 646,
+      "comments": 2,
+      "shares": 5,
+      "durationSec": null,
+      "postedAt": "2026-12-18T18:57:16.000Z",
+      "hashtags": [
+        "historiasfake",
+        "fakechatss",
+        "historias",
+        "conversasdewhats",
+        "historiaswhatsapp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720346531487812886",
+      "url": "https://www.tiktok.com/@user1488396951556/video/7720346531487812886",
+      "caption": "a pedido de uma inscrita ❤️😘 #fypシ゚viral #fakechat #memes #humor",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ocAi4c0AikB4aM0ENXPU9uBAUYlIQyELCZSkr~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=2304f9f9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797760800&x-signature=kobV8U30gBe8CpDWcDQXI2PzbA4%3D",
+      "author": "user1488396951556",
+      "authorName": "user1488396951556",
+      "authorFollowers": null,
+      "views": 6054,
+      "likes": 140,
+      "comments": 4,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-17T18:47:36.000Z",
+      "hashtags": [
+        "fypシ",
+        "fakechat",
+        "memes",
+        "humor"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719329809309961479",
+      "url": "https://www.tiktok.com/@historinhaskyo/video/7719329809309961479",
+      "caption": "Me sigam por favor #foryou #viral #historias #fakechat",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooYI5kiAVASRygKXCoifkNwEBPAsiAAbNBA1EI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=4c799b67&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797760800&x-signature=mq1ODhOBI%2FEyIYvDwoiMEtzHQZQ%3D",
+      "author": "historinhaskyo",
+      "authorName": "Histórias",
+      "authorFollowers": null,
+      "views": 3126,
+      "likes": 88,
+      "comments": 1,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-15T01:02:26.000Z",
+      "hashtags": [
+        "foryou",
+        "viral",
+        "historias",
+        "fakechat"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
