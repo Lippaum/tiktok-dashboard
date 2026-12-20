@@ -1,0 +1,507 @@
+{
+  "collectedAt": "2026-12-20T19:53:35.508Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 19,
+  "estimatedUsd": 0.0048,
+  "keywords": [
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715393873505160455",
+      "url": "https://www.tiktok.com/@user6737638676872/video/7715393873505160455",
+      "caption": "#fyp #brazil🇧🇷",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAStFfWkDB4rF0ZEvlEKp3Q7EBUQVcjgveRaLA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_b67e99a1&x-expires=1797879600&x-signature=MSE%2FTdKgFyvjrtPxKcCzst2emAc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "user6737638676872",
+      "authorName": "user6737638676872",
+      "authorFollowers": null,
+      "views": 1606966,
+      "likes": 89565,
+      "comments": 1060,
+      "shares": 1396,
+      "durationSec": null,
+      "postedAt": "2026-12-04T10:28:46.000Z",
+      "hashtags": [
+        "fyp",
+        "brazil"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7705974111234821394",
+      "url": "https://www.tiktok.com/@ruyy.mc/video/7705974111234821394",
+      "caption": "#FunBurst #Game #shorts #trending #viral",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ok78UQnQDnV6RBHHgEfrAWBhBF8xfqBEDuoRGx~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_8f60496b&x-expires=1797879600&x-signature=bhDTkgwc%2BkTNzFf8NrOajCrgygw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "ruyy.mc",
+      "authorName": "Ruyy.mc1989",
+      "authorFollowers": null,
+      "views": 81086507,
+      "likes": 471506,
+      "comments": 3033,
+      "shares": 21681,
+      "durationSec": null,
+      "postedAt": "2026-11-09T01:15:31.000Z",
+      "hashtags": [
+        "funburst",
+        "game",
+        "shorts",
+        "trending",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719816276830391553",
+      "url": "https://www.tiktok.com/@sumokomwjcl/video/7719816276830391553",
+      "caption": "1人かかると一気に広がる冬の感染症…😷 青学駅伝部も取り入れる、インフルエンザ・感染症対策とは？ #PR #インフルエンザ #青学 #感染症対策 #駅伝",
+      "coverUrl": null,
+      "author": "sumokomwjcl",
+      "authorName": "なんか良いこと✨️【切り抜き】",
+      "authorFollowers": null,
+      "views": 9,
+      "likes": 7,
+      "comments": 7,
+      "shares": 8,
+      "durationSec": null,
+      "postedAt": "2026-12-16T08:30:02.000Z",
+      "hashtags": [
+        "pr",
+        "インフルエンザ",
+        "青学",
+        "感染症対策",
+        "駅伝"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721084159023648018",
+      "url": "https://www.tiktok.com/@carloscosta4310/video/7721084159023648018",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQ0JDfpsEEEUQmmVBBrgFB9NQLRsAmumBBKNje~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_d1ed7f73&x-expires=1797879600&x-signature=Lk%2BLELuvh8UP6DAIvT3znLC3x%2Fg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "carloscosta4310",
+      "authorName": "carlosrenatocos",
+      "authorFollowers": null,
+      "views": 342748,
+      "likes": 4667,
+      "comments": 67,
+      "shares": 367,
+      "durationSec": null,
+      "postedAt": "2026-12-19T18:30:08.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7695884452089597206",
+      "url": "https://www.tiktok.com/@mentalistfilms/video/7695884452089597206",
+      "caption": "Bro's patrick jane irl 💀 // #thementalist #thementalistedit #patrickjane #patrickjaneedit #viral",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o8MZBf7RCicSIiRwIA1wiBUNE0IqAACoDCOAD6~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_577c3f78&x-expires=1797879600&x-signature=J8vaCejMFcVv2hOPUMHldxLjetM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mentalistfilms",
+      "authorName": "Mentalist",
+      "authorFollowers": null,
+      "views": 35378354,
+      "likes": 6319669,
+      "comments": 69510,
+      "shares": 249674,
+      "durationSec": null,
+      "postedAt": "2026-10-12T20:42:18.000Z",
+      "hashtags": [
+        "thementalist",
+        "thementalistedit",
+        "patrickjane",
+        "patrickjaneedit",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712971606217215239",
+      "url": "https://www.tiktok.com/@maisreceitas/video/7712971606217215239",
+      "caption": "Uma receita por dia até o Natal e a de hoje é bombom de uva trufado de travessa  Ingredientes  2 creme de leite  1 xícara de leite em pó (xícara de 240ml) 1 leite condensado  1 colher de sopa de manteiga  250g de chocolate  1 creme de leite  Comprei duas cartelas de uvas, mas sobrou um pouco  50g de chocolate branco para finalizar com arabesco  Modo de preparo: vídeo  ##receitas##sobremesadenatal##delicioso",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owjABDYQAxAQ8AtWSfoFErPEIEzfnAjTlADeIu~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_afd20244&x-expires=1797879600&x-signature=A2P55psEHYU4DdpDttt%2BC0wd6X0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "maisreceitas",
+      "authorName": "Delismar Cardoso",
+      "authorFollowers": null,
+      "views": 4708601,
+      "likes": 419217,
+      "comments": 954,
+      "shares": 54248,
+      "durationSec": null,
+      "postedAt": "2026-11-27T21:49:14.000Z",
+      "hashtags": [
+        "receitas",
+        "sobremesadenatal",
+        "delicioso"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716824207648197909",
+      "url": "https://www.tiktok.com/@qbiarc/video/7716824207648197909",
+      "caption": "#edit #movie #tvshow #filmclips #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4UtXAdw9qCrxiI18iifAAwPhqpTRHIIIAB8Ct~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_358cba00&x-expires=1797879600&x-signature=3LFbmkJVmCLdSZFzv4a2eCuuh98%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "qbiarc",
+      "authorName": "qbiartixply",
+      "authorFollowers": null,
+      "views": 4478209,
+      "likes": 171842,
+      "comments": 2866,
+      "shares": 1530,
+      "durationSec": null,
+      "postedAt": "2026-12-08T06:59:16.000Z",
+      "hashtags": [
+        "edit",
+        "movie",
+        "tvshow",
+        "filmclips",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719896357175070004",
+      "url": "https://www.tiktok.com/@historias.que.aco2/video/7719896357175070004",
+      "caption": "Ele mandou o homem de camiseta suja esperar na calçada. Uma hora depois, ligou pro cirurgião da mãe dele, e o telefone tocou no banco. #novela #historiasemocionantes #reflexao #hospital #humildade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYlSleAXAIALrAxWAfAtIkEieSEAbED4vGorRL~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_57b9fd21&x-expires=1797879600&x-signature=8gNDm5jqepQZNsE2mCaKDR0Aatk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "historias.que.aco2",
+      "authorName": "Historias que Acolhem",
+      "authorFollowers": null,
+      "views": 5914354,
+      "likes": 555684,
+      "comments": 23949,
+      "shares": 53966,
+      "durationSec": null,
+      "postedAt": "2026-12-16T13:40:45.000Z",
+      "hashtags": [
+        "novela",
+        "historiasemocionantes",
+        "reflexao",
+        "hospital",
+        "humildade"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719716438025440533",
+      "url": "https://www.tiktok.com/@dicas.e.ideias5/video/7719716438025440533",
+      "caption": "Você já reparou nesse bonequinho no WhatsApp? 👀📱 Muita gente ainda não sabe o que ele representa. Confira as configurações do Muse e fique atento às permissões do seu celular! #WhatsApp #Muse #MetaAI #Privacidade #DicasDeWhatsApp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osS4E4FMQEibg9yDf8WIhDWCQQjUg7ffAA3Fsj~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_3ca39867&x-expires=1797879600&x-signature=Id3OlQL1Odl%2FL6znr1QOhEjZxNs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "dicas.e.ideias5",
+      "authorName": "dicas e ideias",
+      "authorFollowers": null,
+      "views": 5593553,
+      "likes": 52563,
+      "comments": 1505,
+      "shares": 90290,
+      "durationSec": null,
+      "postedAt": "2026-12-16T02:02:50.000Z",
+      "hashtags": [
+        "whatsapp",
+        "muse",
+        "metaai",
+        "privacidade",
+        "dicasdewhatsapp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716475815407439112",
+      "url": "https://www.tiktok.com/@noamusic_official/video/7716475815407439112",
+      "caption": "Don’t label what we feel #NOA #LastKiss #CLEAN_NOISE #afrobeat",
+      "coverUrl": null,
+      "author": "noamusic_official",
+      "authorName": "NOA",
+      "authorFollowers": null,
+      "views": 6,
+      "likes": 7,
+      "comments": 7,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-07T08:27:25.000Z",
+      "hashtags": [
+        "noa",
+        "lastkiss",
+        "clean_noise",
+        "afrobeat"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7701139019484368130",
+      "url": "https://www.tiktok.com/@lamine.yamal/video/7701139019484368130",
+      "caption": "🩷",
+      "coverUrl": "https://p16-common-sign-edge.tiktokcdn.com/tos-no1a-p-0037-no/owOVupBuAA61FjdYAQFUv8ID4fzFVTfELIDOfQ~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_d0a862ba&x-expires=1797879600&x-signature=OOW4M%2Bxyt47ROCM%2BCHSVV4hxwfU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lamine.yamal",
+      "authorName": "Lamine Yamal",
+      "authorFollowers": null,
+      "views": 204099474,
+      "likes": 29056220,
+      "comments": 392035,
+      "shares": 808039,
+      "durationSec": null,
+      "postedAt": "2026-10-27T00:32:57.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7688911490006420750",
+      "url": "https://www.tiktok.com/@healer9156/video/7688911490006420750",
+      "caption": "#kindness #humanitv #wholesome #Love",
+      "coverUrl": "https://p16-common-sign-edge.tiktokcdn.com/tos-useast5-p-0068-tx/o4PCdxTflpeVFHA3IeKajAiDAEuIkiFjWRaxQc~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_79d1cf62&x-expires=1797879600&x-signature=6pHERgra2nS%2BFc3zgJsXGR5E3Wk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "healer9156",
+      "authorName": "Healer",
+      "authorFollowers": null,
+      "views": 36710909,
+      "likes": 1519310,
+      "comments": 17890,
+      "shares": 36594,
+      "durationSec": null,
+      "postedAt": "2026-09-24T01:43:49.000Z",
+      "hashtags": [
+        "kindness",
+        "humanitv",
+        "wholesome",
+        "love"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716311796990119188",
+      "url": "https://www.tiktok.com/@caiozsilva5/video/7716311796990119188",
+      "caption": "Novela das Frutas| A Amora Tem Um Poder Que Nem Ela Imaginava. #novelasdefrutas #iafruits #frutas #viral #foryou",
+      "coverUrl": "https://p16-common-sign-edge.tiktokcdn.com/tos-alisg-p-0037/okDeAE2AiI2FKFiE5cpfAuAIi8AWCRgRVrEdAB~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_046dd3f2&x-expires=1797879600&x-signature=5tcFfchw7IiU17bnoD1WDqGtMro%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "caiozsilva5",
+      "authorName": "CaioZ Silva",
+      "authorFollowers": null,
+      "views": 3150194,
+      "likes": 187401,
+      "comments": 3106,
+      "shares": 4071,
+      "durationSec": null,
+      "postedAt": "2026-12-06T21:50:51.000Z",
+      "hashtags": [
+        "novelasdefrutas",
+        "iafruits",
+        "frutas",
+        "viral",
+        "foryou"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715123600314961166",
+      "url": "https://www.tiktok.com/@turbotax/video/7715123600314961166",
+      "caption": "Whatever your tax needs, TurboTax has different ways to file so you can choose the support that works for you today. 📂",
+      "coverUrl": null,
+      "author": "turbotax",
+      "authorName": "Intuit TurboTax",
+      "authorFollowers": null,
+      "views": 5,
+      "likes": 7,
+      "comments": 7,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-03T17:00:00.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7691731723146611982",
+      "url": "https://www.tiktok.com/@megaamerican/video/7691731723146611982",
+      "caption": "behind the scenes",
+      "coverUrl": "https://p16-common-sign-edge.tiktokcdn.com/tos-useast5-p-0068-tx/oQzQWpIbDDhvjS3eRmF9gSQERAwpG9JfEABq6o~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_185424da&x-expires=1797879600&x-signature=4Domk29OjPEcrAmw0%2BsNQN3rhIw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "megaamerican",
+      "authorName": "mega",
+      "authorFollowers": null,
+      "views": 90795574,
+      "likes": 8766218,
+      "comments": 87239,
+      "shares": 186622,
+      "durationSec": null,
+      "postedAt": "2026-10-01T16:08:03.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719214890400959752",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7719214890400959752",
+      "caption": "Nunca deixe um estranho usar o banheiro de madrugada (1) Nunca deixe um estranho usar o banheiro de madrugada... 🚽🌑 Assiste com fone 🎧 E aí: se uma mulher de casaco de lã, descalça e sem piscar pedisse pra usar o banheiro, você deixava? Essa história de terror começa com a Nalva e o Jeferson, no turno da noite de um mercadinho vinte e quatro horas. Uma mulher entra, de casaco grosso, cabelo molhado e pés descalços, e pede pra usar o banheiro. Dez minutos depois, ainda sem barulho de água, entra um homem de terno, suado, e pergunta: \"Ela piscou?\" #arquivodomedo #historiadeterror #terror #mercadinho #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oE9PgA5aCUA88iIrAIifBCgvkKpAjhEFVAB8Cf~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=2c667823&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797814800&x-signature=hY5JrTZI3HG6g8m4Z0UXUZqdzcY%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 735220,
+      "likes": 92839,
+      "comments": 286,
+      "shares": 2645,
+      "durationSec": null,
+      "postedAt": "2026-12-14T19:00:00.000Z",
+      "hashtags": [
+        "arquivodomedo",
+        "historiadeterror",
+        "terror",
+        "mercadinho",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718929753553505544",
+      "url": "https://www.tiktok.com/@eita_lucass/video/7718929753553505544",
+      "caption": "um curta de terror que viralizou bastante ano passado chamado DESIDERIO, sobre um homem que é atormentado por uma parasita demoníaco! tem muitas simbologias e nem todas são fáceis de interpretar 👹 #curtasdeterror #terror #historiasbizarras #TikTokMeFezAssistir #historiasbizarras",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0AAyQAJf2rAkFlJ07EvCFHERBcDcgXUyIfA9o~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=ae15e6a8&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797814800&x-signature=aHqOqt2dWOOCVN4r0FPoi%2BeM7Xk%3D",
+      "author": "eita_lucass",
+      "authorName": "lucas da cripta 👻",
+      "authorFollowers": null,
+      "views": 380288,
+      "likes": 58158,
+      "comments": 752,
+      "shares": 2904,
+      "durationSec": null,
+      "postedAt": "2026-12-13T23:10:03.000Z",
+      "hashtags": [
+        "curtasdeterror",
+        "terror",
+        "historiasbizarras",
+        "tiktokmefezassistir"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719363270292901127",
+      "url": "https://www.tiktok.com/@arquivodomedo3/video/7719363270292901127",
+      "caption": "Nunca deixe um estranho usar o banheiro de madrugada (Final) Quem tem medo... 🚽🌑 Assiste com fone 🎧 E aí: quem nunca fingiu que estava tudo bem quando não estava? No final dessa história de terror, a Nalva encara a criatura sem entregar nada e a leva até o balcão pra pagar a bolacha. A van chega e leva a mulher, mas o Jeferson lembra de um senhor educado, de guarda-chuva, que entrou no começo do turno e também foi pro fundo da loja. O homem de terno sussurra: \"Esse é diferente.\" No fundo, a descarga toca, e a tranca começa a girar. #arquivodomedo #historiadeterror #terror #mercadinho #creepypasta",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocLs70fUAAAiAWtlAIFSgXQDefOjdfrEGJJBBQ~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=22d5a9bb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797814800&x-signature=BRaK5l1nkbtCdAaC1kX5HvmRAcs%3D",
+      "author": "arquivodomedo3",
+      "authorName": "Arquivo do Medo",
+      "authorFollowers": null,
+      "views": 310542,
+      "likes": 47945,
+      "comments": 228,
+      "shares": 725,
+      "durationSec": null,
+      "postedAt": "2026-12-15T15:00:00.000Z",
+      "hashtags": [
+        "arquivodomedo",
+        "historiadeterror",
+        "terror",
+        "mercadinho",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721367364092038421",
+      "url": "https://www.tiktok.com/@psiu172/video/7721367364092038421",
+      "caption": "Ele enganou o diabo, mas a mulher dele sabia de tudo 👁️ Parte 2. Como ela sabia que eram sete? #lendasurbanas #terror #historiasdeterror #sertao #foryou",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/okFmfAAQWBDjUdUPElFEAvDeITAjW4AQIafko5~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=223d89fa&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797814800&x-signature=hygV8MXPzJfnBFG%2FK3InAkJhSoQ%3D",
+      "author": "psiu172",
+      "authorName": "Psiu",
+      "authorFollowers": null,
+      "views": 300416,
+      "likes": 37312,
+      "comments": 112,
+      "shares": 558,
+      "durationSec": null,
+      "postedAt": "2026-12-20T12:49:02.000Z",
+      "hashtags": [
+        "lendasurbanas",
+        "terror",
+        "historiasdeterror",
+        "sertao",
+        "foryou"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
