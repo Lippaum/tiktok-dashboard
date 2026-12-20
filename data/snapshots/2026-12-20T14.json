@@ -1,0 +1,490 @@
+{
+  "collectedAt": "2026-12-20T14:14:27.620Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 19,
+  "estimatedUsd": 0.0048,
+  "keywords": [
+    "historiareal",
+    "conversasfakes",
+    "narracao",
+    "ia",
+    "inteligenciaartificial"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "historiareal",
+          "conversasfakes",
+          "narracao",
+          "ia",
+          "inteligenciaartificial"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7721023783288540417",
+      "url": "https://www.tiktok.com/@licoesemcena/video/7721023783288540417",
+      "caption": "O ricaço trocou a esposa pela mulher do mecânico… mas o final dessa história ninguém nunca viu igual. 😳  #novela #reflexão #liçãodevida #historia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oABIgKuQIfOE4OTEENIGeDKrkDALAASAAfDWQR~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_cef1453e&x-expires=1797850800&x-signature=m4z%2BVpiymDxW9L%2FU9eJV%2B94faqM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "licoesemcena",
+      "authorName": "Lições em Cena",
+      "authorFollowers": null,
+      "views": 843309,
+      "likes": 110579,
+      "comments": 4899,
+      "shares": 1218,
+      "durationSec": null,
+      "postedAt": "2026-12-19T14:35:45.000Z",
+      "hashtags": [
+        "novela",
+        "reflexão",
+        "liçãodevida",
+        "historia"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721028122837126452",
+      "url": "https://www.tiktok.com/@euwilly2/video/7721028122837126452",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oU5VnjGoQEwmfM1BpNrENDHBJQAipWvfgAXFBR~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_adddc932&x-expires=1797850800&x-signature=8WwANj%2F1WlH0c6UGeT0jMDsOJc8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "euwilly2",
+      "authorName": "É O WILLY",
+      "authorFollowers": null,
+      "views": 550935,
+      "likes": 147421,
+      "comments": 1043,
+      "shares": 4414,
+      "durationSec": null,
+      "postedAt": "2026-12-19T14:52:42.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721019065095015701",
+      "url": "https://www.tiktok.com/@kleber.jornal.perfil/video/7721019065095015701",
+      "caption": "🐴💔 MENINO PERDE A ÉGUA E GANHA UM CAVALO NOVO O choro do Gabriel, de 12 anos, ao lado da égua que ele tanto amava, comoveu Anápolis. Mas a história ganhou um final feliz: ele ganhou um cavalo novo. 🥹❤️ 👉 Matéria completa no Jornal Perfil: https://jornalperfil.com.br/noticia/1142-menino-perde-a-egua-em-enxurrada-chora-ao-lado-do-animal-e-ganha-um-cavalo-novo-em-anapolis Siga o Jornal Perfil no Instagram: @kleberjornalperfil #Anápolis #HistóriaHumana #Solidariedade #JornalPerfil #Goiás",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/o0q3BdfDcI8z9prv8Ig4hJspNBfETEHvFE12Qg~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_0f7c2eb6&x-expires=1797850800&x-signature=zb7SRd6Aq0B9Cw8UEKMiJDP9A2Y%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "kleber.jornal.perfil",
+      "authorName": "KLEBER JORNAL PERFIL",
+      "authorFollowers": null,
+      "views": 653515,
+      "likes": 34268,
+      "comments": 451,
+      "shares": 581,
+      "durationSec": null,
+      "postedAt": "2026-12-19T14:17:22.000Z",
+      "hashtags": [
+        "anápolis",
+        "históriahumana",
+        "solidariedade",
+        "jornalperfil",
+        "goiás"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721215585140493586",
+      "url": "https://www.tiktok.com/@uriel.wq/video/7721215585140493586",
+      "caption": "A 🍩 TÁ PISCANDO? TO ON! 😍❤️ #freefire #urielxiter",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0enjoGuWEoAIAD3RETLMAlIIAGAWlAfzAeuLo~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_c8f49fa8&x-expires=1797850800&x-signature=5dzVTVWGGctwCMw9VnbgpZN6uKc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "uriel.wq",
+      "authorName": "uriel.wq",
+      "authorFollowers": null,
+      "views": 528558,
+      "likes": 66461,
+      "comments": 404,
+      "shares": 1478,
+      "durationSec": null,
+      "postedAt": "2026-12-20T03:00:12.000Z",
+      "hashtags": [
+        "freefire",
+        "urielxiter"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7714952201373961485",
+      "url": "https://www.tiktok.com/@jahhh.5/video/7714952201373961485",
+      "caption": "@obengaffect @lon3rboyy",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/okuCgyEIEDgrtjEfzBFSRXIeYEQH9EAiDBQRBw~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_0ef9b9ee&x-expires=1797850800&x-signature=FMSFtJ9gHiy%2Flq7Le7ZSFJ%2FZHbA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "jahhh.5",
+      "authorName": "JamminWit.Jahh",
+      "authorFollowers": null,
+      "views": 6372429,
+      "likes": 410917,
+      "comments": 3367,
+      "shares": 16262,
+      "durationSec": null,
+      "postedAt": "2026-12-03T05:55:24.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717777851436567838",
+      "url": "https://www.tiktok.com/@fanta/video/7717777851436567838",
+      "caption": "Tem coisa melhor do que aproveitar uma noite especial sem deixar passar nenhum detalhe? O TikTok Awards foi assim: muita coisa acontecendo e uma pausa pra curtir uma Fanta Laranja Zero Açúcar bem gelada. 🧡 #FantaZero #FantaNoTikTokAwards",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/o8VgfADGRDAEhFRnrNQV4AVEAEwbCCXIAAewEF~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_5906216d&x-expires=1797850800&x-signature=BVUQ2LfqdBoS%2FN%2BDbdkzgwNO5bE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "fanta",
+      "authorName": "Fanta",
+      "authorFollowers": null,
+      "views": 11560536,
+      "likes": 7871,
+      "comments": 80,
+      "shares": 176,
+      "durationSec": null,
+      "postedAt": "2026-12-10T20:39:53.000Z",
+      "hashtags": [
+        "fantazero",
+        "fantanotiktokawards"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720994515867176199",
+      "url": "https://www.tiktok.com/@luiizamouraofc/video/7720994515867176199",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8WBQMDIAGIWeAPRSexCeL68aDoYrQoujPTUWF~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_867eea07&x-expires=1797850800&x-signature=gEgwQ%2F3wbX6o7jfsKVfaLrWPtCg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "luiizamouraofc",
+      "authorName": "Heloísa Oliveira",
+      "authorFollowers": null,
+      "views": 756403,
+      "likes": 209609,
+      "comments": 1177,
+      "shares": 2288,
+      "durationSec": null,
+      "postedAt": "2026-12-19T12:42:11.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721076134862982401",
+      "url": "https://www.tiktok.com/@balancogeral/video/7721076134862982401",
+      "caption": "A influenciadora e advogada Deolane Bezerra, de 39 anos, precisou ser levada ao hospital após um incêndio em uma cela vazia do presídio de Tupi Paulista, no interior de São Paulo, onde está detida. Um ventilador pegou fogo e a fumaça se espalhou pela unidade. Segundo familiares, houve demora no socorro e Deolane apresentou falta de ar. A defesa registrou boletim de ocorrência e pediu uma perícia para investigar se o incêndio foi acidental ou criminoso. #BalançoGeralSP 👉 Veja a reportagem completa no #BalançoGeral em R7.com/balancogeral",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oAqGLFm0YffFu5uNIDB7IeApQiTtWQSKsGJ7Af~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_f1ca7cb5&x-expires=1797850800&x-signature=nJGDCEj0ynOmBVr8xBa0aSgyqi0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "balancogeral",
+      "authorName": "Balanço Geral",
+      "authorFollowers": null,
+      "views": 698626,
+      "likes": 58443,
+      "comments": 751,
+      "shares": 1849,
+      "durationSec": null,
+      "postedAt": "2026-12-19T17:58:40.000Z",
+      "hashtags": [
+        "balançogeralsp",
+        "balançogeral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720004604896840981",
+      "url": "https://www.tiktok.com/@takisbrasil/video/7720004604896840981",
+      "caption": "Takis é pra todo mundo! 💜 Zero picância, muita intensidade!",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-v-89e0aa-sg/o42pFEHevUASuEQrBIFfBCg4G7pAdCIP9ADivK~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_accae623&x-expires=1797850800&x-signature=1qESlFkHtrRRvOfwh7SZIY8ai7U%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "takisbrasil",
+      "authorName": "Takis Brasil",
+      "authorFollowers": null,
+      "views": 3269373,
+      "likes": 1016,
+      "comments": 17,
+      "shares": 43,
+      "durationSec": null,
+      "postedAt": "2026-12-16T20:40:39.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720642458400623893",
+      "url": "https://www.tiktok.com/@daahr_/video/7720642458400623893",
+      "caption": "vou raspar a cabeça #fyp",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8cHJehRmEqBEOVBErTgUtD0FYfAAC1AAIAlAM~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_87c8c411&x-expires=1797850800&x-signature=HBli4sTleXhjC8kF%2BWxsk1WNQPg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "daahr_",
+      "authorName": "￴ ￴ ￴ ￴",
+      "authorFollowers": null,
+      "views": 1509870,
+      "likes": 303882,
+      "comments": 3376,
+      "shares": 8288,
+      "durationSec": null,
+      "postedAt": "2026-12-18T13:56:00.000Z",
+      "hashtags": [
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717768329544469780",
+      "url": "https://www.tiktok.com/@sonypicturesbr/video/7717768329544469780",
+      "caption": "#TBT Os multiversos @shameikmoore e @cadepaschoal se encontraram na #CCXP26! 🕷️💥 Com os dubladores de Homem-Aranha: Além do Aranhaverso! The multiverses @shameikmoore and @cadepaschoal collided at #CCXP26! 🕷️💥 With the voice actors of Spider-Man: Beyond the Spider-Verse!",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8IIKq1AY715l3CbBAIALjiEI3DAMwf7iBCCPX~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_51067f83&x-expires=1797850800&x-signature=2Anep5gEFR%2B2A1sZ4vXLievbWMc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "sonypicturesbr",
+      "authorName": "Sony Pictures Brasil",
+      "authorFollowers": null,
+      "views": 6962060,
+      "likes": 18325,
+      "comments": 44,
+      "shares": 242,
+      "durationSec": null,
+      "postedAt": "2026-12-10T20:03:01.000Z",
+      "hashtags": [
+        "tbt",
+        "ccxp26"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7685717744301411592",
+      "url": "https://www.tiktok.com/@sarahferreirz/video/7685717744301411592",
+      "caption": "#ad será esse o meu hack favorito? tudo o que meu cabelo precisa é de massa e nutrição, e eu to chocada que chegamos no MIX PERFEITO 😮‍💨 Dois clássicos que juntos trazem tudo o que a gente precisa! ❤️ @L'Oréal Paris Brasil  #ElseveColageno #CabeloElseve #OleoElseve #publicidade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEeVS1esAAAxAj5YAEFBUJSDUfWrP5kEDIFCpI~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_24de2c37&x-expires=1797850800&x-signature=xDstIucIusMq8FK30WhFk8yY%2FSs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "sarahferreirz",
+      "authorName": "SARAH FERREIRA *✧･ﾟ",
+      "authorFollowers": null,
+      "views": 26667742,
+      "likes": 146888,
+      "comments": 656,
+      "shares": 7677,
+      "durationSec": null,
+      "postedAt": "2026-09-15T11:10:14.000Z",
+      "hashtags": [
+        "ad",
+        "elsevecolageno",
+        "cabeloelseve",
+        "oleoelseve",
+        "publicidade"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716968616029113601",
+      "url": "https://www.tiktok.com/@netflixbrasil/video/7716968616029113601",
+      "caption": "Lugar de lixo é no lixo! Juntei ali e depois voltei pra colocar na lixeira certinho. ✅🚮💅 #ComoMagica #swapped #vilao #meme #boogle #tiktokmefezassistir",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4wEideMBDKGwUBYCrFAgoIEVA4lADpfCACrAC~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_74d57442&x-expires=1797850800&x-signature=9j3Mf2M3NhIsOQdT2AZtIo2bIJU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "netflixbrasil",
+      "authorName": "Netflix Brasil",
+      "authorFollowers": null,
+      "views": 6296926,
+      "likes": 43915,
+      "comments": 291,
+      "shares": 486,
+      "durationSec": null,
+      "postedAt": "2026-12-08T16:20:41.000Z",
+      "hashtags": [
+        "comomagica",
+        "swapped",
+        "vilao",
+        "meme",
+        "boogle",
+        "tiktokmefezassistir"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721233243990920468",
+      "url": "https://www.tiktok.com/@leodias/video/7721233243990920468",
+      "caption": "Soso Careca e MC Paiva estão à espera da primeira filha fruto da relação, Cecília. Aos 5 meses de gestação, o casal contou - em entrevista ao repórter do portal LeoDias, Cadu Safner -, as expectativas para a chegada da menina. A influenciadora também revelou como escolheu o nome que dará a filha.  (Vídeo e Foto: Portal LeoDias)",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooliMAaUkwBAY92NTxEAQxvyAAnJiwBAV4qdI~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_cdd3011e&x-expires=1797850800&x-signature=Ckf1zoAoPFHiz9XAqFgv7qLOcec%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "leodias",
+      "authorName": "LeoDias",
+      "authorFollowers": null,
+      "views": 1162451,
+      "likes": 251040,
+      "comments": 522,
+      "shares": 3282,
+      "durationSec": null,
+      "postedAt": "2026-12-20T04:08:40.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715582318328565010",
+      "url": "https://www.tiktok.com/@desafioslumos/video/7715582318328565010",
+      "caption": "Fui em todos os palcos da CCXP26 #CCXPemDobro #Palcos #CCXP26 #Novidades #TourCCXP",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooAEUEJID2NF0CQYgEfUAnAAYFnxArBE9f7RxT~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_17cc1023&x-expires=1797850800&x-signature=YhmVIIqjg%2F7OBmKf3QhoTWe8F5Y%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "desafioslumos",
+      "authorName": "LUMOS | Matheus",
+      "authorFollowers": null,
+      "views": 2210121,
+      "likes": 19970,
+      "comments": 88,
+      "shares": 710,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:40:13.000Z",
+      "hashtags": [
+        "ccxpemdobro",
+        "palcos",
+        "ccxp26",
+        "novidades",
+        "tourccxp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720791933693480213",
+      "url": "https://www.tiktok.com/@outravida.historias/video/7720791933693480213",
+      "caption": "Na minha cidade, cachorro só morre quando o dono fala \"pode ir\" O Bolinha chegou em casa dois anos antes do Davi. Esperou por ele no portão, às seis da tarde, por nove anos. Você já teve que falar \"pode ir\" pra alguém? Conta aqui. #naminhacidade #historiaanimada #animacao #cachorro #despedida #vidareal",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-4863-sg/oEfADiAACWZPk9yR3aKhCbulv9IXIcndBXwXiw~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=fa5fffb8&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797796800&x-signature=ilIX1gJrXbS%2FOJWKvr6lBfzj9C4%3D",
+      "author": "outravida.historias",
+      "authorName": "KleMX",
+      "authorFollowers": null,
+      "views": 1089945,
+      "likes": 204739,
+      "comments": 951,
+      "shares": 7624,
+      "durationSec": null,
+      "postedAt": "2026-12-18T23:36:01.000Z",
+      "hashtags": [
+        "naminhacidade",
+        "historiaanimada",
+        "animacao",
+        "cachorro",
+        "despedida",
+        "vidareal"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719223456205638932",
+      "url": "https://www.tiktok.com/@fefe/video/7719223456205638932",
+      "caption": "Sabiam disso? Me segue pra mais videos de #truecrime #historiasbizarrasdafefe",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okfQAIsGjGsQWAMegtSQIGQgwepGICLDooLDld~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=4f2a37b6&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797796800&x-signature=q3yP2Vl4sPqQNlzjyrDICBvvn%2Bs%3D",
+      "author": "fefe",
+      "authorName": "Fefe",
+      "authorFollowers": null,
+      "views": 190931,
+      "likes": 43128,
+      "comments": 143,
+      "shares": 562,
+      "durationSec": null,
+      "postedAt": "2026-12-14T18:09:35.000Z",
+      "hashtags": [
+        "truecrime",
+        "historiasbizarrasdafefe"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720742554882346248",
+      "url": "https://www.tiktok.com/@drama_de_milhoes1/video/7720742554882346248",
+      "caption": "O Mel que Virou Pedra (Parte 1): chamaram o véio de ladrão na feira… e o teste do copo d'água revelou tudo 🍯😡#historiaemocionante #drama #historiareal #viral #novelinha #roça",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEmYWEAAPAlAlI51Aa7AblIlnAlViiyxIwBWF~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=6edbd288&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797796800&x-signature=%2BB%2FxdZKvnBqa1za6a%2FX%2B5qjlnDM%3D",
+      "author": "drama_de_milhoes1",
+      "authorName": "DRAMA DE MILHÕES 🫡",
+      "authorFollowers": null,
+      "views": 432506,
+      "likes": 35931,
+      "comments": 707,
+      "shares": 1784,
+      "durationSec": null,
+      "postedAt": "2026-12-18T23:50:00.000Z",
+      "hashtags": [
+        "historiaemocionante",
+        "drama",
+        "historiareal",
+        "viral",
+        "novelinha",
+        "roça"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720419609278532916",
+      "url": "https://www.tiktok.com/@itsvictoriahale/video/7720419609278532916",
+      "caption": "Que você já viu na casa de alguém que te deu medo? #storytime #historias #casosreais",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQaqRsDLByAiv7ctwEcjMkwBBaIlIJYAOFoiX~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=e76991b9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797796800&x-signature=KgZzjrOJZZz%2FbZ%2Bp2juyXZPFy%2Fg%3D",
+      "author": "itsvictoriahale",
+      "authorName": "itsvictoriahale",
+      "authorFollowers": null,
+      "views": 120731,
+      "likes": 17121,
+      "comments": 823,
+      "shares": 310,
+      "durationSec": null,
+      "postedAt": "2026-12-17T23:31:45.000Z",
+      "hashtags": [
+        "storytime",
+        "historias",
+        "casosreais"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
