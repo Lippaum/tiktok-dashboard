@@ -1,0 +1,503 @@
+{
+  "collectedAt": "2026-12-21T17:46:02.244Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 19,
+  "estimatedUsd": 0.0048,
+  "keywords": [
+    "narracao",
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "narracao",
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7716191289070423297",
+      "url": "https://www.tiktok.com/@fbfvn0/video/7716191289070423297",
+      "caption": "O preço de hoje é muito tentador, aproveite enquanto o link ainda tem estoque, clique rapidamente no carrinho de compras#copo #thermos #tiktokshop #1212shopeehaul",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/os4AVyBLi4ZFiaVwJIsRAAZCm7NIIuBfw1rrui~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_472e957c&x-expires=1797958800&x-signature=ldvB4I3m%2FsK%2B4vDdPNkIlP%2Fch1s%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "fbfvn0",
+      "authorName": "Fbfvn",
+      "authorFollowers": null,
+      "views": 211883,
+      "likes": 1538,
+      "comments": 33,
+      "shares": 165,
+      "durationSec": null,
+      "postedAt": "2026-12-06T14:03:10.000Z",
+      "hashtags": [
+        "copo",
+        "thermos",
+        "tiktokshop",
+        "1212shopeehaul"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706443197148433678",
+      "url": "https://www.tiktok.com/@xxxgglll8/video/7706443197148433678",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oAtlxeA5eAQlfKnTAGjVUxCskIHkLIqoNZLQON~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_fa23da77&x-expires=1797958800&x-signature=BYq21ROZUptd94%2Fs%2F0yxBROhELs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "xxxgglll8",
+      "authorName": "xxxgglll8",
+      "authorFollowers": null,
+      "views": 1847096,
+      "likes": 76903,
+      "comments": 3643,
+      "shares": 3295,
+      "durationSec": null,
+      "postedAt": "2026-11-10T07:36:42.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719896357175070004",
+      "url": "https://www.tiktok.com/@historias.que.aco2/video/7719896357175070004",
+      "caption": "Ele mandou o homem de camiseta suja esperar na calçada. Uma hora depois, ligou pro cirurgião da mãe dele, e o telefone tocou no banco. #novela #historiasemocionantes #reflexao #hospital #humildade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYlSleAXAIALrAxWAfAtIkEieSEAbED4vGorRL~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_0f216544&x-expires=1797958800&x-signature=mlJAzvVUwZ54NXYkerZLF2oKZ3I%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "historias.que.aco2",
+      "authorName": "Historias que Acolhem",
+      "authorFollowers": null,
+      "views": 6135851,
+      "likes": 576693,
+      "comments": 24779,
+      "shares": 56387,
+      "durationSec": null,
+      "postedAt": "2026-12-16T13:40:45.000Z",
+      "hashtags": [
+        "novela",
+        "historiasemocionantes",
+        "reflexao",
+        "hospital",
+        "humildade"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717616296258473217",
+      "url": "https://www.tiktok.com/@narvoflux/video/7717616296258473217",
+      "caption": "O pai deu um cabelo perfeito pra um filho… e um ninho pro outro 😳💇‍♂️ Um vivia se achando, o outro só dizia \"tô nem aí\"… até a meia-noite dos 18 anos 👀✨ Parte 2 vem aí! Segue pra não perder 🔥 #animação #drama #fypシ #historiade #dramatiktok #fyp #frutas #ia #frut #fruta #engraçado #suspense #historiadefrutas #novela #vingança",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocnexAASrABlBZW0C5FEgsDTCGAVwPAQInfFcn~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_46ad02d3&x-expires=1797958800&x-signature=tcMuXltVFd2hDF4Fqmc7862164E%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "narvoflux",
+      "authorName": "NARVO",
+      "authorFollowers": null,
+      "views": 5081516,
+      "likes": 480775,
+      "comments": 8110,
+      "shares": 8902,
+      "durationSec": null,
+      "postedAt": "2026-12-10T15:00:00.000Z",
+      "hashtags": [
+        "animação",
+        "drama",
+        "fypシ",
+        "historiade",
+        "dramatiktok",
+        "fyp",
+        "frutas",
+        "ia",
+        "frut",
+        "fruta",
+        "engraçado",
+        "suspense",
+        "historiadefrutas",
+        "novela",
+        "vingança"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721807348892830994",
+      "url": "https://www.tiktok.com/@alexandresantos3344/video/7721807348892830994",
+      "caption": "roçado Alexandre 👷",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osAqACu1qiZBqIYI8PpfAiXlIBDzkKI7W5oC8w~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_9f80e9b8&x-expires=1797958800&x-signature=gG6HQe4PWxsfzhyQWJLlQY1bndY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "alexandresantos3344",
+      "authorName": "Alexandre Santos",
+      "authorFollowers": null,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-21T17:16:26.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718005623094480149",
+      "url": "https://www.tiktok.com/@tassia.amanda/video/7718005623094480149",
+      "caption": "chinelo feminino eva",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQ3RwIEoiYDxBXZAv2AdiAcJlbSvAIKEAaBA3~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_4965f876&x-expires=1797958800&x-signature=52xAebv8f5NiUhKRLji%2BQTh%2B0s0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "tassia.amanda",
+      "authorName": "Tássia Amanda",
+      "authorFollowers": null,
+      "views": 391054,
+      "likes": 2650,
+      "comments": 32,
+      "shares": 293,
+      "durationSec": null,
+      "postedAt": "2026-12-11T11:23:42.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716691629720997133",
+      "url": "https://www.tiktok.com/@jiilianrosee/video/7716691629720997133",
+      "caption": "finally puffer season #winter #lipsync #brunette #lyrics #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oACBUZEwpXAi1i5Mk8IczifGbiBHBA1I3Aj1yX~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_8a7777b7&x-expires=1797958800&x-signature=TKnARfNbgeaax3L%2BOkEE0J%2BSxMc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "jiilianrosee",
+      "authorName": "🧁",
+      "authorFollowers": null,
+      "views": 17019807,
+      "likes": 1726482,
+      "comments": 4379,
+      "shares": 9190,
+      "durationSec": null,
+      "postedAt": "2026-12-07T22:25:04.000Z",
+      "hashtags": [
+        "winter",
+        "lipsync",
+        "brunette",
+        "lyrics",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7710044829845130517",
+      "url": "https://www.tiktok.com/@.musicbr._/video/7710044829845130517",
+      "caption": "Oh galega ❤️‍🔥  RESENHA DOS AMIGOS 🫂 #musica#fyp#viral#resenha",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oElLEJPfAQ0jAQsPVrQPOjFAIdDf45flCyAEDg~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_686da58a&x-expires=1797958800&x-signature=3qWvIbtyCjB40k0i0O2UTJRh%2BUU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": ".musicbr._",
+      "authorName": "MUSIC BR",
+      "authorFollowers": null,
+      "views": 2652173,
+      "likes": 453735,
+      "comments": 1387,
+      "shares": 14478,
+      "durationSec": null,
+      "postedAt": "2026-11-20T00:31:48.000Z",
+      "hashtags": [
+        "musica",
+        "fyp",
+        "viral",
+        "resenha"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7695777088296455456",
+      "url": "https://www.tiktok.com/@emiliarosecooke/video/7695777088296455456",
+      "caption": "Yes that’s a dollhouse ceiling fan <3",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o0Bgg5AQA0ioEGLAzEIpOdi7I9MPsaDJABB0k~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_146d805d&x-expires=1797958800&x-signature=TMV%2BG5EKZ1KwA4wi%2Fk98A2Yf2Xs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover&item=7695777088296455456",
+      "author": "emiliarosecooke",
+      "authorName": "Emilia Cooke",
+      "authorFollowers": null,
+      "views": 40873401,
+      "likes": 3040137,
+      "comments": 2537,
+      "shares": 21869,
+      "durationSec": null,
+      "postedAt": "2026-10-12T13:45:38.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719716438025440533",
+      "url": "https://www.tiktok.com/@dicas.e.ideias5/video/7719716438025440533",
+      "caption": "Você já reparou nesse bonequinho no WhatsApp? 👀📱 Muita gente ainda não sabe o que ele representa. Confira as configurações do Muse e fique atento às permissões do seu celular! #WhatsApp #Muse #MetaAI #Privacidade #DicasDeWhatsApp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osS4E4FMQEibg9yDf8WIhDWCQQjUg7ffAA3Fsj~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_12115126&x-expires=1797958800&x-signature=SRIdGYUs%2Fan0bzPysiN%2Fs2tsj4k%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "dicas.e.ideias5",
+      "authorName": "dicas e ideias",
+      "authorFollowers": null,
+      "views": 5939415,
+      "likes": 56061,
+      "comments": 1623,
+      "shares": 96121,
+      "durationSec": null,
+      "postedAt": "2026-12-16T02:02:50.000Z",
+      "hashtags": [
+        "whatsapp",
+        "muse",
+        "metaai",
+        "privacidade",
+        "dicasdewhatsapp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718159346705632520",
+      "url": "https://www.tiktok.com/@elizario.xavier/video/7718159346705632520",
+      "caption": "Mochila Escolar Faculdade Masculina resistente grande impermeável",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogL9iE9jwS2IAEhR1AIAUciWC9AcKjfaBPAiBA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ed4a86a1&x-expires=1797958800&x-signature=kv%2FziK3ucnoYMI%2FwZLFypOJeoDo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "elizario.xavier",
+      "authorName": "Elizario e Daiane",
+      "authorFollowers": null,
+      "views": 28502,
+      "likes": 128,
+      "comments": 1,
+      "shares": 18,
+      "durationSec": null,
+      "postedAt": "2026-12-11T21:20:26.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719291495286590741",
+      "url": "https://www.tiktok.com/@enigma.real43/video/7719291495286590741",
+      "caption": "A Gêmea do Véu - Episódio 1 #brasil",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooAoukygXwADBIybvaPBabBTEiYkUiQIiVBi8~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_5692b79f&x-expires=1797958800&x-signature=LO63lW6BX0ATzETAwpqEitHTFyI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "enigma.real43",
+      "authorName": "Enigma Real",
+      "authorFollowers": null,
+      "views": 1670756,
+      "likes": 113002,
+      "comments": 3247,
+      "shares": 1690,
+      "durationSec": null,
+      "postedAt": "2026-12-14T22:33:33.000Z",
+      "hashtags": [
+        "brasil"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721810394670468358",
+      "url": "https://www.tiktok.com/@achoucomprouofertas4/video/7721810394670468358",
+      "caption": "🏃‍♀️ Mais praticidade e liberdade nos seus treinos! 🎒 A pochete doleira fitness esportiva é ideal para quem gosta de caminhar, correr, pedalar ou praticar atividades físicas sem precisar carregar bolsas grandes. ✨ Design leve e moderno. ✨ Compartimentos com zíper para guardar seus pertences. ✨ Espaço para celular e pequenos objetos. ✨ Cinta ajustável para maior conforto. ✨ Ideal para corridas, caminhadas, academia e passeios. ✨ Disponível em várias cores. Leve seus itens essenciais com praticidade e tenha mais liberdade para se movimentar! 🛒 Gostou? Aproveite a promoção e adicione ao carrinho! #PocheteFitness #PocheteEsportiva #Corrida #Caminhada #Academia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4nRAfJoDB8rFnHEbpEYWBIaKBpIe72gwuREGA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_fed4705d&x-expires=1797958800&x-signature=zRuczUg6GRgQJBkhNsWhdQF9hNw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "achoucomprouofertas4",
+      "authorName": "Achou,.Comprou!",
+      "authorFollowers": null,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-21T17:28:10.000Z",
+      "hashtags": [
+        "pochetefitness",
+        "pocheteesportiva",
+        "corrida",
+        "caminhada",
+        "academia"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721812087009283348",
+      "url": "https://www.tiktok.com/@renilson101/video/7721812087009283348",
+      "caption": "Camiseta Camisa Blusareligiosa JESUS muito top  link abaixo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYa1lABwIgAiZwxFfCAwIlOi5LpYLjMGzLRI0Y~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_5cdba7ae&x-expires=1797958800&x-signature=ToCmBFle5FV09us3TL4i9IuA3jQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "renilson101",
+      "authorName": "RENILSON10",
+      "authorFollowers": null,
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-21T17:34:48.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7695584875734142215",
+      "url": "https://www.tiktok.com/@luzcameranarracaoofc/video/7695584875734142215",
+      "caption": "Ela quis tatuar o nome de outro homem... e se deu muito amor! #novelinha #drama #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oINerAepQMICjNGHRfAYIeLI4qrxsrMbGAGNFI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_f7741c8a&x-expires=1797958800&x-signature=4DFwfsmKH1XadTXnY94qzVXswCQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "luzcameranarracaoofc",
+      "authorName": "LUZ, CÂMERA, NARRAÇÃO! 🎬",
+      "authorFollowers": null,
+      "views": 4840883,
+      "likes": 235486,
+      "comments": 1386,
+      "shares": 3334,
+      "durationSec": null,
+      "postedAt": "2026-10-12T01:19:52.000Z",
+      "hashtags": [
+        "novelinha",
+        "drama",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720367359994678534",
+      "url": "https://www.tiktok.com/@luh_animess/video/7720367359994678534",
+      "caption": "Anime: Ninja kamui #foryou #otaku #anime #fyp #narracao",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMCkq4DEAeVrAIrEpCFrAQADgKckAByOfEJCKo~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=74b23674&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797894000&x-signature=OAbyk1YJ%2F8cxjwU3DdDtSElG3Kg%3D",
+      "author": "luh_animess",
+      "authorName": "Luh Animes",
+      "authorFollowers": null,
+      "views": 167256,
+      "likes": 20214,
+      "comments": 64,
+      "shares": 490,
+      "durationSec": null,
+      "postedAt": "2026-12-17T20:08:31.000Z",
+      "hashtags": [
+        "foryou",
+        "otaku",
+        "anime",
+        "fyp",
+        "narracao"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720699917865372946",
+      "url": "https://www.tiktok.com/@mateus.alencar812/video/7720699917865372946",
+      "caption": "Pouca mudança graças a Deus 😅  #viral #cazetv #narracao #futebol",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQoBTApAiAgAI7iAW2WAxbtfse3jEeISlEDUga~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=4240ecc3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797894000&x-signature=d6UJASBxcz1uG5MPOWWEYawpRt8%3D",
+      "author": "mateus.alencar812",
+      "authorName": "Mateus Alencar",
+      "authorFollowers": null,
+      "views": 66596,
+      "likes": 7629,
+      "comments": 203,
+      "shares": 917,
+      "durationSec": null,
+      "postedAt": "2026-12-18T17:39:12.000Z",
+      "hashtags": [
+        "viral",
+        "cazetv",
+        "narracao",
+        "futebol"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720290152442236178",
+      "url": "https://www.tiktok.com/@narracaomaxima/video/7720290152442236178",
+      "caption": "#cinema #cenas #narrastars #ftv",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owmIzJFRxQD9djKAo4FAfvEUWHQAj1DD4XyfeC~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=f7ea3ceb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797894000&x-signature=NY%2FbxlN%2BXX6R4JwRdrgcRpV%2Bo5M%3D",
+      "author": "narracaomaxima",
+      "authorName": "Narração Máxima",
+      "authorFollowers": null,
+      "views": 38223,
+      "likes": 3060,
+      "comments": 14,
+      "shares": 90,
+      "durationSec": null,
+      "postedAt": "2026-12-17T15:08:55.000Z",
+      "hashtags": [
+        "cinema",
+        "cenas",
+        "narrastars",
+        "ftv"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720295077138009352",
+      "url": "https://www.tiktok.com/@futebolnarrado30/video/7720295077138009352",
+      "caption": "⚽🤣 BIRO BIRO — DRIBLOU TODO MUNDO! Inclusive o companheiro! 66 mil testemunhas! LENDÁRIO! 🖤🤍✨ #birobiro #corinthians #timao #66mil #futebolsorridente",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEAGQ7jPf6sgeFM1NyGftgzMQjfGI5LAjABRo6~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=8e62ffea&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797894000&x-signature=LBy36JFIULeX8MmyRsmHFdzHTi4%3D",
+      "author": "futebolnarrado30",
+      "authorName": "Futebol Narrado",
+      "authorFollowers": null,
+      "views": 18285,
+      "likes": 831,
+      "comments": 24,
+      "shares": 86,
+      "durationSec": null,
+      "postedAt": "2026-12-17T15:28:01.000Z",
+      "hashtags": [
+        "birobiro",
+        "corinthians",
+        "timao",
+        "66mil",
+        "futebolsorridente"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
