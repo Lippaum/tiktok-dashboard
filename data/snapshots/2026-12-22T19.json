@@ -1,0 +1,408 @@
+{
+  "collectedAt": "2026-12-22T19:02:00.225Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 16,
+  "estimatedUsd": 0.004,
+  "keywords": [
+    "creepypasta",
+    "historiareal",
+    "conversasfakes",
+    "narracao",
+    "ia"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 14
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "creepypasta",
+          "historiareal",
+          "conversasfakes",
+          "narracao",
+          "ia"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 2
+    }
+  },
+  "items": [
+    {
+      "id": "7694701387136896276",
+      "url": "https://www.tiktok.com/@josueoeditor/video/7694701387136896276",
+      "caption": "não flopa pls respostando #neymar #viral #fy #creatorsearchinsights #futebolbrasileiro",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8BNAEAyRFXcJERAEqEDeifUI0o3gIP4BUJmMR~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_a28f51b9&x-expires=1798052400&x-signature=tZHRusRPwx1kz3%2FOzpuHTexT%2Fbo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "josueoeditor",
+      "authorName": "JRLX",
+      "authorFollowers": null,
+      "views": 199,
+      "likes": 22,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-10-09T16:11:23.000Z",
+      "hashtags": [
+        "neymar",
+        "viral",
+        "fy",
+        "creatorsearchinsights",
+        "futebolbrasileiro"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722175320882679048",
+      "url": "https://www.tiktok.com/@user79955966369717/video/7722175320882679048",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owYZIBgtqynSit7a8aIVGAirqPAEEBk0OiBPB~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_163b8b6c&x-expires=1798052400&x-signature=IiHC5sys4vzfYVNSW8T3Rjyoq9s%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "user79955966369717",
+      "authorName": "user79955966369717",
+      "authorFollowers": null,
+      "views": 1198,
+      "likes": 6,
+      "comments": 2,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-22T17:04:22.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722156831707008277",
+      "url": "https://www.tiktok.com/@tayla.gabriella00/video/7722156831707008277",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMAQoIcfRrEGYUBGBhDqnuFplMqKgA1Q5SnfQE~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_57999316&x-expires=1798052400&x-signature=ayKJdKL4WpvGbSgFyNBul8b5gyc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "tayla.gabriella00",
+      "authorName": "Tayla Gabriella",
+      "authorFollowers": null,
+      "views": 74,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-22T15:52:35.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712095572777372958",
+      "url": "https://www.tiktok.com/@foryouamvv_2/video/7712095572777372958",
+      "caption": "merry Christmas everyone.. #drdoom #spiderman #spidermanedit #edit #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oAfreIRgENDBtNYEwvF3FIiDEytuQABztiEVjA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_d717ba4d&x-expires=1798052400&x-signature=%2FtzaOBZyfk%2FNTyRKroYGWx2JqDY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "foryouamvv_2",
+      "authorName": "Foryouamv",
+      "authorFollowers": null,
+      "views": 12820626,
+      "likes": 2894306,
+      "comments": 10602,
+      "shares": 830316,
+      "durationSec": null,
+      "postedAt": "2026-11-25T13:09:51.000Z",
+      "hashtags": [
+        "drdoom",
+        "spiderman",
+        "spidermanedit",
+        "edit",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7696161592190291218",
+      "url": "https://www.tiktok.com/@kaio.xex/video/7696161592190291218",
+      "caption": "این کوتوله دهنه مارو سرویس کرده😂🎀 #foryou #fyp #viral #bts #army",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oU2BHGD3Fzq4zhcfHRhOAByEy6tIQcAfgqkQ8E~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_0ae62109&x-expires=1798052400&x-signature=zt1hFErN8RnBfKod2GOtimL%2B%2FL4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "kaio.xex",
+      "authorName": "ADRIEN NOVA",
+      "authorFollowers": null,
+      "views": 333,
+      "likes": 16,
+      "comments": 3,
+      "shares": 2,
+      "durationSec": null,
+      "postedAt": "2026-10-13T14:37:43.000Z",
+      "hashtags": [
+        "foryou",
+        "fyp",
+        "viral",
+        "bts",
+        "army"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722158309033151745",
+      "url": "https://www.tiktok.com/@hlioalvessardinha/video/7722158309033151745",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/okpB7a7fIqKrFBA6I3igRnIDgEOEcHAfAQKvIK~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_99a5ea56&x-expires=1798052400&x-signature=BSoprm7L%2BhGGgkCDFBCscErXkzs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "hlioalvessardinha",
+      "authorName": "HÉLIO ALVES SARDINHA",
+      "authorFollowers": null,
+      "views": 72,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-22T15:58:21.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720087432498203935",
+      "url": "https://www.tiktok.com/@sulkedit/video/7720087432498203935",
+      "caption": "Lil bro is just like yuji✌️🤣 | Throwback intro and song😳 | Yuji itadori jujutsu kaisen edit | song : Meow boss hardtekk // #yujiitadori #fyp #anime #edit #jujutsukaisen",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/osaCB3ykNKBxiq5ITBjG1R2cECQIAviAlVLvi~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_39b2bd89&x-expires=1798052400&x-signature=w6OXBsG8BuLuhh3NM5Ex38yISa8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "sulkedit",
+      "authorName": "𝑺𝑼𝑳𝑲",
+      "authorFollowers": null,
+      "views": 7091558,
+      "likes": 786488,
+      "comments": 13946,
+      "shares": 29110,
+      "durationSec": null,
+      "postedAt": "2026-12-17T02:02:18.000Z",
+      "hashtags": [
+        "yujiitadori",
+        "fyp",
+        "anime",
+        "edit",
+        "jujutsukaisen"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7695777088296455456",
+      "url": "https://www.tiktok.com/@emiliarosecooke/video/7695777088296455456",
+      "caption": "Yes that’s a dollhouse ceiling fan <3",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o0Bgg5AQA0ioEGLAzEIpOdi7I9MPsaDJABB0k~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_618fdd22&x-expires=1798052400&x-signature=nDgVzebNXguO8HX4azrF%2FYcVcBA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover&item=7695777088296455456",
+      "author": "emiliarosecooke",
+      "authorName": "Emilia Cooke",
+      "authorFollowers": null,
+      "views": 41010026,
+      "likes": 3042778,
+      "comments": 2565,
+      "shares": 21914,
+      "durationSec": null,
+      "postedAt": "2026-10-12T13:45:38.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717918147860319540",
+      "url": "https://www.tiktok.com/@jabirzakari519/video/7717918147860319540",
+      "caption": "WAs not finished yet💯",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUIEej1aEb1EUlGBvb5DfBYR2VAFBk4gBNDrI2~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_6ef30418&x-expires=1798052400&x-signature=S6JHcsHJd%2BRdCvF7XOxq7qpitt8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "jabirzakari519",
+      "authorName": "Jabir Zakari",
+      "authorFollowers": null,
+      "views": 751977,
+      "likes": 34527,
+      "comments": 371,
+      "shares": 2777,
+      "durationSec": null,
+      "postedAt": "2026-12-11T05:44:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7706738341844110605",
+      "url": "https://www.tiktok.com/@ruaff26/video/7706738341844110605",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/okcKEIWgVBWgBAH41Hdzv3EAiBviaI1uU4Pnp~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_f3d7ed97&x-expires=1798052400&x-signature=5haQmHOIOymfpGwKijEV8GmSMDQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "ruaff26",
+      "authorName": "Alex Star",
+      "authorFollowers": null,
+      "views": 14041717,
+      "likes": 832095,
+      "comments": 46233,
+      "shares": 132080,
+      "durationSec": null,
+      "postedAt": "2026-11-11T02:41:05.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722184772184935687",
+      "url": "https://www.tiktok.com/@yakso_ff0/video/7722184772184935687",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0rlBf75CikqIjt3iA1wiAtqIzIVAwaUsAmmN4~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_cdd5c498&x-expires=1798052400&x-signature=9%2Fi1gvVWwdQ%2FWtFWK1E48QdBQtg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "yakso_ff0",
+      "authorName": "🍀🐊 José Julián 🐊🍀",
+      "authorFollowers": null,
+      "views": 26,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-22T17:41:11.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721726681961991446",
+      "url": "https://www.tiktok.com/@lamine.yamal/video/7721726681961991446",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/osL9FKfDkQhmRBrEDKeyRK0RSBxAkESiFFFsQg~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_dd3b6234&x-expires=1798052400&x-signature=FiREZ7DD80KXGWEkQ%2BFmx1aqLhQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lamine.yamal",
+      "authorName": "Lamine Yamal",
+      "authorFollowers": null,
+      "views": 40568563,
+      "likes": 7815958,
+      "comments": 160364,
+      "shares": 361834,
+      "durationSec": null,
+      "postedAt": "2026-12-21T12:03:19.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7690354346571173133",
+      "url": "https://www.tiktok.com/@megaamerican/video/7690354346571173133",
+      "caption": "behind the scenes",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/o0sPDefDSErTR2qETogXCuQa5CJADECAFAAbIg~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_957a4bce&x-expires=1798052400&x-signature=J4Dj%2Fw3%2B5KQn%2BF1Z6YIWqN80Qdg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "megaamerican",
+      "authorName": "mega",
+      "authorFollowers": null,
+      "views": 186466150,
+      "likes": 24714468,
+      "comments": 119963,
+      "shares": 923257,
+      "durationSec": null,
+      "postedAt": "2026-09-27T23:02:54.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720743529928035585",
+      "url": "https://www.tiktok.com/@emagrecimentotamojunto/video/7720743529928035585",
+      "caption": "Meus queridos seguidores bora pra cima💪",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQU6IoIGSVeD5QsAlWylIVeI28LcfjASZFC3NA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_2ab1ca87&x-expires=1798052400&x-signature=i8mmtqxbr3zrRyxgQFC7IxkbI4k%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "emagrecimentotamojunto",
+      "authorName": "Emagrecimento25+",
+      "authorFollowers": null,
+      "views": 152,
+      "likes": 7,
+      "comments": 2,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-18T20:28:26.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721743548055424278",
+      "url": "https://www.tiktok.com/@tamaraclark19970/video/7721743548055424278",
+      "caption": "Et si SCP-096 était ton PÈRE ？ - Part 01 #scp #scp096 #creepypasta #histoire #imaginaire #fantastique #psychology #brainfacts #mindblown #DidYouKnow #learnontiktok",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUArDEAcEXWA7dEHIFpAxIFA6UN7JLfkfwA5je~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=d8a02e77&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797987600&x-signature=%2Fgzzp4R2PbmN6q4trGGXR2AQVsk%3D",
+      "author": "tamaraclark19970",
+      "authorName": "user 1008",
+      "authorFollowers": null,
+      "views": 278147,
+      "likes": 21465,
+      "comments": 126,
+      "shares": 274,
+      "durationSec": null,
+      "postedAt": "2026-12-21T13:08:47.000Z",
+      "hashtags": [
+        "scp",
+        "scp096",
+        "creepypasta",
+        "histoire",
+        "imaginaire",
+        "fantastique",
+        "psychology",
+        "brainfacts",
+        "mindblown",
+        "didyouknow",
+        "learnontiktok"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720117063100009749",
+      "url": "https://www.tiktok.com/@roks_exe/video/7720117063100009749",
+      "caption": "jeff-the-killer #analoghorror #creepypasta #creepy #terror #horror #lendas",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQSrMa2uAAA1AVdXgEF0IXcDTfTeSZ1EBCCAjI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=3deeae8e&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797987600&x-signature=RyZ85OG%2B2nwUGtjWP47%2BHO%2Fa%2FQY%3D",
+      "author": "roks_exe",
+      "authorName": "Roks",
+      "authorFollowers": null,
+      "views": 122766,
+      "likes": 16789,
+      "comments": 485,
+      "shares": 1115,
+      "durationSec": null,
+      "postedAt": "2026-12-17T22:00:00.000Z",
+      "hashtags": [
+        "analoghorror",
+        "creepypasta",
+        "creepy",
+        "terror",
+        "horror",
+        "lendas"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
