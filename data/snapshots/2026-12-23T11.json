@@ -1,0 +1,382 @@
+{
+  "collectedAt": "2026-12-23T11:19:08.672Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 14,
+  "estimatedUsd": 0.0035,
+  "keywords": [
+    "curiosidades",
+    "fatoscuriosos",
+    "creepypasta",
+    "historiareal",
+    "conversasfakes"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 11
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "curiosidades",
+          "fatoscuriosos",
+          "creepypasta",
+          "historiareal",
+          "conversasfakes"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 3
+    }
+  },
+  "items": [
+    {
+      "id": "7721910858707668230",
+      "url": "https://www.tiktok.com/@edna.sousa017/video/7721910858707668230",
+      "caption": "#foryou #viral #romantic",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogADDhwmeGWg8CrwhyM3Qg3toUejQmXAT3fIw6~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_30698975&x-expires=1798110000&x-signature=m5ccneYLBB2G9CcTteKFJ%2FBhuaM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "edna.sousa017",
+      "authorName": "Edna Sousa ✌️💕",
+      "authorFollowers": null,
+      "views": 214311,
+      "likes": 2032,
+      "comments": 145,
+      "shares": 448,
+      "durationSec": null,
+      "postedAt": "2026-12-21T23:58:06.000Z",
+      "hashtags": [
+        "foryou",
+        "viral",
+        "romantic"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7707616638941662478",
+      "url": "https://www.tiktok.com/@sabrix1_/video/7707616638941662478",
+      "caption": "Christmassss #braziliandance #dancechallenge #dancetrend #fyp #dancesforyoutolearn easy dances to learn I 1 person dances | trending dances dances to learn 2026 1 Brazilian dance 2026",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/o0LCkb98IIE2MPtXJ4aiB2BULGivgkvOmQ9Az~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_06f251a4&x-expires=1798110000&x-signature=CdippwLTMDOJdi4hrUV%2Fr5jtjdg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "sabrix1_",
+      "authorName": "Sabrina Batista",
+      "authorFollowers": null,
+      "views": 12388549,
+      "likes": 314922,
+      "comments": 1132,
+      "shares": 21150,
+      "durationSec": null,
+      "postedAt": "2026-11-13T11:29:51.000Z",
+      "hashtags": [
+        "braziliandance",
+        "dancechallenge",
+        "dancetrend",
+        "fyp",
+        "dancesforyoutolearn"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715123600314961166",
+      "url": "https://www.tiktok.com/@turbotax/video/7715123600314961166",
+      "caption": "Whatever your tax needs, TurboTax has different ways to file so you can choose the support that works for you today. 📂",
+      "coverUrl": null,
+      "author": "turbotax",
+      "authorName": "Intuit TurboTax",
+      "authorFollowers": null,
+      "views": 5,
+      "likes": 7,
+      "comments": 7,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-03T17:00:00.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716403820414160149",
+      "url": "https://www.tiktok.com/@alexwork_/video/7716403820414160149",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oc0EbLTGIZfIorLCRW9DfDSjhfAFDjFAyo7WIn~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_2e3bfa58&x-expires=1798110000&x-signature=cir0WJybT3Z8FTkVK5b0ai%2BE7eE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "alexwork_",
+      "authorName": "🌐",
+      "authorFollowers": null,
+      "views": 805383,
+      "likes": 175502,
+      "comments": 487,
+      "shares": 8189,
+      "durationSec": null,
+      "postedAt": "2026-12-07T03:47:58.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722456721922346292",
+      "url": "https://www.tiktok.com/@juliamodasshop/video/7722456721922346292",
+      "caption": "#modafeminina #modaplussize #look #achadinhos #acheinotiktok",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oABgni3CaIrl8iECOqSfQLPYvLS7AIwsr1IdAA~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_8f637358&x-expires=1798110000&x-signature=ts49alwxZwikIyj4Ns%2BeIjD%2Bb4Y%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "juliamodasshop",
+      "authorName": "Julia modas Shop",
+      "authorFollowers": null,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-23T11:16:19.000Z",
+      "hashtags": [
+        "modafeminina",
+        "modaplussize",
+        "look",
+        "achadinhos",
+        "acheinotiktok"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722386739364482311",
+      "url": "https://www.tiktok.com/@athaydemuller/video/7722386739364482311",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0Z3QcEDg8fBRxFH2r2WEwWQe3F6FRAKwdBTSg~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_dbea00eb&x-expires=1798110000&x-signature=q3gTMQna0pRMBElDPuXInARpHRY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "athaydemuller",
+      "authorName": "ATHAYDE MÜLLER O EMBAIXADOR",
+      "authorFollowers": null,
+      "views": 661,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-23T06:44:48.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7710314412409654548",
+      "url": "https://www.tiktok.com/@thenicolefiles_/video/7710314412409654548",
+      "caption": "yayy 🎄 #christmas #braziliandance #dancestolearn #duodance #viral | Christmas dances to learn | jingle Bell rock dance | two person Christmas dance | two person Brazilian dance | dances for two people | @Kat @Kat Alarcon",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUIUcFDfREBiLQvLIBEQpkBAFEDgEoPzArfcUY~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_2985c486&x-expires=1798110000&x-signature=bsUend%2FHevcFJKaqw1%2FcoCTDvhw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "thenicolefiles_",
+      "authorName": "n i c o l e",
+      "authorFollowers": null,
+      "views": 1096874,
+      "likes": 36598,
+      "comments": 150,
+      "shares": 4021,
+      "durationSec": null,
+      "postedAt": "2026-11-20T17:57:53.000Z",
+      "hashtags": [
+        "christmas",
+        "braziliandance",
+        "dancestolearn",
+        "duodance",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715372920469605638",
+      "url": "https://www.tiktok.com/@yoon88074/video/7715372920469605638",
+      "caption": "အရာအားလုံးကကိုယ်ပြုတဲ့တိုင်းပြန်လာလိမ့်မယ်🙂‍↔️#foryoupage #viraltiktok #viewsproblem #viewတေရှယ်ကျ🌚 #ဆောဆောစီးစီးတင်တာlikeတောင်ရပမလားမသိဘူး",
+      "coverUrl": null,
+      "author": "yoon88074",
+      "authorName": "☯☪ℴℴƙ¡ℯ☯",
+      "authorFollowers": null,
+      "views": 1395042,
+      "likes": 362365,
+      "comments": 1318,
+      "shares": 11910,
+      "durationSec": null,
+      "postedAt": "2026-12-04T09:07:30.000Z",
+      "hashtags": [
+        "foryoupage",
+        "viraltiktok",
+        "viewsproblem",
+        "viewတ",
+        "ဆ"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711028321722617109",
+      "url": "https://www.tiktok.com/@mo4bs/video/7711028321722617109",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIBWD2fmDMBY1iACK04AAzqligIAEI5wIMwS6I~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_0c7269a7&x-expires=1798110000&x-signature=8FhwDJ2fRwcrkfi7PDTP5s9Tkdw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mo4bs",
+      "authorName": "M~",
+      "authorFollowers": null,
+      "views": 285495,
+      "likes": 29877,
+      "comments": 26970,
+      "shares": 2651,
+      "durationSec": null,
+      "postedAt": "2026-11-22T16:08:12.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722432736245452062",
+      "url": "https://www.tiktok.com/@yasinald12/video/7722432736245452062",
+      "caption": "Best movie scene 🤝#Movie #akedits #foryou #movie #bestscene #foryoupage",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oAvyGiXIBRAriIpbtsE7AaAlpzAyEYyVmBvu1~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_df20b674&x-expires=1798110000&x-signature=tiA8XB5e2J3snRM2Xe5jaEN5LJ4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "yasinald12",
+      "authorName": "Yasinald1",
+      "authorFollowers": null,
+      "views": 1764,
+      "likes": 84,
+      "comments": 3,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-23T09:43:20.000Z",
+      "hashtags": [
+        "movie",
+        "akedits",
+        "foryou",
+        "bestscene",
+        "foryoupage"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715742130840341767",
+      "url": "https://www.tiktok.com/@hk_plv/video/7715742130840341767",
+      "caption": "What is Love💞‎🤔@TWICE #whatislove#twice#08#dance#fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4UCEniAAezBFI47AAARpPflEmBiT0irgEjIl9~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ee423411&x-expires=1798110000&x-signature=QThD0gKVFEtd1M1h%2Fs%2Bny5ShaY0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "hk_plv",
+      "authorName": "ひろと",
+      "authorFollowers": null,
+      "views": 557442,
+      "likes": 61676,
+      "comments": 144,
+      "shares": 1518,
+      "durationSec": null,
+      "postedAt": "2026-12-05T09:00:17.000Z",
+      "hashtags": [
+        "whatislove",
+        "twice",
+        "08",
+        "dance",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722090112506481972",
+      "url": "https://www.tiktok.com/@lolaweng891/video/7722090112506481972",
+      "caption": "A coisa mais aleatória que eu ouvi hj…  #fyp #react #viral #curiosidades",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQeuYlEIDQcKqq8uAhFHcqR2ZBfgrdBQETg3EK~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=79ededff&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798045200&x-signature=%2BC5Py3fNKvKzGoK7WKH1DVrbDEg%3D",
+      "author": "lolaweng891",
+      "authorName": "lolaweng",
+      "authorFollowers": null,
+      "views": 275636,
+      "likes": 35367,
+      "comments": 805,
+      "shares": 2683,
+      "durationSec": null,
+      "postedAt": "2026-12-22T11:33:41.000Z",
+      "hashtags": [
+        "fyp",
+        "react",
+        "viral",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722189362636705032",
+      "url": "https://www.tiktok.com/@astronomia.ltda/video/7722189362636705032",
+      "caption": "Super lua dia 23!! #lua #superlua #astronomia #curiosidades #universo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQPAIi6IBAAqimZRdZEmAaYuZyAyETAnWBpqc~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=ba0ed1d4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798045200&x-signature=0tN1Cn5cTiPbOGlqwk7n93kRzVo%3D",
+      "author": "astronomia.ltda",
+      "authorName": "Astronomialtda",
+      "authorFollowers": null,
+      "views": 305433,
+      "likes": 32254,
+      "comments": 996,
+      "shares": 18501,
+      "durationSec": null,
+      "postedAt": "2026-12-22T17:59:04.000Z",
+      "hashtags": [
+        "lua",
+        "superlua",
+        "astronomia",
+        "curiosidades",
+        "universo"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720346167468395777",
+      "url": "https://www.tiktok.com/@reflexo.final6/video/7720346167468395777",
+      "caption": "Ele varria a neve com o chifre para achar capim? É o que os cientistas suspeitam. Qual bicho da Era do Gelo você quer ver? #rinoceronte #eradogelo #animais #curiosidades #fryyy",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oseEkBLS4IGUT7AAvYAAeNIQWIQNrreDoA9FWE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=418a2a81&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798045200&x-signature=Ubj%2FrshwyuBAYktq1K8jPLIJAWM%3D",
+      "author": "reflexo.final6",
+      "authorName": "Reflexão Final",
+      "authorFollowers": null,
+      "views": 155166,
+      "likes": 23303,
+      "comments": 49,
+      "shares": 146,
+      "durationSec": null,
+      "postedAt": "2026-12-17T18:46:20.000Z",
+      "hashtags": [
+        "rinoceronte",
+        "eradogelo",
+        "animais",
+        "curiosidades",
+        "fryyy"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
