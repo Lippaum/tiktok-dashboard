@@ -1,0 +1,330 @@
+{
+  "collectedAt": "2026-12-23T18:53:10.272Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 12,
+  "estimatedUsd": 0.003,
+  "keywords": [
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos",
+    "creepypasta",
+    "historiareal"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 9
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos",
+          "creepypasta",
+          "historiareal"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 3
+    }
+  },
+  "items": [
+    {
+      "id": "7715436068606053633",
+      "url": "https://www.tiktok.com/@fernandaferreira1033/video/7715436068606053633",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEAuBEErcE0ARRvIwtSfBFvEMDKTarIeEdDSug~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_05b98448&x-expires=1798135200&x-signature=QJkGslXLqZ0NkvSFMW3AbKOt7xM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "fernandaferreira1033",
+      "authorName": "Fernanda Ferreira MM",
+      "authorFollowers": null,
+      "views": 669472,
+      "likes": 8245,
+      "comments": 1811,
+      "shares": 1222,
+      "durationSec": null,
+      "postedAt": "2026-12-04T13:12:30.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718400550303288577",
+      "url": "https://www.tiktok.com/@nangnang46819/video/7718400550303288577",
+      "caption": "",
+      "coverUrl": null,
+      "author": "nangnang46819",
+      "authorName": "Hnin Wutyi👗✂👚💃",
+      "authorFollowers": null,
+      "views": 325754,
+      "likes": 26667,
+      "comments": 594,
+      "shares": 256,
+      "durationSec": null,
+      "postedAt": "2026-12-12T12:56:19.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715029754662948117",
+      "url": "https://www.tiktok.com/@cris.9i/video/7715029754662948117",
+      "caption": "Thailand - Phuket ❤️ #fyp #Thailand #120fps #4k #Quality #topaz #4u #foryou #phuket",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owcSXAOB1BS5J2YiiAAKbAEMBA0Rfi3wXKIUAm~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_e24ddc8e&x-expires=1798135200&x-signature=7ikdHPLqWnWM7wPZLNY9gjQfpxs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "cris.9i",
+      "authorName": "MAJED | ماجد",
+      "authorFollowers": null,
+      "views": 558620,
+      "likes": 58946,
+      "comments": 221,
+      "shares": 5236,
+      "durationSec": null,
+      "postedAt": "2026-12-03T16:00:00.000Z",
+      "hashtags": [
+        "fyp",
+        "thailand",
+        "120fps",
+        "4k",
+        "quality",
+        "topaz",
+        "4u",
+        "foryou",
+        "phuket"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717488477130067221",
+      "url": "https://www.tiktok.com/@info_marcy_/video/7717488477130067221",
+      "caption": "#マルシィ #凪",
+      "coverUrl": null,
+      "author": "info_marcy_",
+      "authorName": "マルシィ",
+      "authorFollowers": null,
+      "views": 7,
+      "likes": 7,
+      "comments": 7,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-10T01:57:00.000Z",
+      "hashtags": [
+        "マルシィ",
+        "凪"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721910858707668230",
+      "url": "https://www.tiktok.com/@edna.sousa017/video/7721910858707668230",
+      "caption": "#foryou #viral #romantic",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogADDhwmeGWg8CrwhyM3Qg3toUejQmXAT3fIw6~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_a35f4d0d&x-expires=1798135200&x-signature=fnWqgt3KO0wU%2FW4qbZR8MEspu8I%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "edna.sousa017",
+      "authorName": "Edna Sousa ✌️💕",
+      "authorFollowers": null,
+      "views": 264161,
+      "likes": 2650,
+      "comments": 151,
+      "shares": 597,
+      "durationSec": null,
+      "postedAt": "2026-12-21T23:58:06.000Z",
+      "hashtags": [
+        "foryou",
+        "viral",
+        "romantic"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722540416377113869",
+      "url": "https://www.tiktok.com/@usa..124/video/7722540416377113869",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oMmvzAfLkVQB2ej5IcABIQFEiL3VrWXaDiHfCR~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_17070a1d&x-expires=1798135200&x-signature=s1BJu76JyhTzNrpnT3p0D%2FpAaN0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "usa..124",
+      "authorName": "usa. 🥵124",
+      "authorFollowers": null,
+      "views": 5102,
+      "likes": 320,
+      "comments": 4,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-23T16:41:08.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712594308825664776",
+      "url": "https://www.tiktok.com/@deusmeouviu91/video/7712594308825664776",
+      "caption": "🤍🎚️ #jesusjeus #filhodedeus #deus",
+      "coverUrl": null,
+      "author": "deusmeouviu91",
+      "authorName": "deusmeouviu",
+      "authorFollowers": null,
+      "views": 185516,
+      "likes": 17414,
+      "comments": 3340,
+      "shares": 763,
+      "durationSec": null,
+      "postedAt": "2026-11-26T21:25:21.000Z",
+      "hashtags": [
+        "jesusjeus",
+        "filhodedeus",
+        "deus"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7716475815407439112",
+      "url": "https://www.tiktok.com/@noamusic_official/video/7716475815407439112",
+      "caption": "Don’t label what we feel #NOA #LastKiss #CLEAN_NOISE #afrobeat",
+      "coverUrl": null,
+      "author": "noamusic_official",
+      "authorName": "NOA",
+      "authorFollowers": null,
+      "views": 6,
+      "likes": 7,
+      "comments": 7,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-07T08:27:25.000Z",
+      "hashtags": [
+        "noa",
+        "lastkiss",
+        "clean_noise",
+        "afrobeat"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7702614992390016257",
+      "url": "https://www.tiktok.com/@lucienegl16contareserva/video/7702614992390016257",
+      "caption": "#anosatrás",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/og4Cyk8APlVMif7UA2ej5984IeDWlLQVAQMQ5L~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_ac0e242c&x-expires=1798135200&x-signature=3Zh6HoFeD1MsIMaxhul453NpFaw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lucienegl16contareserva",
+      "authorName": "lucienegl16contareserva",
+      "authorFollowers": null,
+      "views": 157416,
+      "likes": 6943,
+      "comments": 75,
+      "shares": 6984,
+      "durationSec": null,
+      "postedAt": "2026-10-31T00:00:14.000Z",
+      "hashtags": [
+        "anosatrás"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721946835413110034",
+      "url": "https://www.tiktok.com/@luis.mystery/video/7721946835413110034",
+      "caption": "Este caso es uno de esos que te hace creer que la policía es incompetente cuando se enfrentan a cosas que no entienden. Siéntate y exploremos este caso. Parte 2 Mañana! Original idea in English by @Oddities on Elm Street , I hope you like it 🫶🏼   #unsolved #joshuamaddux #creepy #historiasdeterror #disturbing",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAKAyCEdcXDARhgw3YABFJpBfjcAArIE3eECGM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=0180aac3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798070400&x-signature=f0Ij0sFVSozbEz2%2BnAVhdJECfzc%3D",
+      "author": "luis.mystery",
+      "authorName": "Luis Misterio",
+      "authorFollowers": null,
+      "views": 10230387,
+      "likes": 1328993,
+      "comments": 4827,
+      "shares": 46490,
+      "durationSec": null,
+      "postedAt": "2026-12-22T02:17:41.000Z",
+      "hashtags": [
+        "unsolved",
+        "joshuamaddux",
+        "creepy",
+        "historiasdeterror",
+        "disturbing"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722180008944356626",
+      "url": "https://www.tiktok.com/@luis.mystery/video/7722180008944356626",
+      "caption": "Parte 2 del caso de Joshua Maddux | Perdón por la demora, no creí que me fueran a pedir tanto una segunda parte 😳 Animated clip by @Redacted Agent  #unsolved #joshuamaddux #creepy #historiasdeterror #disturbing",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogC2fABl0sAAdiIN1qEqjAKCwEwqBNUIAA2ViI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=85d5f658&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798070400&x-signature=JN%2F56DhajHfaqKUXpPGgsALFmPs%3D",
+      "author": "luis.mystery",
+      "authorName": "Luis Misterio",
+      "authorFollowers": null,
+      "views": 3198627,
+      "likes": 350055,
+      "comments": 1249,
+      "shares": 7485,
+      "durationSec": null,
+      "postedAt": "2026-12-22T17:22:32.000Z",
+      "hashtags": [
+        "unsolved",
+        "joshuamaddux",
+        "creepy",
+        "historiasdeterror",
+        "disturbing"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721872971891084583",
+      "url": "https://www.tiktok.com/@ahorita_tecuento/video/7721872971891084583",
+      "caption": "Don Hilario descubrió el oscuro secreto de Azabache, pero romper una maldición de 300 años podría costarle lo que más ama. 🐴💔 ¿Podrá salvarlo? . #HistoriasConMisterio #Reflexión #HistoriasEmotivas #mexico",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oE2rAaqUAAA4ARmaQEFfKmmDAfbwToZEDECApI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=5906d643&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798070400&x-signature=47W2nm8rLrDzpK8f0DLijx9J6Qw%3D",
+      "author": "ahorita_tecuento",
+      "authorName": "Ahorita te Cuento 🍿",
+      "authorFollowers": null,
+      "views": 384033,
+      "likes": 59818,
+      "comments": 217,
+      "shares": 566,
+      "durationSec": null,
+      "postedAt": "2026-12-21T21:31:01.000Z",
+      "hashtags": [
+        "historiasconmisterio",
+        "reflexión",
+        "historiasemotivas",
+        "mexico"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
