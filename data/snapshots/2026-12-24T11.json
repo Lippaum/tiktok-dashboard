@@ -1,0 +1,264 @@
+{
+  "collectedAt": "2026-12-24T11:18:22.562Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7722327162459589895",
+      "url": "https://www.tiktok.com/@mwe.818/video/7722327162459589895",
+      "caption": "habibti👩🏼 နည်းနည်းလေး‌တော့လွဲနေပြီ#CapCut",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo6eEAeRoVIBINjQIZATIyLILD7fJWr7GnDmCm~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_b1f1caff&x-expires=1798196400&x-signature=j3rIuLtCGk0ol7%2FGdf0%2BG9VceFE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mwe.818",
+      "authorName": "MN💤",
+      "authorFollowers": null,
+      "views": 785065,
+      "likes": 60681,
+      "comments": 439,
+      "shares": 2217,
+      "durationSec": null,
+      "postedAt": "2026-12-23T02:53:33.000Z",
+      "hashtags": [
+        "capcut"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719896357175070004",
+      "url": "https://www.tiktok.com/@historias.que.aco2/video/7719896357175070004",
+      "caption": "Ele mandou o homem de camiseta suja esperar na calçada. Uma hora depois, ligou pro cirurgião da mãe dele, e o telefone tocou no banco. #novela #historiasemocionantes #reflexao #hospital #humildade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYlSleAXAIALrAxWAfAtIkEieSEAbED4vGorRL~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_98a4b089&x-expires=1798196400&x-signature=B9vhlPT9CTkfTNsuWrJKfODhXoU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "historias.que.aco2",
+      "authorName": "Historias que Acolhem",
+      "authorFollowers": null,
+      "views": 6668136,
+      "likes": 628084,
+      "comments": 26747,
+      "shares": 61583,
+      "durationSec": null,
+      "postedAt": "2026-12-16T13:40:45.000Z",
+      "hashtags": [
+        "novela",
+        "historiasemocionantes",
+        "reflexao",
+        "hospital",
+        "humildade"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712594308825664776",
+      "url": "https://www.tiktok.com/@deusmeouviu91/video/7712594308825664776",
+      "caption": "🤍🎚️ #jesusjeus #filhodedeus #deus",
+      "coverUrl": null,
+      "author": "deusmeouviu91",
+      "authorName": "deusmeouviu",
+      "authorFollowers": null,
+      "views": 206786,
+      "likes": 19559,
+      "comments": 3394,
+      "shares": 832,
+      "durationSec": null,
+      "postedAt": "2026-11-26T21:25:21.000Z",
+      "hashtags": [
+        "jesusjeus",
+        "filhodedeus",
+        "deus"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7707122522076073223",
+      "url": "https://www.tiktok.com/@srlegacyshoes/video/7707122522076073223",
+      "caption": "🌴 Conhecendo Florianópolis – Santa Catarina Seja bem-vinda a Florianópolis! Conhecida carinhosamente como Ilha da Magia, a capital catarinense encanta visitantes com suas praias paradisíacas, paisagens naturais, arquitetura histórica e excelente estrutura urbana. Vamos começar nosso passeio! 1. Ponte Hercílio Luz Nosso primeiro cartão-postal! Uma das pontes mais famosas do Brasil, perfeita para fotografias e para apreciar a paisagem da cidade. 2. Avenida Beira-Mar Norte Uma das regiões mais bonitas e valorizadas da cidade. Possui prédios modernos, restaurantes, ciclovia, calçadão e uma vista maravilhosa da baía. 3. Praia de Jurerê Internacional Conhecida pela sofisticação, casas luxuosas, restaurantes, beach clubs e águas tranquilas. Um dos destinos mais famosos da ilha. 4. Praia da Joaquina Famosa pelas dunas, pelo surfe e pela beleza natural. Um lugar perfeito para aproveitar o mar e conhecer um lado mais aventureiro de Florianópolis. #tiktokshope #rumoa2k  #passeios #florianopolis",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQQJ1VrIgCmnmAjdwmQAfLIDNMGOe6Emze4Dy4~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_f95f931c&x-expires=1798196400&x-signature=0JqLKd088XE9D0x32ZeqJqpDVcE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "srlegacyshoes",
+      "authorName": "Srlegacyshoes",
+      "authorFollowers": null,
+      "views": 16156,
+      "likes": 1368,
+      "comments": 1447,
+      "shares": 204,
+      "durationSec": null,
+      "postedAt": "2026-11-12T03:31:47.000Z",
+      "hashtags": [
+        "tiktokshope",
+        "rumoa2k",
+        "passeios",
+        "florianopolis"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720669020256554254",
+      "url": "https://www.tiktok.com/@ishowspeed/video/7720669020256554254",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oYcC4sUiavuEXBDqrJT6QAIVlyyCEgVWBUipT~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_d9c84f0c&x-expires=1798196400&x-signature=J6oz4PTB%2Bo1UTt55%2Fy7C%2FpXwf54%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "ishowspeed",
+      "authorName": "IShowSpeed",
+      "authorFollowers": null,
+      "views": 96796493,
+      "likes": 13637371,
+      "comments": 156886,
+      "shares": 1376833,
+      "durationSec": null,
+      "postedAt": "2026-12-18T15:39:23.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722599161702436148",
+      "url": "https://www.tiktok.com/@luis.mystery/video/7722599161702436148",
+      "caption": "Este es el tipo de casos que te hace entender que la realidad a veces supera la ficción | Hoy hablaremos del caso de Hedviga Golik #unsolved #hedvigagolik #creepy #historiasdeterror #disturbing",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osEgbDXYAK8ECkcrReCCBAKSjEQpIAFYABALfD~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=2abbd01b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798131600&x-signature=x8MYFTvuTwWXll3gZ2fZsmpQoHI%3D",
+      "author": "luis.mystery",
+      "authorName": "Luis Misterio",
+      "authorFollowers": null,
+      "views": 3126673,
+      "likes": 542324,
+      "comments": 2192,
+      "shares": 23641,
+      "durationSec": null,
+      "postedAt": "2026-12-23T20:29:14.000Z",
+      "hashtags": [
+        "unsolved",
+        "hedvigagolik",
+        "creepy",
+        "historiasdeterror",
+        "disturbing"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722532460436671752",
+      "url": "https://www.tiktok.com/@dantemoranparanormal/video/7722532460436671752",
+      "caption": "Paranormal #dantemoran #paranormal #historiasdeterror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4EAoIY8YtByvxtV7gD8BIan8troUAVinWiyP~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=31307d6d&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798131600&x-signature=96XESQeklSKvyu4f%2Bvi2FlxgeiI%3D",
+      "author": "dantemoranparanormal",
+      "authorName": "Dante Morán",
+      "authorFollowers": null,
+      "views": 1892040,
+      "likes": 190649,
+      "comments": 717,
+      "shares": 8802,
+      "durationSec": null,
+      "postedAt": "2026-12-23T16:10:20.000Z",
+      "hashtags": [
+        "dantemoran",
+        "paranormal",
+        "historiasdeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722493431943105831",
+      "url": "https://www.tiktok.com/@miradanocturna2/video/7722493431943105831",
+      "caption": "El abuelo cuidaba más al marrano que a sus nietos. Hasta que una noche le dio de comer lo que Nacho más quería. #historiadeterror #miedo #parati #creepy #sanmartin",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oUrtQKDAAIrAFAf5DmfCRJ1Vn9AXz8E1AEDA2E~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=1cc10511&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798131600&x-signature=eDqFK7h7U1ARlyMFCAvdkDvW69E%3D",
+      "author": "miradanocturna2",
+      "authorName": "Mirada Nocturna",
+      "authorFollowers": null,
+      "views": 1520067,
+      "likes": 175339,
+      "comments": 411,
+      "shares": 3900,
+      "durationSec": null,
+      "postedAt": "2026-12-23T13:38:47.000Z",
+      "hashtags": [
+        "historiadeterror",
+        "miedo",
+        "parati",
+        "creepy",
+        "sanmartin"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722303670842297620",
+      "url": "https://www.tiktok.com/@omundodejoseph1/video/7722303670842297620",
+      "caption": "Publicação 7 | El silbon vs... #series #terror #elsilbon #historiasdeterror #luta",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/osixvINysENEBkYNinAta2lZXmUIzIBArBi4k~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=f68a0558&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798131600&x-signature=ltPhWKrzdVdDnh36xQ8IK48%2FM8U%3D",
+      "author": "omundodejoseph1",
+      "authorName": "Roleta do Medo",
+      "authorFollowers": null,
+      "views": 671809,
+      "likes": 129689,
+      "comments": 2417,
+      "shares": 10913,
+      "durationSec": null,
+      "postedAt": "2026-12-23T01:22:23.000Z",
+      "hashtags": [
+        "series",
+        "terror",
+        "elsilbon",
+        "historiasdeterror",
+        "luta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
