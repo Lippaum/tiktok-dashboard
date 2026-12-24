@@ -1,0 +1,502 @@
+{
+  "collectedAt": "2026-12-24T00:06:28.044Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 19,
+  "estimatedUsd": 0.0048,
+  "keywords": [
+    "terror",
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos",
+    "creepypasta"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 15
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "terror",
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos",
+          "creepypasta"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7722164174717062408",
+      "url": "https://www.tiktok.com/@renatatourviagens/video/7722164174717062408",
+      "caption": "Quer viajar muito em 2027?!  Siga esse conselho infalível que já me acompanha há mais de 30 anos!!  ✈️✈️✈️✈️🌎✨🙌🏾 E claro qdo benção chegar feche sua viagem internacional com a gente!!  Peça uma cotação no WhatsApp 11987003936 #renatatourviagens #viageminternacional #atoprofetico #viageminternacional #vistoaprovado",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEB4ZrqBuSNEEbFRhwQJm6AU1ogfMQyqfoKQ6D~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_d2fbd083&x-expires=1798146000&x-signature=mO3CPFeeNf%2BHOIEOFIu7SNOW%2F78%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "renatatourviagens",
+      "authorName": "RenataTour Viagens",
+      "authorFollowers": null,
+      "views": 341751,
+      "likes": 87925,
+      "comments": 2391,
+      "shares": 12947,
+      "durationSec": null,
+      "postedAt": "2026-12-22T16:21:11.000Z",
+      "hashtags": [
+        "renatatourviagens",
+        "viageminternacional",
+        "atoprofetico",
+        "vistoaprovado"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722486569789115649",
+      "url": "https://www.tiktok.com/@cortessamuelveiculos/video/7722486569789115649",
+      "caption": "Parte 2 pegadinha Apple Pay deu ruim #CapCut #fy #corte #pegadinha",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUAiKT6BirQ0a2gEkTvFKHBAwYEIvyRysaGKM~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_60cd4267&x-expires=1798146000&x-signature=Fve%2FPhJ%2Bzk5u7Yl4PEmdR60eTKg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "cortessamuelveiculos",
+      "authorName": "Cortes Samuel Veículos",
+      "authorFollowers": null,
+      "views": 1100254,
+      "likes": 69807,
+      "comments": 1687,
+      "shares": 2219,
+      "durationSec": null,
+      "postedAt": "2026-12-23T13:12:05.000Z",
+      "hashtags": [
+        "capcut",
+        "fy",
+        "corte",
+        "pegadinha"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720346304978701569",
+      "url": "https://www.tiktok.com/@kamilydepadilha/video/7720346304978701569",
+      "caption": "#LaMagaDellEnergia #foryou #oraculo #viral #candomblé",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0YAzkXZApsIFe4WjrMCDodrDIQfQILIX5ASeG~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_c950e6ac&x-expires=1798146000&x-signature=%2BodgsNY%2Bqcr1zdqw0JgGqX3rIec%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "kamilydepadilha",
+      "authorName": "Kamily de Padilha",
+      "authorFollowers": null,
+      "views": 756027,
+      "likes": 12838,
+      "comments": 248,
+      "shares": 41140,
+      "durationSec": null,
+      "postedAt": "2026-12-17T18:46:50.000Z",
+      "hashtags": [
+        "lamagadellenergia",
+        "foryou",
+        "oraculo",
+        "viral",
+        "candomblé"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722458001948413190",
+      "url": "https://www.tiktok.com/@vituhgg/video/7722458001948413190",
+      "caption": "NÃO ME ATRAPALHA! #live #foryou",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUgKxliAAA5q3rOpBudOr3wEBfAGiAAlUBA1dI~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_f9dbcbc8&x-expires=1798146000&x-signature=DB8QxdtlxeR5wly068cjZqGXlEo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "vituhgg",
+      "authorName": "Vituh",
+      "authorFollowers": null,
+      "views": 327522,
+      "likes": 3281,
+      "comments": 58,
+      "shares": 53,
+      "durationSec": null,
+      "postedAt": "2026-12-23T12:30:00.000Z",
+      "hashtags": [
+        "live",
+        "foryou"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722120799724997908",
+      "url": "https://www.tiktok.com/@leozin077.yt/video/7722120799724997908",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogZfAGzGrZB0PbtUBkFEgpDOEKAR2TSQQzfKpn~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_987fcc60&x-expires=1798146000&x-signature=ChWJ4f9JbpFgMXLcjJVGb9nsD1I%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "leozin077.yt",
+      "authorName": "Leonardo de Almeida Lemos",
+      "authorFollowers": null,
+      "views": 642124,
+      "likes": 93767,
+      "comments": 5201,
+      "shares": 5773,
+      "durationSec": null,
+      "postedAt": "2026-12-22T13:32:45.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722256264138411285",
+      "url": "https://www.tiktok.com/@kkgjvfkfjdjsk/video/7722256264138411285",
+      "caption": "Todo mundo se afasta 💔#antonelabraga #sosocareca #alface #lizmacedo #juliapimentel",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUivcdICIAAfzIcqC1JwFvE1qAiry9lBXkBvl5~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_6428c924&x-expires=1798146000&x-signature=z3kE9G1qHNA%2BhLB6ueDHlOCD3qY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "kkgjvfkfjdjsk",
+      "authorName": "Paula vado",
+      "authorFollowers": null,
+      "views": 262698,
+      "likes": 64457,
+      "comments": 344,
+      "shares": 6035,
+      "durationSec": null,
+      "postedAt": "2026-12-22T22:18:32.000Z",
+      "hashtags": [
+        "antonelabraga",
+        "sosocareca",
+        "alface",
+        "lizmacedo",
+        "juliapimentel"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722134104367566100",
+      "url": "https://www.tiktok.com/@pdinmuller/video/7722134104367566100",
+      "caption": "#fy #vaiprofycaramba #teen",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8Iq9peIfeGQEQFQuFLsAiIGAsw4xGLCehqRgB~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_4529b0c5&x-expires=1798146000&x-signature=JPfvP35oli74fj0vRxp0bgCBYds%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "pdinmuller",
+      "authorName": "Müller 🏄‍♂️",
+      "authorFollowers": null,
+      "views": 671181,
+      "likes": 192854,
+      "comments": 676,
+      "shares": 2009,
+      "durationSec": null,
+      "postedAt": "2026-12-22T14:24:24.000Z",
+      "hashtags": [
+        "fy",
+        "vaiprofycaramba",
+        "teen"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721885399110487314",
+      "url": "https://www.tiktok.com/@lacopartido/video/7721885399110487314",
+      "caption": "parte 1 #frutasfalantes #noveladasfrutas #novelinha #novela #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMfRQEXBysceh6dT3GBWQ4gSgEF9BrAaKHDc0E~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_685017b8&x-expires=1798146000&x-signature=kYZeLOECUmTKEoZBD8lCJE5T%2B0g%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "lacopartido",
+      "authorName": "lacopartido",
+      "authorFollowers": null,
+      "views": 381569,
+      "likes": 28552,
+      "comments": 83,
+      "shares": 311,
+      "durationSec": null,
+      "postedAt": "2026-12-21T22:19:18.000Z",
+      "hashtags": [
+        "frutasfalantes",
+        "noveladasfrutas",
+        "novelinha",
+        "novela",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719273196817566996",
+      "url": "https://www.tiktok.com/@receitassdevo/video/7719273196817566996",
+      "caption": "#ad Se tem duas receitas que não podem faltar na sua ceia de Natal, são essas🎄 O melhor de tudo é que com as Farofas Caseiríssima da @Yoki Brasil você e a vovó, não precisam mais passar horas na cozinha preparando tudo do zero! Elas são crocantes com aquele gostinho caseiro, sabe?! Dá até pra falar: fui eu que fiz 🤭 Receita 1: - 1,5kg de costelinha suína  - 6 dentes de alho triturado - Temperos a gosto (páprica defumada, molho tártaro, lemon pepper) - Molho (1 caixinha de creme de leite, 1 copo de requeijão, 100g de queijo mussarela, 100g de cheddar, pimenta-do-reino) Receita 2: Escolhi o lançamento,  Farofa Caseiríssima Sabor Bacon com Toque de Maçã ✨ Pra ceia esse ano qual dos 4 sabores você vai escolher e falar fui eu que fiz?😅Conta pra vovó👇🏾 #Receita #Farofa #YokiNatal #YokiEuQueFiz #Natal",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMA4TEmvI1i0AOA4BlBgZeiCAh1kwA4EZKXAIC~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_7788f1ab&x-expires=1798146000&x-signature=ctbeWP%2FiisH85Li73OzoFHi1LdU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "receitassdevo",
+      "authorName": "receitassdevo",
+      "authorFollowers": null,
+      "views": 1660179,
+      "likes": 4925,
+      "comments": 25,
+      "shares": 617,
+      "durationSec": null,
+      "postedAt": "2026-12-14T21:22:36.000Z",
+      "hashtags": [
+        "ad",
+        "receita",
+        "farofa",
+        "yokinatal",
+        "yokieuquefiz",
+        "natal"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722093145487478017",
+      "url": "https://www.tiktok.com/@lizx.macedo/video/7722093145487478017",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/35ce48ad4a4f4490bdf8ed22a96bcf7a~tplv-photomode-image-cover:640:0:q70.webp?dr=17580&refresh_token=v3_49fc172d&x-expires=1799355600&x-signature=mb8UdfmRmB4T0m5930Dapn9YSJo%3D&t=5897f7ec&ps=d5b8ac02&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&biz_tag=tt_photomode&sc=cover",
+      "author": "lizx.macedo",
+      "authorName": "lizx.macedo",
+      "authorFollowers": null,
+      "views": 853789,
+      "likes": 264006,
+      "comments": 544,
+      "shares": 2039,
+      "durationSec": null,
+      "postedAt": "2026-12-22T11:45:27.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722195560974912769",
+      "url": "https://www.tiktok.com/@sobre..neiff/video/7722195560974912769",
+      "caption": "#andersonneiff #sobreneiff #bregaarrocha81",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4iFUIDyQajSgfe9gf2KqQXtWB0wnDSuVFEAAD~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_87458b1a&x-expires=1798146000&x-signature=bIRkZW4pwH1BNPlc7JKIDAamZkQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&biz_tag=tt_video&s=FEED",
+      "author": "sobre..neiff",
+      "authorName": "sobreneiff",
+      "authorFollowers": null,
+      "views": 338129,
+      "likes": 57772,
+      "comments": 544,
+      "shares": 3405,
+      "durationSec": null,
+      "postedAt": "2026-12-22T18:23:13.000Z",
+      "hashtags": [
+        "andersonneiff",
+        "sobreneiff",
+        "bregaarrocha81"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722197781670137121",
+      "url": "https://www.tiktok.com/@_.eduda._/video/7722197781670137121",
+      "caption": "Coitadinha da minha Lola  #foryour #animais #coelho",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/osoGTIWIqfyGnDSwgNMgYeIcLIAjwCVpYq0f3I~tplv-tiktokx-origin.webp?dr=1370&refresh_token=v3_791cd649&x-expires=1798146000&x-signature=MPoAJ4HJxeWQuo4gFc7pTK%2F54rE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&sc=cover&item=7722197781670137121&biz_tag=tt_video&s=FEED",
+      "author": "_.eduda._",
+      "authorName": "Eduda",
+      "authorFollowers": null,
+      "views": 538449,
+      "likes": 85601,
+      "comments": 149,
+      "shares": 8422,
+      "durationSec": null,
+      "postedAt": "2026-12-22T18:31:31.000Z",
+      "hashtags": [
+        "foryour",
+        "animais",
+        "coelho"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718864915078925582",
+      "url": "https://www.tiktok.com/@mayrazlhy03/video/7718864915078925582",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-85c255-tx/o40mH9WIdrQuP9bWJKDQD1hLGeYeChgkHGeCAI~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_9a5f22cc&x-expires=1798156800&x-signature=P6h9cc2KO2bZO8W%2BDbX2IBAQoAw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mayrazlhy03",
+      "authorName": "mayrazlhy03",
+      "authorFollowers": null,
+      "views": 79183,
+      "likes": 1713,
+      "comments": 23,
+      "shares": 27,
+      "durationSec": null,
+      "postedAt": "2026-12-13T18:58:26.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7711422549766278418",
+      "url": "https://www.tiktok.com/@cammaro_amarelo/video/7711422549766278418",
+      "caption": "Spain 🇪🇸 #eurotrip #spain #dreamcometrue",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYBIDC1oFgAOmVfe5e6zR8YrwAQqKCMQWgOjDW~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_13a554e7&x-expires=1798156800&x-signature=B80ylNh11ohtfjUVBR1TwP3KN4Y%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "cammaro_amarelo",
+      "authorName": "Gabicammarosano💛🚘",
+      "authorFollowers": null,
+      "views": 6226,
+      "likes": 900,
+      "comments": 2,
+      "shares": 6,
+      "durationSec": null,
+      "postedAt": "2026-11-23T17:38:04.000Z",
+      "hashtags": [
+        "eurotrip",
+        "spain",
+        "dreamcometrue"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7710044829845130517",
+      "url": "https://www.tiktok.com/@.musicbr._/video/7710044829845130517",
+      "caption": "Oh galega ❤️‍🔥  RESENHA DOS AMIGOS 🫂 #musica#fyp#viral#resenha",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oElLEJPfAQ0jAQsPVrQPOjFAIdDf45flCyAEDg~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_2a06a45b&x-expires=1798156800&x-signature=7hVVknDemrzJlPXuzErMXWj%2BUt0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": ".musicbr._",
+      "authorName": "MUSIC BR",
+      "authorFollowers": null,
+      "views": 2849601,
+      "likes": 478487,
+      "comments": 1633,
+      "shares": 15461,
+      "durationSec": null,
+      "postedAt": "2026-11-20T00:31:48.000Z",
+      "hashtags": [
+        "musica",
+        "fyp",
+        "viral",
+        "resenha"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722100092970274087",
+      "url": "https://www.tiktok.com/@dead_serious1/video/7722100092970274087",
+      "caption": "la mèche maudite  #histoiredefruit #ia #aistory #fruitanimation #histoire",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oAfREEi02f57AAGqOCCmI0haQAFLDrAmKADmAE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=d488f558&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798092000&x-signature=o8nmIFEEkjdgWct3uzR%2BBNemWwU%3D",
+      "author": "dead_serious1",
+      "authorName": "deadserious",
+      "authorFollowers": null,
+      "views": 1522377,
+      "likes": 147046,
+      "comments": 638,
+      "shares": 1144,
+      "durationSec": null,
+      "postedAt": "2026-12-22T12:12:30.000Z",
+      "hashtags": [
+        "histoiredefruit",
+        "ia",
+        "aistory",
+        "fruitanimation",
+        "histoire"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721444595548146945",
+      "url": "https://www.tiktok.com/@tramasquegrudam/video/7721444595548146945",
+      "caption": "Nessa cidade, toda família tem uma palavra secreta. #nessacidade #terror #historia #animação #suspense",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8lKgAAorBBe2BqQC9FEgUDAEKAR3HAQIofAUB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=564d8b36&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798092000&x-signature=YIo3zMJQM6V2VlUlw50D7A4%2BfT4%3D",
+      "author": "tramasquegrudam",
+      "authorName": "Tramas que Grudam",
+      "authorFollowers": null,
+      "views": 556051,
+      "likes": 90810,
+      "comments": 282,
+      "shares": 1272,
+      "durationSec": null,
+      "postedAt": "2026-12-23T12:00:00.000Z",
+      "hashtags": [
+        "nessacidade",
+        "terror",
+        "historia",
+        "animação",
+        "suspense"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721763697286286610",
+      "url": "https://www.tiktok.com/@cabecaroblox/video/7721763697286286610",
+      "caption": "Ele era humano... até aquela noite. 🎶 #silbon #lenda #terror #folclore #historiadeterror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUeEuCLUYQG6BoAAzIAAeNINWkgLrfADoAYm2E~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=313aceff&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798092000&x-signature=49BfiZ4Art%2BCz3QLpGWoEz%2Fxe94%3D",
+      "author": "cabecaroblox",
+      "authorName": "CABEÇA",
+      "authorFollowers": null,
+      "views": 168508,
+      "likes": 17559,
+      "comments": 283,
+      "shares": 933,
+      "durationSec": null,
+      "postedAt": "2026-12-21T14:28:09.000Z",
+      "hashtags": [
+        "silbon",
+        "lenda",
+        "terror",
+        "folclore",
+        "historiadeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720455250708155655",
+      "url": "https://www.tiktok.com/@peido.crocante.e/video/7720455250708155655",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osffZGEIBkLSDZneIAWkEoWUk0j9SAyzIIVCBs~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=36e576d3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798092000&x-signature=e0ceUWQFg6nQr9VTa1sWvkRLQlI%3D",
+      "author": "peido.crocante.e",
+      "authorName": "bits🤑🤗",
+      "authorFollowers": null,
+      "views": 10177,
+      "likes": 227,
+      "comments": 47,
+      "shares": 151,
+      "durationSec": null,
+      "postedAt": "2026-12-18T01:50:01.000Z",
+      "hashtags": [],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
