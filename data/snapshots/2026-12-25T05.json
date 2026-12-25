@@ -1,0 +1,259 @@
+{
+  "collectedAt": "2026-12-25T05:47:53.305Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "curiosidades",
+    "fatoscuriosos",
+    "creepypasta",
+    "historiareal",
+    "conversasfakes"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "curiosidades",
+          "fatoscuriosos",
+          "creepypasta",
+          "historiareal",
+          "conversasfakes"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7722327162459589895",
+      "url": "https://www.tiktok.com/@mwe.818/video/7722327162459589895",
+      "caption": "habibti👩🏼 နည်းနည်းလေး‌တော့လွဲနေပြီ#CapCut",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo6eEAeRoVIBINjQIZATIyLILD7fJWr7GnDmCm~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_b1f1caff&x-expires=1798196400&x-signature=j3rIuLtCGk0ol7%2FGdf0%2BG9VceFE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mwe.818",
+      "authorName": "MN💤",
+      "authorFollowers": null,
+      "views": 785065,
+      "likes": 60681,
+      "comments": 439,
+      "shares": 2217,
+      "durationSec": null,
+      "postedAt": "2026-12-23T02:53:33.000Z",
+      "hashtags": [
+        "capcut"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719896357175070004",
+      "url": "https://www.tiktok.com/@historias.que.aco2/video/7719896357175070004",
+      "caption": "Ele mandou o homem de camiseta suja esperar na calçada. Uma hora depois, ligou pro cirurgião da mãe dele, e o telefone tocou no banco. #novela #historiasemocionantes #reflexao #hospital #humildade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYlSleAXAIALrAxWAfAtIkEieSEAbED4vGorRL~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_98a4b089&x-expires=1798196400&x-signature=B9vhlPT9CTkfTNsuWrJKfODhXoU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "historias.que.aco2",
+      "authorName": "Historias que Acolhem",
+      "authorFollowers": null,
+      "views": 6668136,
+      "likes": 628084,
+      "comments": 26747,
+      "shares": 61583,
+      "durationSec": null,
+      "postedAt": "2026-12-16T13:40:45.000Z",
+      "hashtags": [
+        "novela",
+        "historiasemocionantes",
+        "reflexao",
+        "hospital",
+        "humildade"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712594308825664776",
+      "url": "https://www.tiktok.com/@deusmeouviu91/video/7712594308825664776",
+      "caption": "🤍🎚️ #jesusjeus #filhodedeus #deus",
+      "coverUrl": null,
+      "author": "deusmeouviu91",
+      "authorName": "deusmeouviu",
+      "authorFollowers": null,
+      "views": 206786,
+      "likes": 19559,
+      "comments": 3394,
+      "shares": 832,
+      "durationSec": null,
+      "postedAt": "2026-11-26T21:25:21.000Z",
+      "hashtags": [
+        "jesusjeus",
+        "filhodedeus",
+        "deus"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7707122522076073223",
+      "url": "https://www.tiktok.com/@srlegacyshoes/video/7707122522076073223",
+      "caption": "🌴 Conhecendo Florianópolis – Santa Catarina Seja bem-vinda a Florianópolis! Conhecida carinhosamente como Ilha da Magia, a capital catarinense encanta visitantes com suas praias paradisíacas, paisagens naturais, arquitetura histórica e excelente estrutura urbana. Vamos começar nosso passeio! 1. Ponte Hercílio Luz Nosso primeiro cartão-postal! Uma das pontes mais famosas do Brasil, perfeita para fotografias e para apreciar a paisagem da cidade. 2. Avenida Beira-Mar Norte Uma das regiões mais bonitas e valorizadas da cidade. Possui prédios modernos, restaurantes, ciclovia, calçadão e uma vista maravilhosa da baía. 3. Praia de Jurerê Internacional Conhecida pela sofisticação, casas luxuosas, restaurantes, beach clubs e águas tranquilas. Um dos destinos mais famosos da ilha. 4. Praia da Joaquina Famosa pelas dunas, pelo surfe e pela beleza natural. Um lugar perfeito para aproveitar o mar e conhecer um lado mais aventureiro de Florianópolis. #tiktokshope #rumoa2k  #passeios #florianopolis",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQQJ1VrIgCmnmAjdwmQAfLIDNMGOe6Emze4Dy4~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_f95f931c&x-expires=1798196400&x-signature=0JqLKd088XE9D0x32ZeqJqpDVcE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "srlegacyshoes",
+      "authorName": "Srlegacyshoes",
+      "authorFollowers": null,
+      "views": 16156,
+      "likes": 1368,
+      "comments": 1447,
+      "shares": 204,
+      "durationSec": null,
+      "postedAt": "2026-11-12T03:31:47.000Z",
+      "hashtags": [
+        "tiktokshope",
+        "rumoa2k",
+        "passeios",
+        "florianopolis"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720669020256554254",
+      "url": "https://www.tiktok.com/@ishowspeed/video/7720669020256554254",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oYcC4sUiavuEXBDqrJT6QAIVlyyCEgVWBUipT~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_d9c84f0c&x-expires=1798196400&x-signature=J6oz4PTB%2Bo1UTt55%2Fy7C%2FpXwf54%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "ishowspeed",
+      "authorName": "IShowSpeed",
+      "authorFollowers": null,
+      "views": 96796493,
+      "likes": 13637371,
+      "comments": 156886,
+      "shares": 1376833,
+      "durationSec": null,
+      "postedAt": "2026-12-18T15:39:23.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722090112506481972",
+      "url": "https://www.tiktok.com/@lolaweng891/video/7722090112506481972",
+      "caption": "A coisa mais aleatória que eu ouvi hj…  #fyp #react #viral #curiosidades",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQeuYlEIDQcKqq8uAhFHcqR2ZBfgrdBQETg3EK~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_e9243c8c&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&sr=ios&t=bacd0480&x-expires=1798261200&x-signature=eTsh90fuxWlXrAAPpr8Gpa0ctOA%3D",
+      "author": "lolaweng891",
+      "authorName": "lolaweng",
+      "authorFollowers": null,
+      "views": 728864,
+      "likes": 103336,
+      "comments": 2575,
+      "shares": 7002,
+      "durationSec": null,
+      "postedAt": "2026-12-22T11:33:41.000Z",
+      "hashtags": [
+        "fyp",
+        "react",
+        "viral",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721771006439918854",
+      "url": "https://www.tiktok.com/@brunonaselva/video/7721771006439918854",
+      "caption": "Essa Baleia Dorme de Uma Maneira Surpreendente! 🐳   #natureza #animais",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4Qp1cgKfAEWq1AoADVrXXC8PEBcFCA33TAILe~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_7c695d1a&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&sr=ios&t=bacd0480&x-expires=1798261200&x-signature=wN9t0KddtP4LH%2FS3glSDlbs9ir4%3D",
+      "author": "brunonaselva",
+      "authorName": "Curiosidade Animal",
+      "authorFollowers": null,
+      "views": 198821,
+      "likes": 6898,
+      "comments": 38,
+      "shares": 140,
+      "durationSec": null,
+      "postedAt": "2026-12-21T14:55:20.000Z",
+      "hashtags": [
+        "natureza",
+        "animais"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720714877139946773",
+      "url": "https://www.tiktok.com/@jeffeter.emanuel2/video/7720714877139946773",
+      "caption": "#céu #carne #peixe #curiosidades",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oM5fVDCGrRBpVsCKBkFEgzD6EJARmHhQQdfwpX~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_f1e8c171&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&sr=ios&t=bacd0480&x-expires=1798261200&x-signature=HSZE125M9DVt3lEeiGvNHk0U0WM%3D",
+      "author": "jeffeter.emanuel2",
+      "authorName": "Jeffeter Emanuel2",
+      "authorFollowers": null,
+      "views": 12769,
+      "likes": 1353,
+      "comments": 17,
+      "shares": 21,
+      "durationSec": null,
+      "postedAt": "2026-12-18T18:37:03.000Z",
+      "hashtags": [
+        "céu",
+        "carne",
+        "peixe",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721127824840527111",
+      "url": "https://www.tiktok.com/@fatoinacreditavel_/video/7721127824840527111",
+      "caption": "É por isso que você não deve entrar em um lago que não conheça #curiosidades #fatos #fatoscuriosos",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4Ew8E9BAtpC3wu1Ir5AA0iuRiI2IBimuE5kfB~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_cd9f4515&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&sr=ios&t=bacd0480&x-expires=1798261200&x-signature=fu5O6orvr53zG314tgzUUbGXFVw%3D",
+      "author": "fatoinacreditavel_",
+      "authorName": "Fato Inacreditável",
+      "authorFollowers": null,
+      "views": 201593,
+      "likes": 1296,
+      "comments": 9,
+      "shares": 27,
+      "durationSec": null,
+      "postedAt": "2026-12-19T21:19:54.000Z",
+      "hashtags": [
+        "curiosidades",
+        "fatos",
+        "fatoscuriosos"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
