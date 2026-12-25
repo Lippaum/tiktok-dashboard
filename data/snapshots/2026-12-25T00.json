@@ -1,0 +1,265 @@
+{
+  "collectedAt": "2026-12-25T00:00:18.274Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror",
+    "misterio"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror",
+          "misterio"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7722327162459589895",
+      "url": "https://www.tiktok.com/@mwe.818/video/7722327162459589895",
+      "caption": "habibti👩🏼 နည်းနည်းလေး‌တော့လွဲနေပြီ#CapCut",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo6eEAeRoVIBINjQIZATIyLILD7fJWr7GnDmCm~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_b1f1caff&x-expires=1798196400&x-signature=j3rIuLtCGk0ol7%2FGdf0%2BG9VceFE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "mwe.818",
+      "authorName": "MN💤",
+      "authorFollowers": null,
+      "views": 785065,
+      "likes": 60681,
+      "comments": 439,
+      "shares": 2217,
+      "durationSec": null,
+      "postedAt": "2026-12-23T02:53:33.000Z",
+      "hashtags": [
+        "capcut"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719896357175070004",
+      "url": "https://www.tiktok.com/@historias.que.aco2/video/7719896357175070004",
+      "caption": "Ele mandou o homem de camiseta suja esperar na calçada. Uma hora depois, ligou pro cirurgião da mãe dele, e o telefone tocou no banco. #novela #historiasemocionantes #reflexao #hospital #humildade",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYlSleAXAIALrAxWAfAtIkEieSEAbED4vGorRL~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_98a4b089&x-expires=1798196400&x-signature=B9vhlPT9CTkfTNsuWrJKfODhXoU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&s=FEED&sc=cover&biz_tag=tt_video",
+      "author": "historias.que.aco2",
+      "authorName": "Historias que Acolhem",
+      "authorFollowers": null,
+      "views": 6668136,
+      "likes": 628084,
+      "comments": 26747,
+      "shares": 61583,
+      "durationSec": null,
+      "postedAt": "2026-12-16T13:40:45.000Z",
+      "hashtags": [
+        "novela",
+        "historiasemocionantes",
+        "reflexao",
+        "hospital",
+        "humildade"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7712594308825664776",
+      "url": "https://www.tiktok.com/@deusmeouviu91/video/7712594308825664776",
+      "caption": "🤍🎚️ #jesusjeus #filhodedeus #deus",
+      "coverUrl": null,
+      "author": "deusmeouviu91",
+      "authorName": "deusmeouviu",
+      "authorFollowers": null,
+      "views": 206786,
+      "likes": 19559,
+      "comments": 3394,
+      "shares": 832,
+      "durationSec": null,
+      "postedAt": "2026-11-26T21:25:21.000Z",
+      "hashtags": [
+        "jesusjeus",
+        "filhodedeus",
+        "deus"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7707122522076073223",
+      "url": "https://www.tiktok.com/@srlegacyshoes/video/7707122522076073223",
+      "caption": "🌴 Conhecendo Florianópolis – Santa Catarina Seja bem-vinda a Florianópolis! Conhecida carinhosamente como Ilha da Magia, a capital catarinense encanta visitantes com suas praias paradisíacas, paisagens naturais, arquitetura histórica e excelente estrutura urbana. Vamos começar nosso passeio! 1. Ponte Hercílio Luz Nosso primeiro cartão-postal! Uma das pontes mais famosas do Brasil, perfeita para fotografias e para apreciar a paisagem da cidade. 2. Avenida Beira-Mar Norte Uma das regiões mais bonitas e valorizadas da cidade. Possui prédios modernos, restaurantes, ciclovia, calçadão e uma vista maravilhosa da baía. 3. Praia de Jurerê Internacional Conhecida pela sofisticação, casas luxuosas, restaurantes, beach clubs e águas tranquilas. Um dos destinos mais famosos da ilha. 4. Praia da Joaquina Famosa pelas dunas, pelo surfe e pela beleza natural. Um lugar perfeito para aproveitar o mar e conhecer um lado mais aventureiro de Florianópolis. #tiktokshope #rumoa2k  #passeios #florianopolis",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQQJ1VrIgCmnmAjdwmQAfLIDNMGOe6Emze4Dy4~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_f95f931c&x-expires=1798196400&x-signature=0JqLKd088XE9D0x32ZeqJqpDVcE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "srlegacyshoes",
+      "authorName": "Srlegacyshoes",
+      "authorFollowers": null,
+      "views": 16156,
+      "likes": 1368,
+      "comments": 1447,
+      "shares": 204,
+      "durationSec": null,
+      "postedAt": "2026-11-12T03:31:47.000Z",
+      "hashtags": [
+        "tiktokshope",
+        "rumoa2k",
+        "passeios",
+        "florianopolis"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720669020256554254",
+      "url": "https://www.tiktok.com/@ishowspeed/video/7720669020256554254",
+      "caption": "",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oYcC4sUiavuEXBDqrJT6QAIVlyyCEgVWBUipT~tplv-tiktokx-shrink_ep:640:640:q78.webp?dr=1346&refresh_token=v3_d9c84f0c&x-expires=1798196400&x-signature=J6oz4PTB%2Bo1UTt55%2Fy7C%2FpXwf54%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=my2&biz_tag=tt_video&s=FEED&sc=cover",
+      "author": "ishowspeed",
+      "authorName": "IShowSpeed",
+      "authorFollowers": null,
+      "views": 96796493,
+      "likes": 13637371,
+      "comments": 156886,
+      "shares": 1376833,
+      "durationSec": null,
+      "postedAt": "2026-12-18T15:39:23.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722069912990043431",
+      "url": "https://www.tiktok.com/@frutastestas_x/video/7722069912990043431",
+      "caption": "Parte 1 #frutas #mex #mexican #ia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oY2rgMkovMA3myesdJWJGjWRZIqg2DeVgf8lUQ~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=569d91ad&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798178400&x-signature=2S1EDJa22lxYPPPGpTweFwEavZc%3D",
+      "author": "frutastestas_x",
+      "authorName": "Frutastestas_x",
+      "authorFollowers": null,
+      "views": 5312193,
+      "likes": 414189,
+      "comments": 1042,
+      "shares": 8358,
+      "durationSec": null,
+      "postedAt": "2026-12-22T10:15:22.000Z",
+      "hashtags": [
+        "frutas",
+        "mex",
+        "mexican",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721518508814781704",
+      "url": "https://www.tiktok.com/@tvfrutou8/video/7721518508814781704",
+      "caption": "Limonete – Um natal que mudou tudo #frutasfalantes #historiadefrutas #novelas #ia #foryou",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owyQDXAUeAIM6DBAAGjWdMEesIDoLIAKuLAQem~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=e516a324&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798178400&x-signature=IOqeG3xRK41gSZUIPGC%2BYqidxnU%3D",
+      "author": "tvfrutou8",
+      "authorName": "TV Frutou",
+      "authorFollowers": null,
+      "views": 860655,
+      "likes": 106559,
+      "comments": 1068,
+      "shares": 788,
+      "durationSec": null,
+      "postedAt": "2026-12-20T22:36:20.000Z",
+      "hashtags": [
+        "frutasfalantes",
+        "historiadefrutas",
+        "novelas",
+        "ia",
+        "foryou"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722494419085069574",
+      "url": "https://www.tiktok.com/@fruta.em/video/7722494419085069574",
+      "caption": "Na escola, elas brilhavam. Em casa, nem olhavam pra mãe. | Ep 1 #aistory #aifruit #sadstory #aivideo #tiktokusa",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogWVcvpzIn5iCGxIEfvrFDAlBjF8u4fcRAeDxE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=08880fad&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798178400&x-signature=7Frg4FyEeRvqc0qccEcDJ8x3JM0%3D",
+      "author": "fruta.em",
+      "authorName": "Fruta.em.cena",
+      "authorFollowers": null,
+      "views": 844135,
+      "likes": 70167,
+      "comments": 702,
+      "shares": 900,
+      "durationSec": null,
+      "postedAt": "2026-12-23T13:42:35.000Z",
+      "hashtags": [
+        "aistory",
+        "aifruit",
+        "sadstory",
+        "aivideo",
+        "tiktokusa"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722910708823854369",
+      "url": "https://www.tiktok.com/@etrangiastory/video/7722910708823854369",
+      "caption": "#onregardequoi #paris #france #parisien #ia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oMEtIABAISIlAGB1biAZfVFw8U8CwiAoTaqmBb~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=2b9b2fd8&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798178400&x-signature=m3A2sPt7f%2F3LiTAnySQhJCWl5AU%3D",
+      "author": "etrangiastory",
+      "authorName": "etrangiastory",
+      "authorFollowers": null,
+      "views": 302574,
+      "likes": 27822,
+      "comments": 286,
+      "shares": 230,
+      "durationSec": null,
+      "postedAt": "2026-12-24T16:37:55.000Z",
+      "hashtags": [
+        "onregardequoi",
+        "paris",
+        "france",
+        "parisien",
+        "ia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
