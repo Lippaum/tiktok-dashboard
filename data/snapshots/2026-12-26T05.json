@@ -1,0 +1,266 @@
+{
+  "collectedAt": "2026-12-26T05:28:22.627Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=Y70lQTn8pz7BENbVXb6wyKsWfxI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 931600,
+      "likes": 96700,
+      "comments": 164,
+      "shares": 1709,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719585943937748238",
+      "url": "https://www.tiktok.com/@layloolaaaaaa/video/7719585943937748238",
+      "caption": "am i still nothing?🙈 #skincare #skincareroutine @Farmacy Beauty @anua_global @medicube global @TORRIDEN US @numbuzin @mixsoon global @Paula's Choice @fine'ry. @Biodance Store US @Fashion Nova",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMiEpCERSrfjpxA9gJXzQ3IQAtrV1DepcWDFB~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=2ZCaY8RCfOrUaZzg1vLbae0R9Yg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "layloolaaaaaa",
+      "authorName": "layla<3",
+      "authorFollowers": 417400,
+      "views": 1200000,
+      "likes": 43700,
+      "comments": 397,
+      "shares": 3386,
+      "durationSec": null,
+      "postedAt": "2026-12-15T17:36:52.000Z",
+      "hashtags": [
+        "skincare",
+        "skincareroutine"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722613085692857618",
+      "url": "https://www.tiktok.com/@mysecretswim/video/7722613085692857618",
+      "caption": "So what do you choose? #periodswimwear #periodbikini #period #relatable #mysecretswim",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocBOs7f3A2qh1iACnc8BAdOGilIAOEpwI0AAsI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=48MWRaxkxRrC5TLAGPgcA3Y%2BrtE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "mysecretswim",
+      "authorName": "mysecretswim",
+      "authorFollowers": 408200,
+      "views": 1400000,
+      "likes": 77200,
+      "comments": 418,
+      "shares": 2775,
+      "durationSec": null,
+      "postedAt": "2026-12-23T21:23:09.000Z",
+      "hashtags": [
+        "periodswimwear",
+        "periodbikini",
+        "period",
+        "relatable",
+        "mysecretswim"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715251345724361997",
+      "url": "https://www.tiktok.com/@qwer48358/video/7715251345724361997",
+      "caption": "Winter is strangely interesting #ASMR#straykids#usa#asmrvideo#satisfyingsounds",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osIUUghFS4boIzPiYE8BsgBviaDoAx4EIYIh1~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=YddU1iAsp2pN3saajkJGIL1ap94%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "qwer48358",
+      "authorName": "qwer",
+      "authorFollowers": 11200,
+      "views": 209400,
+      "likes": 6550,
+      "comments": 51,
+      "shares": 2317,
+      "durationSec": null,
+      "postedAt": "2026-12-04T01:15:49.000Z",
+      "hashtags": [
+        "asmr",
+        "straykids",
+        "usa",
+        "asmrvideo",
+        "satisfyingsounds"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721742161464610078",
+      "url": "https://www.tiktok.com/@william_14a/video/7721742161464610078",
+      "caption": "Last fight, last kill... BOOYAH! #sweetiefox #FreeFire #paidpartnership #FreeFireWinterlands",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/okKRtKEhK1TthSV0ErNvRRAIDfAfFECpjBprSQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=wgLytfItARSwszaZhJV8iORl6vs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "william_14a",
+      "authorName": ".",
+      "authorFollowers": 104400,
+      "views": 163700,
+      "likes": 3175,
+      "comments": 55,
+      "shares": 672,
+      "durationSec": null,
+      "postedAt": "2026-12-21T13:03:34.000Z",
+      "hashtags": [
+        "sweetiefox",
+        "freefire",
+        "paidpartnership",
+        "freefirewinterlands"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723174309887216918",
+      "url": "https://www.tiktok.com/@uniendopuntos1/video/7723174309887216918",
+      "caption": "El taxista parte 1, 2, 3, 4, 5 y final: la historia COMPLETA en un solo video 🚕 Te encerró y se pasó de largo tu casa… ¿la chava era una de ellos? 👀 #eltaxista #uniendopuntos #historiasdeterror #historiacompleta #miedo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-4864-no/oIuu6iM9YyoZ4ByBIiaiAGYEIC9J9odYOBvMO~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=8048897c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798282800&x-signature=NVk6gR9kFZynvtu1Y7FDhCIZzT8%3D",
+      "author": "uniendopuntos1",
+      "authorName": "Tu Eliges…Y Sobrevives?",
+      "authorFollowers": null,
+      "views": 6392422,
+      "likes": 709520,
+      "comments": 2371,
+      "shares": 23475,
+      "durationSec": null,
+      "postedAt": "2026-12-25T09:40:34.000Z",
+      "hashtags": [
+        "eltaxista",
+        "uniendopuntos",
+        "historiasdeterror",
+        "historiacompleta",
+        "miedo"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721444595548146945",
+      "url": "https://www.tiktok.com/@tramasquegrudam/video/7721444595548146945",
+      "caption": "Nessa cidade, toda família tem uma palavra secreta. #nessacidade #terror #historia #animação #suspense",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8lKgAAorBBe2BqQC9FEgUDAEKAR3HAQIofAUB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=2bd304b9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798282800&x-signature=EEM0za%2FRJdK%2FTRkRvVYWO6uX4MM%3D",
+      "author": "tramasquegrudam",
+      "authorName": "Tramas que Grudam",
+      "authorFollowers": null,
+      "views": 2017045,
+      "likes": 318155,
+      "comments": 686,
+      "shares": 4665,
+      "durationSec": null,
+      "postedAt": "2026-12-23T12:00:00.000Z",
+      "hashtags": [
+        "nessacidade",
+        "terror",
+        "historia",
+        "animação",
+        "suspense"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722979687416204545",
+      "url": "https://www.tiktok.com/@archivosdelabismo/video/7722979687416204545",
+      "caption": "La bruja de la cama 8 #historiasdeterror #miedo #bruja",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooQ3iniAiAAmuAtAYEAB2Ca72BIJvhEHEERJy~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=761368ec&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798282800&x-signature=2l4qofRjg0FUqBTfO%2FEnOZ5bOv4%3D",
+      "author": "archivosdelabismo",
+      "authorName": "Relatos de Terror - ADA",
+      "authorFollowers": null,
+      "views": 4726085,
+      "likes": 298162,
+      "comments": 1269,
+      "shares": 21675,
+      "durationSec": null,
+      "postedAt": "2026-12-24T21:05:45.000Z",
+      "hashtags": [
+        "historiasdeterror",
+        "miedo",
+        "bruja"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723363186769972513",
+      "url": "https://www.tiktok.com/@ojonocturno2/video/7723363186769972513",
+      "caption": "La camisa del año viejo. Casimiro festeja hasta el amanecer, pero su hermano sigue sano y el que amanece mal es él. De noche, unos pasos de zacate rodean su casa, y Casimiro le enseña al muñeco dónde vive Eleuterio. #historiasdeterror  #creepy #miedo  #rancho",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oAeGIMCvxGAbweAGAcLcGjWABIlgRFNXQTeUdI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=df92a31b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798282800&x-signature=nm3yFV99gAfkrhiHHDAyRlXnBbQ%3D",
+      "author": "ojonocturno2",
+      "authorName": "Ojo Nocturno",
+      "authorFollowers": null,
+      "views": 1116043,
+      "likes": 166441,
+      "comments": 622,
+      "shares": 5426,
+      "durationSec": null,
+      "postedAt": "2026-12-25T21:53:49.000Z",
+      "hashtags": [
+        "historiasdeterror",
+        "creepy",
+        "miedo",
+        "rancho"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
