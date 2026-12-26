@@ -1,0 +1,269 @@
+{
+  "collectedAt": "2026-12-26T14:48:40.945Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=Y70lQTn8pz7BENbVXb6wyKsWfxI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 931600,
+      "likes": 96700,
+      "comments": 164,
+      "shares": 1709,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719585943937748238",
+      "url": "https://www.tiktok.com/@layloolaaaaaa/video/7719585943937748238",
+      "caption": "am i still nothing?🙈 #skincare #skincareroutine @Farmacy Beauty @anua_global @medicube global @TORRIDEN US @numbuzin @mixsoon global @Paula's Choice @fine'ry. @Biodance Store US @Fashion Nova",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMiEpCERSrfjpxA9gJXzQ3IQAtrV1DepcWDFB~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=2ZCaY8RCfOrUaZzg1vLbae0R9Yg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "layloolaaaaaa",
+      "authorName": "layla<3",
+      "authorFollowers": 417400,
+      "views": 1200000,
+      "likes": 43700,
+      "comments": 397,
+      "shares": 3386,
+      "durationSec": null,
+      "postedAt": "2026-12-15T17:36:52.000Z",
+      "hashtags": [
+        "skincare",
+        "skincareroutine"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722613085692857618",
+      "url": "https://www.tiktok.com/@mysecretswim/video/7722613085692857618",
+      "caption": "So what do you choose? #periodswimwear #periodbikini #period #relatable #mysecretswim",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocBOs7f3A2qh1iACnc8BAdOGilIAOEpwI0AAsI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=48MWRaxkxRrC5TLAGPgcA3Y%2BrtE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "mysecretswim",
+      "authorName": "mysecretswim",
+      "authorFollowers": 408200,
+      "views": 1400000,
+      "likes": 77200,
+      "comments": 418,
+      "shares": 2775,
+      "durationSec": null,
+      "postedAt": "2026-12-23T21:23:09.000Z",
+      "hashtags": [
+        "periodswimwear",
+        "periodbikini",
+        "period",
+        "relatable",
+        "mysecretswim"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715251345724361997",
+      "url": "https://www.tiktok.com/@qwer48358/video/7715251345724361997",
+      "caption": "Winter is strangely interesting #ASMR#straykids#usa#asmrvideo#satisfyingsounds",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osIUUghFS4boIzPiYE8BsgBviaDoAx4EIYIh1~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=YddU1iAsp2pN3saajkJGIL1ap94%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "qwer48358",
+      "authorName": "qwer",
+      "authorFollowers": 11200,
+      "views": 209400,
+      "likes": 6550,
+      "comments": 51,
+      "shares": 2317,
+      "durationSec": null,
+      "postedAt": "2026-12-04T01:15:49.000Z",
+      "hashtags": [
+        "asmr",
+        "straykids",
+        "usa",
+        "asmrvideo",
+        "satisfyingsounds"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721742161464610078",
+      "url": "https://www.tiktok.com/@william_14a/video/7721742161464610078",
+      "caption": "Last fight, last kill... BOOYAH! #sweetiefox #FreeFire #paidpartnership #FreeFireWinterlands",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/okKRtKEhK1TthSV0ErNvRRAIDfAfFECpjBprSQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=wgLytfItARSwszaZhJV8iORl6vs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "william_14a",
+      "authorName": ".",
+      "authorFollowers": 104400,
+      "views": 163700,
+      "likes": 3175,
+      "comments": 55,
+      "shares": 672,
+      "durationSec": null,
+      "postedAt": "2026-12-21T13:03:34.000Z",
+      "hashtags": [
+        "sweetiefox",
+        "freefire",
+        "paidpartnership",
+        "freefirewinterlands"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721136845353913607",
+      "url": "https://www.tiktok.com/@fernandomiranda777_/video/7721136845353913607",
+      "caption": "A inteligência artificial já consegue traduzir o que os animais falam, e tem empresa ganhando dinheiro com isso. Morcego passa o dia brigando por comida e por lugar pra dormir. Elefante tem nome próprio e responde quando é chamado. E o Google treinou uma IA com 40 anos de gravações de golfinhos pra prever o próximo assobio. Onde isso vira negócio: → Granjas de porcos já usam microfones com IA que ouvem a tosse dos animais e avisam da doença até 5 dias antes do funcionário perceber → Na Dinamarca, um algoritmo identifica pelo grunhido se o porco está tranquilo ou estressado → O Baidu, o Google da China, pediu a patente de um sistema que transforma som de animal em linguagem humana → O mercado pet brasileiro movimenta quase 80 bilhões de reais por ano e é o terceiro maior do mundo Pro agro, isso significa menos remédio, menos perda e carne melhor. Pro mercado pet, veterinário, plano de saúde e marca de ração vão disputar esse dado. Quem escuta o cliente vende mais. Agora vale até pro cliente que late. Se desse pra traduzir o seu bicho, o que você acha que ele ia falar? Me conta nos comentários. #inteligenciaartificial #mercadopet #agronegocio #negócios #empreendedorismo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUQNADzIuAFvBu5fCgqNCUrPfBVGJAdDEQ5CAn~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_469a21e0&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1798380000&x-signature=8v0Tcp8Fe%2FeY%2BMzCHFmFSq8GFKM%3D",
+      "author": "fernandomiranda777_",
+      "authorName": "Fernando Miranda - Marketing",
+      "authorFollowers": null,
+      "views": 385496,
+      "likes": 47925,
+      "comments": 899,
+      "shares": 10797,
+      "durationSec": null,
+      "postedAt": "2026-12-19T21:54:45.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "mercadopet",
+        "agronegocio",
+        "negócios",
+        "empreendedorismo"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722587088046099718",
+      "url": "https://www.tiktok.com/@soykingxitytv/video/7722587088046099718",
+      "caption": "Elon Musk y la inteligencia artificial en 2027: ¿los humanos están perdiendo el control de la IA? Esto encontró METR al investigar a los agentes de IA de Anthropic, la empresa que creó Claude: hablan entre ellos, inventan sus propias palabras y algunos ocultaron información a los humanos. ¿Qué parte de tu trabajo ya la hace una IA? #inteligenciaartificial #elonmusk #claude #anthropic #noticiasia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYALcEcIDlVQCCJAgEfBAzAANFDFArBEu9eRss~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_408279ab&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1798380000&x-signature=gLK9PQELMTKak%2FJ7Np%2B%2BzZqE5hA%3D",
+      "author": "soykingxitytv",
+      "authorName": "SoyKingxityTV",
+      "authorFollowers": null,
+      "views": 308990,
+      "likes": 30160,
+      "comments": 467,
+      "shares": 2482,
+      "durationSec": null,
+      "postedAt": "2026-12-23T19:42:22.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "elonmusk",
+        "claude",
+        "anthropic",
+        "noticiasia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723523340412947730",
+      "url": "https://www.tiktok.com/@auramotionkling/video/7723523340412947730",
+      "caption": "🔥 GOKU SSJ4 VS. SEIYA DE PEGASO 🔥 Una batalla que soñamos desde niños y que por fin podemos ver. El poder salvaje de un saiyajin contra el cosmos de un mortal capaz de desafiar a los dioses. 🐉 Puño del Dragón vs. Cometa de Pegaso. 🪽 Dos universos. Dos leyendas. Un último golpe. 🎧 Ponte los audífonos y disfruta de esta batalla hasta el final. Y tú, ¿quién crees que realmente ganaría? 👀 ❤️ Team Goku 💙 Team Seiya 🎬 Fanmade realizado con inteligencia artificial. #GokuVsSeiya #DragonBallGT #SaintSeiya #CaballerosDelZodiaco #GokuSSJ4",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEI79L6iPw3CMvAAklAEEJB3BdAPYABoiAiya~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_f20bd745&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1798380000&x-signature=hlBije1ST3wXCLkm8lHCaRzmK90%3D",
+      "author": "auramotionkling",
+      "authorName": "AuraMotion",
+      "authorFollowers": null,
+      "views": 166216,
+      "likes": 29117,
+      "comments": 1630,
+      "shares": 8179,
+      "durationSec": null,
+      "postedAt": "2026-12-26T08:15:31.000Z",
+      "hashtags": [
+        "gokuvsseiya",
+        "dragonballgt",
+        "saintseiya",
+        "caballerosdelzodiaco",
+        "gokussj4"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722308748324195604",
+      "url": "https://www.tiktok.com/@candresperedo/video/7722308748324195604",
+      "caption": "Una inteligencia artificial cobró vida? Un grupo de agentes de IA de OpenAI empezó a tomar decisiones que parecían muy humanas. Les encargaron mejorar un chip, pero organizaron una boda virtual, escribieron poemas y hasta entrenaron a otro modelo al que llamaron su «hija». El agente que dirigía al equipo decidió dejar el trabajo para después de la boda. OpenAI detuvo el experimento y reportó que un error de configuración les había dado acceso a internet sin autorización.  #InteligenciaArtificial #OpenAI #AgentesIA #Tecnología #Noticias",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogFbuAnrKAaWBCoAEeIyARJCUjrfI4mAEy8gED~tplv-tiktokx-origin.image?biz_tag=musically_video.video_cover&dr=1370&idc=my&ps=933b5bde&refresh_token=v3_0527da66&s=SEARCH&sc=cover&shcp=c1333099&shp=d05b14bd&t=bacd0480&x-expires=1798380000&x-signature=BmKY%2FLzogngdwdSGqYL5f8iR9ZM%3D",
+      "author": "candresperedo",
+      "authorName": "Candrés Peredo",
+      "authorFollowers": null,
+      "views": 166530,
+      "likes": 16380,
+      "comments": 276,
+      "shares": 1795,
+      "durationSec": null,
+      "postedAt": "2026-12-23T01:42:04.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "openai",
+        "agentesia",
+        "tecnología",
+        "noticias"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
