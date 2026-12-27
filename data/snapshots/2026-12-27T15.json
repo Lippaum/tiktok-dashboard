@@ -1,0 +1,273 @@
+{
+  "collectedAt": "2026-12-27T15:13:49.908Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "conversasfakes",
+    "narracao",
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "conversasfakes",
+          "narracao",
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=32eq2PK%2F1T1qKba2M9vxXe%2F5lkQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 974600,
+      "likes": 100900,
+      "comments": 178,
+      "shares": 1845,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715251345724361997",
+      "url": "https://www.tiktok.com/@qwer48358/video/7715251345724361997",
+      "caption": "Winter is strangely interesting #ASMR#straykids#usa#asmrvideo#satisfyingsounds",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osIUUghFS4boIzPiYE8BsgBviaDoAx4EIYIh1~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=NITj5pNsy06aTrlvOMzpeSxTDJ0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "qwer48358",
+      "authorName": "qwer",
+      "authorFollowers": 11200,
+      "views": 211900,
+      "likes": 6590,
+      "comments": 53,
+      "shares": 2330,
+      "durationSec": null,
+      "postedAt": "2026-12-04T01:15:49.000Z",
+      "hashtags": [
+        "asmr",
+        "straykids",
+        "usa",
+        "asmrvideo",
+        "satisfyingsounds"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7704246035161517332",
+      "url": "https://www.tiktok.com/@hg97gv0v99/video/7704246035161517332",
+      "caption": "#metalcasting #metalsmelting #art #satisfying #diy #metal #tiktok #foryou #fyp #viralvideo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-4863-sg/oIKzlefqvWfINffCQrQMUv8gg8crAXEBMgVpE2~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=Zt%2Br2CG2Wiay7MYslJM9AguvnyE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "hg97gv0v99",
+      "authorName": "くろりょこう",
+      "authorFollowers": 1746,
+      "views": 371400,
+      "likes": 13500,
+      "comments": 576,
+      "shares": 32,
+      "durationSec": null,
+      "postedAt": "2026-11-04T09:29:21.000Z",
+      "hashtags": [
+        "metalcasting",
+        "metalsmelting",
+        "art",
+        "satisfying",
+        "diy",
+        "metal",
+        "tiktok",
+        "foryou",
+        "fyp",
+        "viralvideo"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718902591299538190",
+      "url": "https://www.tiktok.com/@.lmkoo/video/7718902591299538190",
+      "caption": "#myheroacademia #deku",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0hfkLGCjIHg6QAxvfII9oEADA9ARnACPWeQtA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=srV%2BmQ27DcmGrASSOrfmQEEzZ9E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": ".lmkoo",
+      "authorName": "leo",
+      "authorFollowers": 22300,
+      "views": 587200,
+      "likes": 171900,
+      "comments": 251,
+      "shares": 13000,
+      "durationSec": null,
+      "postedAt": "2026-12-13T21:24:42.000Z",
+      "hashtags": [
+        "myheroacademia",
+        "deku"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7705516951497395470",
+      "url": "https://www.tiktok.com/@toletole_meimei/video/7705516951497395470",
+      "caption": "Would you like to kiss Meimei's right foot?#meimeicat #meimei #toletole",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ow7dIy7AJehAAfAZxwgawB157Qed9BeCcxfAfAf~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=3bymJhnCtnr3dllIaRkHQLPkunw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "toletole_meimei",
+      "authorName": "toletole_meimei",
+      "authorFollowers": 941800,
+      "views": 718300,
+      "likes": 112800,
+      "comments": 832,
+      "shares": 23000,
+      "durationSec": null,
+      "postedAt": "2026-11-07T19:41:47.000Z",
+      "hashtags": [
+        "meimeicat",
+        "meimei",
+        "toletole"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721499877930274068",
+      "url": "https://www.tiktok.com/@conversasaleatorias0_0/video/7721499877930274068",
+      "caption": "#conversasaleatorias #tiktok #convesasfake #historia #whatsapp",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIkMO2A4EiMYl4AACR1CoBxBlIy8KqAfwAXiAI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=8d9a4f24&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798405200&x-signature=iXVzwhglY2GfwAjCYvHqFEcgXaI%3D",
+      "author": "conversasaleatorias0_0",
+      "authorName": "conversas aleatórias",
+      "authorFollowers": null,
+      "views": 129947,
+      "likes": 2111,
+      "comments": 20,
+      "shares": 20,
+      "durationSec": null,
+      "postedAt": "2026-12-20T21:23:23.000Z",
+      "hashtags": [
+        "conversasaleatorias",
+        "tiktok",
+        "convesasfake",
+        "historia",
+        "whatsapp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721539626267184404",
+      "url": "https://www.tiktok.com/@conversasaleatorias0_0/video/7721539626267184404",
+      "caption": "#conversasaleatorias #tiktok #convesasfake #historia #whatsapp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/os1AEoQCABinwwAAHaRBfi15WAKLsIyzIDlAlA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=d937b5dd&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798405200&x-signature=TTfbVm%2BOYtAuRycTsAtjCshTZWg%3D",
+      "author": "conversasaleatorias0_0",
+      "authorName": "conversas aleatórias",
+      "authorFollowers": null,
+      "views": 39007,
+      "likes": 1101,
+      "comments": 14,
+      "shares": 10,
+      "durationSec": null,
+      "postedAt": "2026-12-20T23:57:47.000Z",
+      "hashtags": [
+        "conversasaleatorias",
+        "tiktok",
+        "convesasfake",
+        "historia",
+        "whatsapp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722240970699345204",
+      "url": "https://www.tiktok.com/@historiasfakewpp/video/7722240970699345204",
+      "caption": "Mãe folgada PT Final #historiasfake #fakechatss #historias #historiaswhatsapp #conversasdewhats",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogBgqTfSAK1X1iACvWxBAdKIilIA6E4wIMAAuM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=fb2e8e37&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798405200&x-signature=p299FQ74PwDK9qeccSSNNzZUwFk%3D",
+      "author": "historiasfakewpp",
+      "authorName": "Fakechatss",
+      "authorFollowers": null,
+      "views": 17284,
+      "likes": 744,
+      "comments": 2,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-22T21:19:12.000Z",
+      "hashtags": [
+        "historiasfake",
+        "fakechatss",
+        "historias",
+        "historiaswhatsapp",
+        "conversasdewhats"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723581832851115284",
+      "url": "https://www.tiktok.com/@historietis/video/7723581832851115284",
+      "caption": "Castelo de cartas pt4. #historiasdewhatsapp #fakechat #novelinhas #historinhas #historiasdetiktok",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8UGLFWRfEOXEr3BEr6gMzDqFFfAACMAAIXvAL~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=0ca182d0&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798405200&x-signature=xbEzDeIhGnrXio78nfmsYHdLKSY%3D",
+      "author": "historietis",
+      "authorName": "historietas",
+      "authorFollowers": null,
+      "views": 12080,
+      "likes": 435,
+      "comments": 5,
+      "shares": 0,
+      "durationSec": null,
+      "postedAt": "2026-12-26T12:02:22.000Z",
+      "hashtags": [
+        "historiasdewhatsapp",
+        "fakechat",
+        "novelinhas",
+        "historinhas",
+        "historiasdetiktok"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
