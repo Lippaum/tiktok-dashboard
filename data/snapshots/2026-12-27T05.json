@@ -1,0 +1,267 @@
+{
+  "collectedAt": "2026-12-27T05:16:02.026Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "narracao",
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "narracao",
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=Y70lQTn8pz7BENbVXb6wyKsWfxI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 931600,
+      "likes": 96700,
+      "comments": 164,
+      "shares": 1709,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719585943937748238",
+      "url": "https://www.tiktok.com/@layloolaaaaaa/video/7719585943937748238",
+      "caption": "am i still nothing?🙈 #skincare #skincareroutine @Farmacy Beauty @anua_global @medicube global @TORRIDEN US @numbuzin @mixsoon global @Paula's Choice @fine'ry. @Biodance Store US @Fashion Nova",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAMiEpCERSrfjpxA9gJXzQ3IQAtrV1DepcWDFB~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=2ZCaY8RCfOrUaZzg1vLbae0R9Yg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "layloolaaaaaa",
+      "authorName": "layla<3",
+      "authorFollowers": 417400,
+      "views": 1200000,
+      "likes": 43700,
+      "comments": 397,
+      "shares": 3386,
+      "durationSec": null,
+      "postedAt": "2026-12-15T17:36:52.000Z",
+      "hashtags": [
+        "skincare",
+        "skincareroutine"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722613085692857618",
+      "url": "https://www.tiktok.com/@mysecretswim/video/7722613085692857618",
+      "caption": "So what do you choose? #periodswimwear #periodbikini #period #relatable #mysecretswim",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocBOs7f3A2qh1iACnc8BAdOGilIAOEpwI0AAsI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=48MWRaxkxRrC5TLAGPgcA3Y%2BrtE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "mysecretswim",
+      "authorName": "mysecretswim",
+      "authorFollowers": 408200,
+      "views": 1400000,
+      "likes": 77200,
+      "comments": 418,
+      "shares": 2775,
+      "durationSec": null,
+      "postedAt": "2026-12-23T21:23:09.000Z",
+      "hashtags": [
+        "periodswimwear",
+        "periodbikini",
+        "period",
+        "relatable",
+        "mysecretswim"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715251345724361997",
+      "url": "https://www.tiktok.com/@qwer48358/video/7715251345724361997",
+      "caption": "Winter is strangely interesting #ASMR#straykids#usa#asmrvideo#satisfyingsounds",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osIUUghFS4boIzPiYE8BsgBviaDoAx4EIYIh1~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=YddU1iAsp2pN3saajkJGIL1ap94%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "qwer48358",
+      "authorName": "qwer",
+      "authorFollowers": 11200,
+      "views": 209400,
+      "likes": 6550,
+      "comments": 51,
+      "shares": 2317,
+      "durationSec": null,
+      "postedAt": "2026-12-04T01:15:49.000Z",
+      "hashtags": [
+        "asmr",
+        "straykids",
+        "usa",
+        "asmrvideo",
+        "satisfyingsounds"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721742161464610078",
+      "url": "https://www.tiktok.com/@william_14a/video/7721742161464610078",
+      "caption": "Last fight, last kill... BOOYAH! #sweetiefox #FreeFire #paidpartnership #FreeFireWinterlands",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/okKRtKEhK1TthSV0ErNvRRAIDfAfFECpjBprSQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1798434000&x-signature=wgLytfItARSwszaZhJV8iORl6vs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "william_14a",
+      "authorName": ".",
+      "authorFollowers": 104400,
+      "views": 163700,
+      "likes": 3175,
+      "comments": 55,
+      "shares": 672,
+      "durationSec": null,
+      "postedAt": "2026-12-21T13:03:34.000Z",
+      "hashtags": [
+        "sweetiefox",
+        "freefire",
+        "paidpartnership",
+        "freefirewinterlands"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722262448828402964",
+      "url": "https://www.tiktok.com/@o.automobilista/video/7722262448828402964",
+      "caption": "O ano era 2025 e Robert Kubica fazia história em Le Mans. 🏆 Narração lendária: Geferson Kern. #lemans #kubica #f1edit #ferrarif1 #motivacion",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oANLQEFQNnc0zj3VBIDAQyK1RlrgfBhE2vEcfI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=27e522a4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798369200&x-signature=x5GoW%2BTwWAHk62%2FZKLT%2FJXP7%2B0U%3D",
+      "author": "o.automobilista",
+      "authorName": "Eric | O Automobilista",
+      "authorFollowers": null,
+      "views": 132062,
+      "likes": 36582,
+      "comments": 165,
+      "shares": 2234,
+      "durationSec": null,
+      "postedAt": "2026-12-22T22:42:26.000Z",
+      "hashtags": [
+        "lemans",
+        "kubica",
+        "f1edit",
+        "ferrarif1",
+        "motivacion"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721767607514320134",
+      "url": "https://www.tiktok.com/@audioapagado/video/7721767607514320134",
+      "caption": "Não me faça de palhaça. 🎪 Circo, da Venere Vai Venus, narrada em 30 segundos — vocês pediram, a gente fez. Quem já foi feita de palhaça? #circo #venerevaivenus #narracao #saudade #audioapagado",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogIB1lCxJXmYBAnccPtAtInAiwotr0uIswfiKF~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=17d1f381&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798369200&x-signature=VXGKnKI9frDDIpR5PgS2OAxstqM%3D",
+      "author": "audioapagado",
+      "authorName": "Versos simples",
+      "authorFollowers": null,
+      "views": 15877,
+      "likes": 1887,
+      "comments": 105,
+      "shares": 113,
+      "durationSec": null,
+      "postedAt": "2026-12-21T14:42:08.000Z",
+      "hashtags": [
+        "circo",
+        "venerevaivenus",
+        "narracao",
+        "saudade",
+        "audioapagado"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721752256483200264",
+      "url": "https://www.tiktok.com/@mateus.alencar812/video/7721752256483200264",
+      "caption": "ABRE A BOCA🔥 #viral #cazetv #narracao #futebol",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ow71UMZrAAAyAILrwEiJlLOBif8ndMJiACBApI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=f22046f1&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798369200&x-signature=yoWL%2B%2Be34PesaoEQDHP9X2Vm7Z0%3D",
+      "author": "mateus.alencar812",
+      "authorName": "Mateus Alencar",
+      "authorFollowers": null,
+      "views": 15817,
+      "likes": 1423,
+      "comments": 67,
+      "shares": 107,
+      "durationSec": null,
+      "postedAt": "2026-12-21T13:42:34.000Z",
+      "hashtags": [
+        "viral",
+        "cazetv",
+        "narracao",
+        "futebol"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721946996625493256",
+      "url": "https://www.tiktok.com/@geglobo/video/7721946996625493256",
+      "caption": "O gol do Neymar na final da Libertadores de 2011 na narração dele mesmo! 😅🎙️ #futebol #santos #neymar #ge",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMLTr7AtWIoAEADmuEUXGBvQQfMA5OAenA8yfE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=38ca70c3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798369200&x-signature=vqueCGOrEwW6YZwhamdgsRf83kc%3D",
+      "author": "geglobo",
+      "authorName": "geglobo",
+      "authorFollowers": null,
+      "views": 12113,
+      "likes": 580,
+      "comments": 8,
+      "shares": 1,
+      "durationSec": null,
+      "postedAt": "2026-12-22T02:18:36.000Z",
+      "hashtags": [
+        "futebol",
+        "santos",
+        "neymar",
+        "ge"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
