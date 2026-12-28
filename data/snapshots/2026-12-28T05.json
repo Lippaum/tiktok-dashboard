@@ -1,0 +1,272 @@
+{
+  "collectedAt": "2026-12-28T05:46:53.057Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "creepypasta",
+    "historiareal",
+    "conversasfakes",
+    "narracao",
+    "ia"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "creepypasta",
+          "historiareal",
+          "conversasfakes",
+          "narracao",
+          "ia"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=32eq2PK%2F1T1qKba2M9vxXe%2F5lkQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 974600,
+      "likes": 100900,
+      "comments": 178,
+      "shares": 1845,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715251345724361997",
+      "url": "https://www.tiktok.com/@qwer48358/video/7715251345724361997",
+      "caption": "Winter is strangely interesting #ASMR#straykids#usa#asmrvideo#satisfyingsounds",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osIUUghFS4boIzPiYE8BsgBviaDoAx4EIYIh1~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=NITj5pNsy06aTrlvOMzpeSxTDJ0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "qwer48358",
+      "authorName": "qwer",
+      "authorFollowers": 11200,
+      "views": 211900,
+      "likes": 6590,
+      "comments": 53,
+      "shares": 2330,
+      "durationSec": null,
+      "postedAt": "2026-12-04T01:15:49.000Z",
+      "hashtags": [
+        "asmr",
+        "straykids",
+        "usa",
+        "asmrvideo",
+        "satisfyingsounds"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7704246035161517332",
+      "url": "https://www.tiktok.com/@hg97gv0v99/video/7704246035161517332",
+      "caption": "#metalcasting #metalsmelting #art #satisfying #diy #metal #tiktok #foryou #fyp #viralvideo",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-4863-sg/oIKzlefqvWfINffCQrQMUv8gg8crAXEBMgVpE2~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=Zt%2Br2CG2Wiay7MYslJM9AguvnyE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "hg97gv0v99",
+      "authorName": "くろりょこう",
+      "authorFollowers": 1746,
+      "views": 371400,
+      "likes": 13500,
+      "comments": 576,
+      "shares": 32,
+      "durationSec": null,
+      "postedAt": "2026-11-04T09:29:21.000Z",
+      "hashtags": [
+        "metalcasting",
+        "metalsmelting",
+        "art",
+        "satisfying",
+        "diy",
+        "metal",
+        "tiktok",
+        "foryou",
+        "fyp",
+        "viralvideo"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718902591299538190",
+      "url": "https://www.tiktok.com/@.lmkoo/video/7718902591299538190",
+      "caption": "#myheroacademia #deku",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0hfkLGCjIHg6QAxvfII9oEADA9ARnACPWeQtA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=srV%2BmQ27DcmGrASSOrfmQEEzZ9E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": ".lmkoo",
+      "authorName": "leo",
+      "authorFollowers": 22300,
+      "views": 587200,
+      "likes": 171900,
+      "comments": 251,
+      "shares": 13000,
+      "durationSec": null,
+      "postedAt": "2026-12-13T21:24:42.000Z",
+      "hashtags": [
+        "myheroacademia",
+        "deku"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7705516951497395470",
+      "url": "https://www.tiktok.com/@toletole_meimei/video/7705516951497395470",
+      "caption": "Would you like to kiss Meimei's right foot?#meimeicat #meimei #toletole",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ow7dIy7AJehAAfAZxwgawB157Qed9BeCcxfAfAf~tplv-tiktokx-origin.image?dr=9636&x-expires=1798556400&x-signature=3bymJhnCtnr3dllIaRkHQLPkunw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+      "author": "toletole_meimei",
+      "authorName": "toletole_meimei",
+      "authorFollowers": 941800,
+      "views": 718300,
+      "likes": 112800,
+      "comments": 832,
+      "shares": 23000,
+      "durationSec": null,
+      "postedAt": "2026-11-07T19:41:47.000Z",
+      "hashtags": [
+        "meimeicat",
+        "meimei",
+        "toletole"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723504734488841490",
+      "url": "https://www.tiktok.com/@mitch_estpelmeni/video/7723504734488841490",
+      "caption": "чуть обыграла тренд #крипипаста #bendrowned #bendrownedcreepypasta #game",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYL1rAzWXA7fDsxAI3esAjZE4jveIPHAI0EAEG~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=f427602a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798455600&x-signature=EDWkiHaMYe0cQlP4S8EQwfcuIuk%3D",
+      "author": "mitch_estpelmeni",
+      "authorName": "Митч",
+      "authorFollowers": null,
+      "views": 159340,
+      "likes": 72063,
+      "comments": 207,
+      "shares": 3951,
+      "durationSec": null,
+      "postedAt": "2026-12-26T07:03:27.000Z",
+      "hashtags": [
+        "крипипаста",
+        "bendrowned",
+        "bendrownedcreepypasta",
+        "game"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723537813085424935",
+      "url": "https://www.tiktok.com/@someones_mystery/video/7723537813085424935",
+      "caption": "La sayona - DONT LIE #folklore #animation #sayona #myth #creepypasta",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o0PILCLXBQGfvIAAloAgejINWfg5jUZGMAWwCF~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=7fcc2b3b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798455600&x-signature=ZIUxJeBZW69J1fUL2oibH1s%2F6AA%3D",
+      "author": "someones_mystery",
+      "authorName": "SomeOnesMystery",
+      "authorFollowers": null,
+      "views": 621592,
+      "likes": 71860,
+      "comments": 197,
+      "shares": 2933,
+      "durationSec": null,
+      "postedAt": "2026-12-26T09:11:35.000Z",
+      "hashtags": [
+        "folklore",
+        "animation",
+        "sayona",
+        "myth",
+        "creepypasta"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724063920821898497",
+      "url": "https://www.tiktok.com/@n3crosi/video/7724063920821898497",
+      "caption": "#JEFFTHEKILLER #creepypasta #jeff #fyp #추천추천추천추천추천추천추천추천추천추천",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQAmAeeEGDBWLAdIRiIxsbIpYE4QGowArDjfaA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=d8efbb1a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798455600&x-signature=bn6KW95bWGrx0h9fZM6e1R3xMZo%3D",
+      "author": "n3crosi",
+      "authorName": "가담항설",
+      "authorFollowers": null,
+      "views": 115580,
+      "likes": 59600,
+      "comments": 381,
+      "shares": 8344,
+      "durationSec": null,
+      "postedAt": "2026-12-27T19:13:14.000Z",
+      "hashtags": [
+        "jeffthekiller",
+        "creepypasta",
+        "jeff",
+        "fyp",
+        "추천추천추천추천추천추천추천추천추천추천"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724015039744707879",
+      "url": "https://www.tiktok.com/@someones_mystery/video/7724015039744707879",
+      "caption": "The SELKIE #folklore #animation #creepypasta #selkie #myth",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oohaC0EJAx0pAIADiiTPzIEG3dNVAlBBKAE6g~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=65191def&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798455600&x-signature=DrqtcZe%2B5Cym7EIw5KKPs3JtwIw%3D",
+      "author": "someones_mystery",
+      "authorName": "SomeOnesMystery",
+      "authorFollowers": null,
+      "views": 566708,
+      "likes": 51750,
+      "comments": 173,
+      "shares": 1473,
+      "durationSec": null,
+      "postedAt": "2026-12-27T16:03:21.000Z",
+      "hashtags": [
+        "folklore",
+        "animation",
+        "creepypasta",
+        "selkie",
+        "myth"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
