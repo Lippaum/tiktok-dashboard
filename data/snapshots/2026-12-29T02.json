@@ -1,0 +1,277 @@
+{
+  "collectedAt": "2026-12-29T02:52:05.802Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "narracao",
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "narracao",
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7713618989406113037",
+      "url": "https://www.tiktok.com/@user90574245800018/video/7713618989406113037",
+      "caption": "8 WEEKS IN A CAST FINALLY OVER?! 🦵🩹#castremoval #brokenleg #recoveryjourney #familyvlog #healingprocess",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oE2eRW2UfACJBjDvI7wMeTIAEFjlIGhY2qEII2~tplv-tiktokx-origin.image?dr=9636&x-expires=1798653600&x-signature=5W7iEQCWYurepuKs8Hrvc6uV9ag%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "user90574245800018",
+      "authorName": "user90574245842431",
+      "authorFollowers": 12000,
+      "views": 176700,
+      "likes": 2670,
+      "comments": 33,
+      "shares": 45,
+      "durationSec": null,
+      "postedAt": "2026-11-29T15:41:43.000Z",
+      "hashtags": [
+        "castremoval",
+        "brokenleg",
+        "recoveryjourney",
+        "familyvlog",
+        "healingprocess"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718746890124152077",
+      "url": "https://www.tiktok.com/@alexyisbeauty/video/7718746890124152077",
+      "caption": "POV: You finally stopped fighting for those extra inches and started learning how to RETAIN them! 😭💕   From shoulder length jail to waist length hair. Consistency, patience, and a good hair care routine changed EVERYTHING. If growing long, thick, healthy hair is on your vision board, consider this your sign to take your hair care routine seriously. 🌱 We’re not just growing hair over here… WE’RE KEEPING THE LENGTH! 😍 Comment GROW if you’re ready for your waist length era! 👇🏽 #alexyisbeauty #fyp #naturalhairjourney #NaturalHairCare #hairgrowthoil",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oEPIkFDrjIH8QQAPz8EIEfEAfACA8vAkPWfu0A~tplv-tiktokx-dmt-logom:tos-useast5-i-0068-tx/oc8ISfP8sA5jDJAQAIjEAOEkfHPFI0n5WafxAA.image?dr=9634&x-expires=1798653600&x-signature=92h9hHexsW2GFBO5el9FfDdAlvw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "alexyisbeauty",
+      "authorName": "Alexyis Beauty",
+      "authorFollowers": 222600,
+      "views": 312500,
+      "likes": 15200,
+      "comments": 2284,
+      "shares": 2447,
+      "durationSec": null,
+      "postedAt": "2026-12-13T11:21:53.000Z",
+      "hashtags": [
+        "alexyisbeauty",
+        "fyp",
+        "naturalhairjourney",
+        "naturalhaircare",
+        "hairgrowthoil"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715251345724361997",
+      "url": "https://www.tiktok.com/@qwer48358/video/7715251345724361997",
+      "caption": "Winter is strangely interesting #ASMR#straykids#usa#asmrvideo#satisfyingsounds",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/osIUUghFS4boIzPiYE8BsgBviaDoAx4EIYIh1~tplv-tiktokx-origin.image?dr=9636&x-expires=1798653600&x-signature=1lbIdgQuWBCPvbUpMHB9%2B9ziIY0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "qwer48358",
+      "authorName": "qwer",
+      "authorFollowers": 11200,
+      "views": 214700,
+      "likes": 6630,
+      "comments": 55,
+      "shares": 2347,
+      "durationSec": null,
+      "postedAt": "2026-12-04T01:15:49.000Z",
+      "hashtags": [
+        "asmr",
+        "straykids",
+        "usa",
+        "asmrvideo",
+        "satisfyingsounds"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722613085692857618",
+      "url": "https://www.tiktok.com/@mysecretswim/video/7722613085692857618",
+      "caption": "So what do you choose? #periodswimwear #periodbikini #period #relatable #mysecretswim",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocBOs7f3A2qh1iACnc8BAdOGilIAOEpwI0AAsI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798653600&x-signature=OpziT21pnf2AfnoYJI2x%2BMKYVeI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "mysecretswim",
+      "authorName": "mysecretswim",
+      "authorFollowers": 408400,
+      "views": 2300000,
+      "likes": 122000,
+      "comments": 715,
+      "shares": 4123,
+      "durationSec": null,
+      "postedAt": "2026-12-23T21:23:09.000Z",
+      "hashtags": [
+        "periodswimwear",
+        "periodbikini",
+        "period",
+        "relatable",
+        "mysecretswim"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722468369882041631",
+      "url": "https://www.tiktok.com/@pkwncmju/video/7722468369882041631",
+      "caption": "They said he couldn't become a hero… Now look at him. 🔥💥 #MyHeroAcademia #BokuNoHeroAcademia #MHA #MyHeroAcademiaEdit #AnimeFight",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/ooDAuE4BvJuR8z9mAadrjEcVFBr3iiyDIdBCO~tplv-tiktokx-origin.image?dr=9636&x-expires=1798653600&x-signature=wlOQeAPfFiDmEImfWINZu9UmSQ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "pkwncmju",
+      "authorName": "pkwncmju",
+      "authorFollowers": 12600,
+      "views": 127100,
+      "likes": 4104,
+      "comments": 120,
+      "shares": 318,
+      "durationSec": null,
+      "postedAt": "2026-12-23T12:01:37.000Z",
+      "hashtags": [
+        "myheroacademia",
+        "bokunoheroacademia",
+        "mha",
+        "myheroacademiaedit",
+        "animefight"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722262448828402964",
+      "url": "https://www.tiktok.com/@o.automobilista/video/7722262448828402964",
+      "caption": "O ano era 2025 e Robert Kubica fazia história em Le Mans. 🏆 Narração lendária: Geferson Kern. #lemans #kubica #f1edit #ferrarif1 #motivacion",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oANLQEFQNnc0zj3VBIDAQyK1RlrgfBhE2vEcfI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=6d3ef7a4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798531200&x-signature=g5p87sr%2BX2aUSP8Wfz7EvFfqUF4%3D",
+      "author": "o.automobilista",
+      "authorName": "Eric | O Automobilista",
+      "authorFollowers": null,
+      "views": 145754,
+      "likes": 39394,
+      "comments": 177,
+      "shares": 2393,
+      "durationSec": null,
+      "postedAt": "2026-12-22T22:42:26.000Z",
+      "hashtags": [
+        "lemans",
+        "kubica",
+        "f1edit",
+        "ferrarif1",
+        "motivacion"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723636336217017620",
+      "url": "https://www.tiktok.com/@jaunnzin/video/7723636336217017620",
+      "caption": "Que isso Kaio Jorge ? 😳 . . . #futebol #selecaobrasileira #copadobrasil #narracao #futebolbrasileiro",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/og9EzLCAEFaQABcVer4nR1gdsEI1fBbDIv3nFs~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=6b2679c9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798531200&x-signature=1SNdC484I%2BrXCBm83cMGW9mwwt4%3D",
+      "author": "jaunnzin",
+      "authorName": "Jãunn 🏆",
+      "authorFollowers": null,
+      "views": 98856,
+      "likes": 24264,
+      "comments": 57,
+      "shares": 906,
+      "durationSec": null,
+      "postedAt": "2026-12-27T21:00:00.000Z",
+      "hashtags": [
+        "futebol",
+        "selecaobrasileira",
+        "copadobrasil",
+        "narracao",
+        "futebolbrasileiro"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723727662518177044",
+      "url": "https://www.tiktok.com/@leton_da.start/video/7723727662518177044",
+      "caption": "Fiquei preso no comércio 😂 #humor #narracaoengracada #chuva",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8A6IitUSzYVBMBAxVRawiEGVIDAManRDIiPX~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=95f80b07&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798531200&x-signature=6oqMRH74yDzHhTye0WNtQcHv4qo%3D",
+      "author": "leton_da.start",
+      "authorName": "leton_da_start",
+      "authorFollowers": null,
+      "views": 39542,
+      "likes": 8109,
+      "comments": 132,
+      "shares": 71,
+      "durationSec": null,
+      "postedAt": "2026-12-26T21:28:18.000Z",
+      "hashtags": [
+        "humor",
+        "narracaoengracada",
+        "chuva"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722338170532089109",
+      "url": "https://www.tiktok.com/@petlua1/video/7722338170532089109",
+      "caption": "Deixado com cama e tigela num parque: a transformação que viralizou Essa história me tocara tanto que eu precisei trazer aqui para vocês — lembrando que eu não participei do resgate, estou apenas recontando o que aconteceu com a equipe da Pippy's Pals Rescue. Ver um filhote tão pequeno passar de um canto esquecido para um banho quentinho, carinho e um pijama limpo muda o dia de qualquer pessoa. O que mais te marcou nessa transformação? Se você gosta de histórias narradas assim com esse ritmo calmo, dá uma olhada no perfil e acompanha as próximas — eu sempre trago relatos reais de cuidado e recomeço por aqui. #HistoriasReais #TransformacaoPet #CachorrosFofos #VidaDePet #narracao",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osIRGUrA0vpjHlsrDBIZoKFcZGEBfgf4EQEhgc~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=199aad70&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798531200&x-signature=6NL9hLt28aQrJKDOLro%2FWRVtfZY%3D",
+      "author": "petlua1",
+      "authorName": "Lua",
+      "authorFollowers": null,
+      "views": 51277,
+      "likes": 5886,
+      "comments": 310,
+      "shares": 67,
+      "durationSec": null,
+      "postedAt": "2026-12-23T10:30:00.000Z",
+      "hashtags": [
+        "historiasreais",
+        "transformacaopet",
+        "cachorrosfofos",
+        "vidadepet",
+        "narracao"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
