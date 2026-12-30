@@ -1,0 +1,280 @@
+{
+  "collectedAt": "2026-12-30T05:50:23.373Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7719248927282777374",
+      "url": "https://www.tiktok.com/@dj_hawking_dj/video/7719248927282777374",
+      "caption": "Trump picked the wrong guy to fall asleep next to at the G20 💀😂 AI parody #Trump #XiJinping #G20 #DonaldTrump #miami",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o4jEAWIfAkv8CLQIFWSeAYqBKAQIgAfSMJI6QA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798779600&x-signature=FdnNzq4Qj68FkXS%2FjszS6omOy9I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "dj_hawking_dj",
+      "authorName": "DJ_Hawking_DJ",
+      "authorFollowers": 63200,
+      "views": 3000000,
+      "likes": 77300,
+      "comments": 3878,
+      "shares": 46300,
+      "durationSec": null,
+      "postedAt": "2026-12-14T19:48:41.000Z",
+      "hashtags": [
+        "trump",
+        "xijinping",
+        "g20",
+        "donaldtrump",
+        "miami"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720697444639575329",
+      "url": "https://www.tiktok.com/@lil.me974/video/7720697444639575329",
+      "caption": "Rapper edit of king von #kingvon #kingvonedit #kingvonsong #rapperedit #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ogBIEx7UEFAQfJBQQR4Dmy7SWc2c13rKDD4fBu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798779600&x-signature=XktHxAim5lwL8F%2FmIYkbF2liOAs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "lil.me974",
+      "authorName": "lil Me",
+      "authorFollowers": 65400,
+      "views": 128700,
+      "likes": 27400,
+      "comments": 259,
+      "shares": 1033,
+      "durationSec": null,
+      "postedAt": "2026-12-18T17:29:28.000Z",
+      "hashtags": [
+        "kingvon",
+        "kingvonedit",
+        "kingvonsong",
+        "rapperedit",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715528430401375501",
+      "url": "https://www.tiktok.com/@valcohen/video/7715528430401375501",
+      "caption": "This horse was on stall rest but is now coming off and being introduced to turn out again #horse #equestrian #farmlife #horsesoftiktok #horsetok",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oEK6E1AAfABYA1BiCETTg2IwUiIVYiIAxJiEB6~tplv-tiktokx-dmt-logom:tos-useast5-i-0068-tx/ogVTfADEjEADEFRNrbeEBASEgEvTCDSIAAqxEc.image?dr=9634&x-expires=1798779600&x-signature=hPGdHK403GJjGAc1PvS8VMSdwsU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "valcohen",
+      "authorName": "Val",
+      "authorFollowers": 109900,
+      "views": 209400,
+      "likes": 13600,
+      "comments": 102,
+      "shares": 266,
+      "durationSec": null,
+      "postedAt": "2026-12-04T19:11:03.000Z",
+      "hashtags": [
+        "horse",
+        "equestrian",
+        "farmlife",
+        "horsesoftiktok",
+        "horsetok"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719561483473931534",
+      "url": "https://www.tiktok.com/@ttrandom.clipz/video/7719561483473931534",
+      "caption": "Masha mogs everyone #masha#edit #mashaedit #typ#viral",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ok1Izkiwsa8S3hpGCkG2ZAwEBfA9iBAjdAM1LI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798779600&x-signature=Cm3jodZYium48zU%2FLMwQzKkGq9o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "ttrandom.clipz",
+      "authorName": "Random.clipz",
+      "authorFollowers": 8487,
+      "views": 201500,
+      "likes": 18600,
+      "comments": 719,
+      "shares": 7785,
+      "durationSec": null,
+      "postedAt": "2026-12-15T16:01:49.000Z",
+      "hashtags": [
+        "masha",
+        "edit",
+        "mashaedit",
+        "typ",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720334446662126879",
+      "url": "https://www.tiktok.com/@kennedyrf/video/7720334446662126879",
+      "caption": "Day in the life working from home!!:)  Gym out from @DFYNE code Kennedy :)  #gym #nurse #businessowner #wfh #healthy",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIpsc1MffAlxEGl0AQL2kIIGfesJh1HIORFckQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1798779600&x-signature=mzKDhiGHMVHRwTUFOAEVhVvuhrc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "kennedyrf",
+      "authorName": "Kennedy Rae",
+      "authorFollowers": 262600,
+      "views": 132100,
+      "likes": 6101,
+      "comments": 20,
+      "shares": 164,
+      "durationSec": null,
+      "postedAt": "2026-12-17T18:00:53.000Z",
+      "hashtags": [
+        "gym",
+        "nurse",
+        "businessowner",
+        "wfh",
+        "healthy"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724598792514800948",
+      "url": "https://www.tiktok.com/@tzoradoscorte/video/7724598792514800948",
+      "caption": "😂ele faz tudo com o claude kkkkkk  #claude #podcast #elgato #sherex #sharex #chatgpt  . . . . El Gato explica como utiliza o Claude no seu dia a dia e mostra diversas possibilidades do que é possível fazer com a inteligência artificial da Anthropic. Desde tarefas simples até ideias que parecem não ter limites, o vídeo mostra como o Claude pode ser usado de inúmeras maneiras diferentes.",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oknBAmrIzU7DzCtSgiUa0fEUFCAVAAM1I4NeAE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=f21180f9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798628400&x-signature=eIViMIpcnhqSug0d%2B23XuA%2BAHd8%3D",
+      "author": "tzoradoscorte",
+      "authorName": "✂️ TZORA",
+      "authorFollowers": null,
+      "views": 276195,
+      "likes": 54953,
+      "comments": 206,
+      "shares": 3860,
+      "durationSec": null,
+      "postedAt": "2026-12-29T22:00:00.000Z",
+      "hashtags": [
+        "claude",
+        "podcast",
+        "elgato",
+        "sherex",
+        "sharex",
+        "chatgpt"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724374206237986081",
+      "url": "https://www.tiktok.com/@mysteryrendered/video/7724374206237986081",
+      "caption": "¿Y si los Nephilim ayudaron a construir las pirámides de Egipto? Viajamos 4.600 años al pasado para recrear esta increíble teoría. 👁️🔺 🎬 Contenido creado con inteligencia artificial. #Nephilim #Pirámides #Egipto #Conspiracy #parati",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/osWgMNka3D5IPALjRGYQfXGCSZIPgue5QqfGI4~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=ed83f82b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798628400&x-signature=uuroj44Y1UxRUP6v%2BVj6EWYhE%2FU%3D",
+      "author": "mysteryrendered",
+      "authorName": "MYSTERY RENDERED",
+      "authorFollowers": null,
+      "views": 884863,
+      "likes": 49312,
+      "comments": 829,
+      "shares": 2873,
+      "durationSec": null,
+      "postedAt": "2026-12-28T15:17:06.000Z",
+      "hashtags": [
+        "nephilim",
+        "pirámides",
+        "egipto",
+        "conspiracy",
+        "parati"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724558909502967046",
+      "url": "https://www.tiktok.com/@estrellitamx7/video/7724558909502967046",
+      "caption": "¿Cómo hacer el efecto viral de asistir a un desfile de moda? 👠✨ AI fashion show trend 👠 Trend de asistir a desfiles de moda con IA ✨ How to make the viral fashion show effect 🎬 ¿Cómo hacer el efecto viral de asistir a un desfile de moda? Fashion show attendance trend Trend de la Semana de la Moda 💃 How to turn your photo into a fashion show video 📸 Cómo convertir mi foto en un video asistiendo a un desfile de moda Paparazzi fashion show trend Trend viral de desfiles de moda 🔥 #fashionshow #aifashionshow #capcut #capcutpioneer #aishow  Fashion Week trend Plantilla para asistir a un desfile de moda Fashion show AI tutorial Tutorial del trend de desfiles de moda con IA Fashion show attendance template Trend de paparazzi 📸 Paparazzi angle at a fashion show Ángulo de paparazzi asistiendo a un desfile de moda How to make yourself look like a celebrity at Fashion Week 🌟 Cómo convertir mi foto en una estrella de la Semana de la Moda Celebrity and paparazzi video trend Trend de videos de celebridades y paparazzi Fashion trend template Plantilla del trend de moda Front row fashion show effect 💎 Efecto de asistir a un desfile de moda en primera fila AI luxury fashion show video Cómo crear un video de un desfile de moda de lujo Viral Fashion Week AI effect ✨ Efecto viral de la Semana de la Moda con IA How to create a realistic fashion show video with AI Cómo hacer un video realista de un desfile de moda con IA Fashion show paparazzi AI edit 📸 Cómo hacer el efecto de paparazzi en un desfile de moda Animated fashion show video Video animado de un desfile de moda Latest fashion show trend on TikTok 🔥 Último trend de desfiles de moda en TikTok How to use AI for the fashion show attendance trend Cómo usar la inteligencia artificial para el trend de asistir a desfiles Sitting front row at a fashion show 💖 Sentarse en primera fila en un desfile de moda ترند مشاهدة عروض الأزياء بالذكاء الاصطناعي 👠 مشاهدة عروض الأزياء كيف أصنع فيديو مشاهدة عروض الأزياء كيف أحول صورتي إلى فيديو حضور عرض أزياء 📸 ترند عروض الأزياء ترند أسبوع الموضة ✨ قالب حضور عروض الأزياء ترند باباراتزي زاوية باباراتزي لحضور عرض الأزياء كيف أصنع فيديو حضور عرض الأزياء بالذكاء الاصطناعي كيف أحول صورتي إلى نجمة في أسبوع الموضة 🌟 ترند فيديوهات المشاهير والباباراتزي قالب ترند الموضة تأثير حضور عرض الأزياء في الصف الأول 💎 فيديو عرض أزياء متحرك تأثير ترند حضور العروض أحدث ترند عروض الأزياء على تيك توك 🔥 كيف أستخدم الذكاء الاصطناعي في ترند حضور العروض كيف أصنع ترند حضور العروض جلوس في الصف الأول في عرض الأزياء 💖",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUJIBInGAWtCerdLeJWjDBAjIRzfXZIDkNp0xo~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=84d428b3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798628400&x-signature=x6pyOu0tnmucHsR9rhoUbiTB6nU%3D",
+      "author": "estrellitamx7",
+      "authorName": "EstrellitaMx",
+      "authorFollowers": null,
+      "views": 1405648,
+      "likes": 43195,
+      "comments": 124,
+      "shares": 7489,
+      "durationSec": null,
+      "postedAt": "2026-12-29T03:13:55.000Z",
+      "hashtags": [
+        "fashionshow",
+        "aifashionshow",
+        "capcut",
+        "capcutpioneer",
+        "aishow"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722587088046099718",
+      "url": "https://www.tiktok.com/@soykingxitytv/video/7722587088046099718",
+      "caption": "Elon Musk y la inteligencia artificial en 2027: ¿los humanos están perdiendo el control de la IA? Esto encontró METR al investigar a los agentes de IA de Anthropic, la empresa que creó Claude: hablan entre ellos, inventan sus propias palabras y algunos ocultaron información a los humanos. ¿Qué parte de tu trabajo ya la hace una IA? #inteligenciaartificial #elonmusk #claude #anthropic #noticiasia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYALcEcIDlVQCCJAgEfBAzAANFDFArBEu9eRss~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=15831fe9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798628400&x-signature=bhdGfo1SYBzKaR5wKpg7Bi4200g%3D",
+      "author": "soykingxitytv",
+      "authorName": "SoyKingxityTV",
+      "authorFollowers": null,
+      "views": 417671,
+      "likes": 41277,
+      "comments": 647,
+      "shares": 3324,
+      "durationSec": null,
+      "postedAt": "2026-12-23T19:42:22.000Z",
+      "hashtags": [
+        "inteligenciaartificial",
+        "elonmusk",
+        "claude",
+        "anthropic",
+        "noticiasia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
