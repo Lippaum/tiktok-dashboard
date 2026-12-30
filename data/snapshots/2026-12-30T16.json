@@ -1,0 +1,276 @@
+{
+  "collectedAt": "2026-12-30T16:14:49.686Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "curiosidades",
+    "fatoscuriosos",
+    "creepypasta",
+    "historiareal",
+    "conversasfakes"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "curiosidades",
+          "fatoscuriosos",
+          "creepypasta",
+          "historiareal",
+          "conversasfakes"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7719248927282777374",
+      "url": "https://www.tiktok.com/@dj_hawking_dj/video/7719248927282777374",
+      "caption": "Trump picked the wrong guy to fall asleep next to at the G20 💀😂 AI parody #Trump #XiJinping #G20 #DonaldTrump #miami",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o4jEAWIfAkv8CLQIFWSeAYqBKAQIgAfSMJI6QA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798779600&x-signature=FdnNzq4Qj68FkXS%2FjszS6omOy9I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "dj_hawking_dj",
+      "authorName": "DJ_Hawking_DJ",
+      "authorFollowers": 63200,
+      "views": 3000000,
+      "likes": 77300,
+      "comments": 3878,
+      "shares": 46300,
+      "durationSec": null,
+      "postedAt": "2026-12-14T19:48:41.000Z",
+      "hashtags": [
+        "trump",
+        "xijinping",
+        "g20",
+        "donaldtrump",
+        "miami"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720697444639575329",
+      "url": "https://www.tiktok.com/@lil.me974/video/7720697444639575329",
+      "caption": "Rapper edit of king von #kingvon #kingvonedit #kingvonsong #rapperedit #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ogBIEx7UEFAQfJBQQR4Dmy7SWc2c13rKDD4fBu~tplv-tiktokx-origin.image?dr=9636&x-expires=1798779600&x-signature=XktHxAim5lwL8F%2FmIYkbF2liOAs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "lil.me974",
+      "authorName": "lil Me",
+      "authorFollowers": 65400,
+      "views": 128700,
+      "likes": 27400,
+      "comments": 259,
+      "shares": 1033,
+      "durationSec": null,
+      "postedAt": "2026-12-18T17:29:28.000Z",
+      "hashtags": [
+        "kingvon",
+        "kingvonedit",
+        "kingvonsong",
+        "rapperedit",
+        "fyp"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7715528430401375501",
+      "url": "https://www.tiktok.com/@valcohen/video/7715528430401375501",
+      "caption": "This horse was on stall rest but is now coming off and being introduced to turn out again #horse #equestrian #farmlife #horsesoftiktok #horsetok",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oEK6E1AAfABYA1BiCETTg2IwUiIVYiIAxJiEB6~tplv-tiktokx-dmt-logom:tos-useast5-i-0068-tx/ogVTfADEjEADEFRNrbeEBASEgEvTCDSIAAqxEc.image?dr=9634&x-expires=1798779600&x-signature=hPGdHK403GJjGAc1PvS8VMSdwsU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "valcohen",
+      "authorName": "Val",
+      "authorFollowers": 109900,
+      "views": 209400,
+      "likes": 13600,
+      "comments": 102,
+      "shares": 266,
+      "durationSec": null,
+      "postedAt": "2026-12-04T19:11:03.000Z",
+      "hashtags": [
+        "horse",
+        "equestrian",
+        "farmlife",
+        "horsesoftiktok",
+        "horsetok"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719561483473931534",
+      "url": "https://www.tiktok.com/@ttrandom.clipz/video/7719561483473931534",
+      "caption": "Masha mogs everyone #masha#edit #mashaedit #typ#viral",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ok1Izkiwsa8S3hpGCkG2ZAwEBfA9iBAjdAM1LI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798779600&x-signature=Cm3jodZYium48zU%2FLMwQzKkGq9o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "ttrandom.clipz",
+      "authorName": "Random.clipz",
+      "authorFollowers": 8487,
+      "views": 201500,
+      "likes": 18600,
+      "comments": 719,
+      "shares": 7785,
+      "durationSec": null,
+      "postedAt": "2026-12-15T16:01:49.000Z",
+      "hashtags": [
+        "masha",
+        "edit",
+        "mashaedit",
+        "typ",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720334446662126879",
+      "url": "https://www.tiktok.com/@kennedyrf/video/7720334446662126879",
+      "caption": "Day in the life working from home!!:)  Gym out from @DFYNE code Kennedy :)  #gym #nurse #businessowner #wfh #healthy",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIpsc1MffAlxEGl0AQL2kIIGfesJh1HIORFckQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1798779600&x-signature=mzKDhiGHMVHRwTUFOAEVhVvuhrc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "kennedyrf",
+      "authorName": "Kennedy Rae",
+      "authorFollowers": 262600,
+      "views": 132100,
+      "likes": 6101,
+      "comments": 20,
+      "shares": 164,
+      "durationSec": null,
+      "postedAt": "2026-12-17T18:00:53.000Z",
+      "hashtags": [
+        "gym",
+        "nurse",
+        "businessowner",
+        "wfh",
+        "healthy"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723993938939366674",
+      "url": "https://www.tiktok.com/@1tsluska/video/7723993938939366674",
+      "caption": "8 coisas vão acontecer no céu de 2027 e a primeira é dia 3😳🌌 #eclipse #espaço #astronomia #ceu #curiosidades",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMJBAcIfAxT1iAAwEH5YIIyBwiKCOGAqrimbIA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=e4c083db&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798668000&x-signature=%2BfDrx1Euk4NE3Xgu9k8BtFC4s2U%3D",
+      "author": "1tsluska",
+      "authorName": "Remember",
+      "authorFollowers": null,
+      "views": 1818910,
+      "likes": 143417,
+      "comments": 1305,
+      "shares": 78374,
+      "durationSec": null,
+      "postedAt": "2026-12-27T14:41:34.000Z",
+      "hashtags": [
+        "eclipse",
+        "espaço",
+        "astronomia",
+        "ceu",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722915864365780232",
+      "url": "https://www.tiktok.com/@severinoexplica/video/7722915864365780232",
+      "caption": "Você sabia que a girafa tem só 7 ossos no pescoço? É a mesma quantidade que eu e você, só que cada um deles chega a uns 25 centímetros. E como a cabeça fica lá no alto, o coração dela tem a parede bem grossa e trabalha com o dobro da nossa pressão, pro sangue conseguir subir. Já a pele das pernas é apertada igual meia de compressão, pra elas não incharem. Até a língua tem motivo: são quase 45 centímetros, pra pegar a folha no meio dos espinhos. Deus pensou em cada detalhe 🦒 Qual bicho eu monto no próximo? Comenta aí 👇 #girafa #animais #curiosidades #vocesabia #natureza",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okAiAlIU1ABBPTYAAEyMFTAxvwb91cOBhtaEi~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=220c3736&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798668000&x-signature=cY0GySQuLoxp678sGo7OoHGrAUs%3D",
+      "author": "severinoexplica",
+      "authorName": "Severino Explica!",
+      "authorFollowers": null,
+      "views": 785421,
+      "likes": 79814,
+      "comments": 1673,
+      "shares": 1255,
+      "durationSec": null,
+      "postedAt": "2026-12-24T16:58:01.000Z",
+      "hashtags": [
+        "girafa",
+        "animais",
+        "curiosidades",
+        "vocesabia",
+        "natureza"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723630142739811585",
+      "url": "https://www.tiktok.com/@tudoemexplicacao/video/7723630142739811585",
+      "caption": "Cabelo ondulado #cabelo #explicando #curiosidades #ondulado #paravoce",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osQRLAjIQDA8QgCfAWAAfgjwoEXETsXM7fSFtG~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=00e2f736&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798668000&x-signature=Es7jfntQahHIS%2BKHOwuJ9pa4e3o%3D",
+      "author": "tudoemexplicacao",
+      "authorName": "tudoemexplicacao",
+      "authorFollowers": null,
+      "views": 151131,
+      "likes": 21481,
+      "comments": 631,
+      "shares": 1142,
+      "durationSec": null,
+      "postedAt": "2026-12-26T15:09:51.000Z",
+      "hashtags": [
+        "cabelo",
+        "explicando",
+        "curiosidades",
+        "ondulado",
+        "paravoce"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723781751306243380",
+      "url": "https://www.tiktok.com/@jeffeteremanuell/video/7723781751306243380",
+      "caption": "#canhoto #curiosidades",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQnDxGeGDQZVcgiJAlFGUbRUDBf0rsBQEPgvEM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=60d98185&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798668000&x-signature=7bbfG8yGsEU6A8sfY7NxVEeb0xg%3D",
+      "author": "jeffeteremanuell",
+      "authorName": "jeffeteremanuell",
+      "authorFollowers": null,
+      "views": 45361,
+      "likes": 2712,
+      "comments": 140,
+      "shares": 89,
+      "durationSec": null,
+      "postedAt": "2026-12-27T00:58:14.000Z",
+      "hashtags": [
+        "canhoto",
+        "curiosidades"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
