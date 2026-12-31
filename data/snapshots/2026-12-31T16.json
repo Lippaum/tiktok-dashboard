@@ -1,0 +1,262 @@
+{
+  "collectedAt": "2026-12-31T16:12:31.368Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=D5N1U9HwhGfBHNEgBnjxA%2BGZMQw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 1100000,
+      "likes": 114600,
+      "comments": 195,
+      "shares": 2088,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718009024104467734",
+      "url": "https://www.tiktok.com/@kids_mingle/video/7718009024104467734",
+      "caption": "Kid's Playing and Ride #فين_النونو #creatorsearchinsights #KidsCartoon #kidstiktok #KidsMingle",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8WyIf3HHDeI7ALjqLRQhLNCMNIgAWeID1wGIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=P3xEyh9bXda1h8QvG6TeeTGnjCc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "kids_mingle",
+      "authorName": "Kids_Mingle",
+      "authorFollowers": 104400,
+      "views": 313000,
+      "likes": 11000,
+      "comments": 176,
+      "shares": 706,
+      "durationSec": null,
+      "postedAt": "2026-12-11T11:36:58.000Z",
+      "hashtags": [
+        "فين_النونو",
+        "creatorsearchinsights",
+        "kidscartoon",
+        "kidstiktok",
+        "kidsmingle"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721207203453062452",
+      "url": "https://www.tiktok.com/@sarahjohnstonfit/video/7721207203453062452",
+      "caption": "December outfit ideas! 💛🎁 Outfit details:  SHEIN Fit Check Challenge! Search PP5BZ on SHEIN to shop my exact looks and get extra discounts!☺️ Coupon code: sarahjohnstonfit5900 Product ID’s: Store Name:Poéselle 🆔 40119816 🔗 https://shein.top/d888sry Store Name:MISSGUIDED 🆔 44139265 🔗 https://shein.top/exf4nlz Store Name:INAWLY 🆔 185060276 🔗 https://shein.top/hv9ivbp Store Name:Modelyn 🆔 42204349 🔗 https://shein.top/d888qnw Store Name:Dazy Weekend 🆔 20301696 🔗 https://shein.top/dbgbgsk Store Name:Amplova 🆔 137526371 🔗 https://shein.top/exf4kfw Store Name:LYSMO 🆔 337075824 🔗 https://shein.top/gkgemga @SHEIN @SHEIN CANADA  #SHEINtrends #ad",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEFaFYcPYn9XGRCTiisPyII2zPPyyWBBPAEmA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=jKErCGxbyG6a0XSdSRy5QLhnAsE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "sarahjohnstonfit",
+      "authorName": "Sarah Johnston",
+      "authorFollowers": 2100000,
+      "views": 148100,
+      "likes": 3873,
+      "comments": 79,
+      "shares": 462,
+      "durationSec": null,
+      "postedAt": "2026-12-20T02:27:38.000Z",
+      "hashtags": [
+        "sheintrends",
+        "ad"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719561483473931534",
+      "url": "https://www.tiktok.com/@ttrandom.clipz/video/7719561483473931534",
+      "caption": "Masha mogs everyone #masha#edit #mashaedit #typ#viral",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ok1Izkiwsa8S3hpGCkG2ZAwEBfA9iBAjdAM1LI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=iKLi9byDr7YjsVL4NuOcyoCnxOw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "ttrandom.clipz",
+      "authorName": "Random.clipz",
+      "authorFollowers": 8541,
+      "views": 204200,
+      "likes": 18800,
+      "comments": 727,
+      "shares": 7847,
+      "durationSec": null,
+      "postedAt": "2026-12-15T16:01:49.000Z",
+      "hashtags": [
+        "masha",
+        "edit",
+        "mashaedit",
+        "typ",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717864808888028434",
+      "url": "https://www.tiktok.com/@_rumi49/video/7717864808888028434",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooRwbB22AldQdDmrk1UFEyiGQByf9gG2fgDuEj~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=MYRM4z9fI1ooEzsLEYAz%2F4i6OLM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "_rumi49",
+      "authorName": "rumi",
+      "authorFollowers": 206200,
+      "views": 890800,
+      "likes": 246900,
+      "comments": 679,
+      "shares": 23300,
+      "durationSec": null,
+      "postedAt": "2026-12-11T02:17:19.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723383454301293845",
+      "url": "https://www.tiktok.com/@ultimosavepovbr/video/7723383454301293845",
+      "caption": "Meu marido engoliu minha neta. Eu tinha até o galo cantar pra tirar ela de lá. Naquela noite o quibungo engoliu minha neta. Se ela não saísse antes do galo cantar, virava quibungo também. Parte 2 de \"Não fica atrás dele\": agora quem conta é a vó. Você trocaria sua aliança de 50 anos pra salvar seu neto? História fictícia inspirada na lenda do Quibungo. Tô fazendo um jogo de terror: HOMEM DO SACO. A lista da demo grátis tá no link da bio. #terror #historiadeterror #terrorbrasileiro #quibungo #folclorebrasileiro",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooAiwtyfVrE6BcB3CEDdNhFvAG4LgAiIS1eAQC~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=1a0d0cbd&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798754400&x-signature=r89jLk5uDOCNP%2BANcVewvUiFSEU%3D",
+      "author": "ultimosavepovbr",
+      "authorName": "Último Save",
+      "authorFollowers": null,
+      "views": 809636,
+      "likes": 172934,
+      "comments": 1246,
+      "shares": 8313,
+      "durationSec": null,
+      "postedAt": "2026-12-25T23:12:50.000Z",
+      "hashtags": [
+        "terror",
+        "historiadeterror",
+        "terrorbrasileiro",
+        "quibungo",
+        "folclorebrasileiro"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724121284262530324",
+      "url": "https://www.tiktok.com/@nocta.br/video/7724121284262530324",
+      "caption": "Parte 2. Minha mãe voltou do rio perfeita: não erra o sal, não briga, não esquece nada. E é por isso que eu sei que não é ela. #terror #historiadeterror #historiasassustadoras #animacao #curtametragem",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oo3fEzLRAf4pSLjxDAGAI7Y0jBWAlEAIAyIReM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=2a9dec34&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798754400&x-signature=6hVNw9aJoE74bVKtuL8hs1uL%2BXc%3D",
+      "author": "nocta.br",
+      "authorName": "Nocta",
+      "authorFollowers": null,
+      "views": 149251,
+      "likes": 31624,
+      "comments": 115,
+      "shares": 1187,
+      "durationSec": null,
+      "postedAt": "2026-12-27T22:55:51.000Z",
+      "hashtags": [
+        "terror",
+        "historiadeterror",
+        "historiasassustadoras",
+        "animacao",
+        "curtametragem"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723129184314330369",
+      "url": "https://www.tiktok.com/@obetoconta/video/7723129184314330369",
+      "caption": "O lado errado - Parte 1 #pov #terror #historiasdeterror",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0PCyfhuJgcVDyAIA5eEA3CcEBLFE6JirdDhAA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=d20c9bcc&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798754400&x-signature=DoCvIC0S56uwoBej7%2FberPHzYtc%3D",
+      "author": "obetoconta",
+      "authorName": "Beto",
+      "authorFollowers": null,
+      "views": 243982,
+      "likes": 27222,
+      "comments": 403,
+      "shares": 1612,
+      "durationSec": null,
+      "postedAt": "2026-12-25T22:30:00.000Z",
+      "hashtags": [
+        "pov",
+        "terror",
+        "historiasdeterror"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724845816606756103",
+      "url": "https://www.tiktok.com/@arquivomorro.zip/video/7724845816606756103",
+      "caption": "Sua roça amanheceu capinada e você não pediu ajuda? Não agradeça. Você ia conseguir ficar calado? #terror #lendaurbana #folclorebrasileiro #historiasdeterror #interior",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okf50kpABACEA4gSfWDHUrImNEApWKVBCFKCAn~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=af05c656&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798754400&x-signature=Y5%2BQ14Z3%2BYj0QG2r8PnGK7Rvghk%3D",
+      "author": "arquivomorro.zip",
+      "authorName": "Arquivo Morto",
+      "authorFollowers": null,
+      "views": 127286,
+      "likes": 19763,
+      "comments": 97,
+      "shares": 415,
+      "durationSec": null,
+      "postedAt": "2026-12-29T22:05:00.000Z",
+      "hashtags": [
+        "terror",
+        "lendaurbana",
+        "folclorebrasileiro",
+        "historiasdeterror",
+        "interior"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
