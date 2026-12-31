@@ -1,0 +1,263 @@
+{
+  "collectedAt": "2026-12-31T05:52:02.950Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "conversasfakes",
+    "narracao",
+    "ia",
+    "inteligenciaartificial",
+    "historiasdeterror"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "conversasfakes",
+          "narracao",
+          "ia",
+          "inteligenciaartificial",
+          "historiasdeterror"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=D5N1U9HwhGfBHNEgBnjxA%2BGZMQw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 1100000,
+      "likes": 114600,
+      "comments": 195,
+      "shares": 2088,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718009024104467734",
+      "url": "https://www.tiktok.com/@kids_mingle/video/7718009024104467734",
+      "caption": "Kid's Playing and Ride #فين_النونو #creatorsearchinsights #KidsCartoon #kidstiktok #KidsMingle",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8WyIf3HHDeI7ALjqLRQhLNCMNIgAWeID1wGIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=P3xEyh9bXda1h8QvG6TeeTGnjCc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "kids_mingle",
+      "authorName": "Kids_Mingle",
+      "authorFollowers": 104400,
+      "views": 313000,
+      "likes": 11000,
+      "comments": 176,
+      "shares": 706,
+      "durationSec": null,
+      "postedAt": "2026-12-11T11:36:58.000Z",
+      "hashtags": [
+        "فين_النونو",
+        "creatorsearchinsights",
+        "kidscartoon",
+        "kidstiktok",
+        "kidsmingle"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721207203453062452",
+      "url": "https://www.tiktok.com/@sarahjohnstonfit/video/7721207203453062452",
+      "caption": "December outfit ideas! 💛🎁 Outfit details:  SHEIN Fit Check Challenge! Search PP5BZ on SHEIN to shop my exact looks and get extra discounts!☺️ Coupon code: sarahjohnstonfit5900 Product ID’s: Store Name:Poéselle 🆔 40119816 🔗 https://shein.top/d888sry Store Name:MISSGUIDED 🆔 44139265 🔗 https://shein.top/exf4nlz Store Name:INAWLY 🆔 185060276 🔗 https://shein.top/hv9ivbp Store Name:Modelyn 🆔 42204349 🔗 https://shein.top/d888qnw Store Name:Dazy Weekend 🆔 20301696 🔗 https://shein.top/dbgbgsk Store Name:Amplova 🆔 137526371 🔗 https://shein.top/exf4kfw Store Name:LYSMO 🆔 337075824 🔗 https://shein.top/gkgemga @SHEIN @SHEIN CANADA  #SHEINtrends #ad",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEFaFYcPYn9XGRCTiisPyII2zPPyyWBBPAEmA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=jKErCGxbyG6a0XSdSRy5QLhnAsE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "sarahjohnstonfit",
+      "authorName": "Sarah Johnston",
+      "authorFollowers": 2100000,
+      "views": 148100,
+      "likes": 3873,
+      "comments": 79,
+      "shares": 462,
+      "durationSec": null,
+      "postedAt": "2026-12-20T02:27:38.000Z",
+      "hashtags": [
+        "sheintrends",
+        "ad"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719561483473931534",
+      "url": "https://www.tiktok.com/@ttrandom.clipz/video/7719561483473931534",
+      "caption": "Masha mogs everyone #masha#edit #mashaedit #typ#viral",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ok1Izkiwsa8S3hpGCkG2ZAwEBfA9iBAjdAM1LI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=iKLi9byDr7YjsVL4NuOcyoCnxOw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "ttrandom.clipz",
+      "authorName": "Random.clipz",
+      "authorFollowers": 8541,
+      "views": 204200,
+      "likes": 18800,
+      "comments": 727,
+      "shares": 7847,
+      "durationSec": null,
+      "postedAt": "2026-12-15T16:01:49.000Z",
+      "hashtags": [
+        "masha",
+        "edit",
+        "mashaedit",
+        "typ",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717864808888028434",
+      "url": "https://www.tiktok.com/@_rumi49/video/7717864808888028434",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooRwbB22AldQdDmrk1UFEyiGQByf9gG2fgDuEj~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=MYRM4z9fI1ooEzsLEYAz%2F4i6OLM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "_rumi49",
+      "authorName": "rumi",
+      "authorFollowers": 206200,
+      "views": 890800,
+      "likes": 246900,
+      "comments": 679,
+      "shares": 23300,
+      "durationSec": null,
+      "postedAt": "2026-12-11T02:17:19.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724890541472648455",
+      "url": "https://www.tiktok.com/@histrias.aleatria39/video/7724890541472648455",
+      "caption": "A ladra...parte 1 #chatfake #historia #conversasdowhatsapp #viral #mulherdepreso🔓🕊👫💍",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYqAnEzi9SB6EN4AWaAAAidJUuA0iInRgMYPB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=485fa70f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798714800&x-signature=WJtiP8cziY2PbHvlIP6Vd5N5idM%3D",
+      "author": "histrias.aleatria39",
+      "authorName": "Histórias aleatórias",
+      "authorFollowers": null,
+      "views": 27084,
+      "likes": 607,
+      "comments": 1,
+      "shares": 4,
+      "durationSec": null,
+      "postedAt": "2026-12-30T00:40:44.000Z",
+      "hashtags": [
+        "chatfake",
+        "historia",
+        "conversasdowhatsapp",
+        "viral",
+        "mulherdepreso"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7722865050817432850",
+      "url": "https://www.tiktok.com/@nilzinha554/video/7722865050817432850",
+      "caption": "parte1 #creatorsearchinsights #queroviralizartiktokhoje  #conversachat  #fake chat",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEJBDbD3FDaALQal1RekABYEwiJIQpBfgrSp0E~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=79d329c9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798714800&x-signature=%2FEfotrEvzEsuOyqvQ7pFcjPLZfY%3D",
+      "author": "nilzinha554",
+      "authorName": "nilzinha🌸☘️",
+      "authorFollowers": null,
+      "views": 9148,
+      "likes": 347,
+      "comments": 9,
+      "shares": 8,
+      "durationSec": null,
+      "postedAt": "2026-12-24T13:40:47.000Z",
+      "hashtags": [
+        "creatorsearchinsights",
+        "queroviralizartiktokhoje",
+        "conversachat",
+        "fake"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723669335834627336",
+      "url": "https://www.tiktok.com/@dudaguimaraes.4/video/7723669335834627336",
+      "caption": "FAKE CHAT :) #Fakechat #asmr #Fyp #Viral #Songs",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUe0nB8lQfAN5ealE5A5BwWQVlVyTyfMMQYeae~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=da96edf4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798714800&x-signature=cbbTf%2BE3501IsZu9ajIROcLcutg%3D",
+      "author": "dudaguimaraes.4",
+      "authorName": "🧊 ꜱᴏᴜɴᴅꜱ ᴀꜱᴍʀ 🧊",
+      "authorFollowers": null,
+      "views": 11288,
+      "likes": 205,
+      "comments": 11,
+      "shares": 10,
+      "durationSec": null,
+      "postedAt": "2026-12-26T17:41:54.000Z",
+      "hashtags": [
+        "fakechat",
+        "asmr",
+        "fyp",
+        "viral",
+        "songs"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7723261061486415124",
+      "url": "https://www.tiktok.com/@fakechateconversas/video/7723261061486415124",
+      "caption": "minha mãe me abandonou parte 7 deixe seu comentário e deixe o seu coração ❤️  e siga o perfil ❤️  #whatsmock #vaiprofycaramba #maeefilha #fakechat #abandonada",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIreAukEoKERLAQrADAIRidFWfAt6pEpBDWCgz~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=2b5355b7&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798714800&x-signature=sITuXBf53Ujl6L8eW473BBLECZ0%3D",
+      "author": "fakechateconversas",
+      "authorName": "🍋fake chat🍋",
+      "authorFollowers": null,
+      "views": 2533,
+      "likes": 139,
+      "comments": 5,
+      "shares": 3,
+      "durationSec": null,
+      "postedAt": "2026-12-25T15:17:38.000Z",
+      "hashtags": [
+        "whatsmock",
+        "vaiprofycaramba",
+        "maeefilha",
+        "fakechat",
+        "abandonada"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
