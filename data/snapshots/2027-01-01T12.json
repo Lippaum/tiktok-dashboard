@@ -1,0 +1,275 @@
+{
+  "collectedAt": "2027-01-01T12:27:17.170Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "curiosidades",
+    "fatoscuriosos",
+    "creepypasta",
+    "historiareal",
+    "conversasfakes"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "curiosidades",
+          "fatoscuriosos",
+          "creepypasta",
+          "historiareal",
+          "conversasfakes"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=O4yg4y8oAlGoLAmpFqGHnQ9TRvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 1100000,
+      "likes": 115700,
+      "comments": 196,
+      "shares": 2136,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719248927282777374",
+      "url": "https://www.tiktok.com/@dj_hawking_dj/video/7719248927282777374",
+      "caption": "Trump picked the wrong guy to fall asleep next to at the G20 💀😂 AI parody #Trump #XiJinping #G20 #DonaldTrump #miami",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o4jEAWIfAkv8CLQIFWSeAYqBKAQIgAfSMJI6QA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=KJsYAsqTa%2BkkUisM9EI8YQGM7J0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "dj_hawking_dj",
+      "authorName": "DJ_Hawking_DJ",
+      "authorFollowers": 63300,
+      "views": 3100000,
+      "likes": 77900,
+      "comments": 3895,
+      "shares": 46700,
+      "durationSec": null,
+      "postedAt": "2026-12-14T19:48:41.000Z",
+      "hashtags": [
+        "trump",
+        "xijinping",
+        "g20",
+        "donaldtrump",
+        "miami"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719637583751417101",
+      "url": "https://www.tiktok.com/@bbykitty38/video/7719637583751417101",
+      "caption": "#CapCut Energy 10% 😂🔥 |⬆️ Tap on template to recreate this dance #CapCut #capcutpioneer #pioneertemplate",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/ooMSIqiBIjfiT0rEq1NhCMxIZViICIAkp5AxXA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=W0dJlq5hI%2BBicfjv11Ofm59Wgo4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "bbykitty38",
+      "authorName": "Bbykitty",
+      "authorFollowers": 725700,
+      "views": 475300,
+      "likes": 25900,
+      "comments": 243,
+      "shares": 4862,
+      "durationSec": null,
+      "postedAt": "2026-12-15T20:56:55.000Z",
+      "hashtags": [
+        "capcut",
+        "capcutpioneer",
+        "pioneertemplate"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721758079074798870",
+      "url": "https://www.tiktok.com/@capcuttemplatefinds/video/7721758079074798870",
+      "caption": "Click on ‘Try this template’ to make your own video with your own characters! La Bamba train singing trend! #capcut #capcutpioneer #pioneertemplate #edit #trend",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ostfTFIpAhgRmDnfIMMFRqD3QaEEKrZkgCBpIv~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=oj0oKA5jX1UAWaoN89EhrhL%2BqTQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "capcuttemplatefinds",
+      "authorName": "Capcutbestfinds",
+      "authorFollowers": 49600,
+      "views": 1600000,
+      "likes": 87800,
+      "comments": 709,
+      "shares": 25900,
+      "durationSec": null,
+      "postedAt": "2026-12-21T14:05:11.000Z",
+      "hashtags": [
+        "capcut",
+        "capcutpioneer",
+        "pioneertemplate",
+        "edit",
+        "trend"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720266199111634190",
+      "url": "https://www.tiktok.com/@dullesglass/video/7720266199111634190",
+      "caption": "Santa, we found Dancer! Getting this one back to the North Pole might be a little tricky. 🦌😂 The countdown to Christmas is officially on, and a shower this majestic called for the jolliest little holiday celebration dance. It’s the little tongue sticking out between moves that gets us every time. 🥹🎄 In Gaithersburg, Maryland, our team at Dulles Glass 🇺🇸professionally designed, measured and installed this gorgeous Metro frameless sliding shower door for only $1,268.39! While the Metro is available in custom sizes, our in-stock 48″ wide by 72″ tall model fit like a charm. The ⅜″ clear tempered safety glass beautifully showcases the marble-look tile and intricate mosaic detailing, while the stunning brushed nickel hardware ties it all together. It even came with ClearShield nano-coating for easier cleaning. ✨ With one fixed panel and one smoothly sliding panel, there’s no outward door swing, leaving plenty of room for those very important holiday dance rehearsals. 😹 Tap the link in our bio to explore our collection of custom and in-stock shower doors, mirrors, shelves and more, with easy ordering and nationwide shipping. Love Your Glass. ❤️ #catsoftiktok #Glass #ShowerDoor #BathroomMakeover #holidaycheer",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQjALHB6AjAIfAUWFekFEV3REE4fBAFjbAD5I8~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=T46QVxVOLrgzeFnlvWKg0P9c0%2BM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "dullesglass",
+      "authorName": "Dulles Glass",
+      "authorFollowers": 73000,
+      "views": 226900,
+      "likes": 9991,
+      "comments": 582,
+      "shares": 13800,
+      "durationSec": null,
+      "postedAt": "2026-12-17T13:36:03.000Z",
+      "hashtags": [
+        "catsoftiktok",
+        "glass",
+        "showerdoor",
+        "bathroommakeover",
+        "holidaycheer"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7725148293260496135",
+      "url": "https://www.tiktok.com/@gabe_oliveira_/video/7725148293260496135",
+      "caption": "Existe um profissional na plataforma de petróleo que até o diabo tem medo dele! 🤿🌑 Os mergulhadores de saturação trabalham a quase 200 metros de profundidade, no frio e no breu total! Passam semanas morando numa câmara pressurizada lá no fundo sem ver o sol — e se bater o desespero e subir de uma vez, o gás forma bolhas no sangue e pode paralisar na hora ou virar estampa de camisa! Nem vou perguntar se alguém encara porque sempre vem o \"pagando bem que mal tem\"! 😂 Comenta aí e manda pro amigo mais corajoso! 👇🔥 #fyp #foryou #plataformadepetroleo #mergulhadordesaturacao #trabalharembarcado #vidaoffshore #mergulhoprofundo #curiosidades #empregooffshore",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oImwEUP0Az5Bp8K1KkPBA83XOiIgEAi1AAAmfB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=586ff0d3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798826400&x-signature=V8GsxbICEUO0cnuNLI4JfosHFj4%3D",
+      "author": "gabe_oliveira_",
+      "authorName": "Gabe Oliveira",
+      "authorFollowers": null,
+      "views": 1402329,
+      "likes": 174162,
+      "comments": 2921,
+      "shares": 3106,
+      "durationSec": null,
+      "postedAt": "2026-12-31T12:00:00.000Z",
+      "hashtags": [
+        "fyp",
+        "foryou",
+        "plataformadepetroleo",
+        "mergulhadordesaturacao",
+        "trabalharembarcado",
+        "vidaoffshore",
+        "mergulhoprofundo",
+        "curiosidades",
+        "empregooffshore"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7725088453536353569",
+      "url": "https://www.tiktok.com/@merendandodatos/video/7725088453536353569",
+      "caption": "Taparías un hueco de una represa con tu pulgar? 😳 #SabiasQue #curiosidades #aprende #datoscuriosos #ciencia",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oABG0hMmXff9aDqTIje8ADDIWTiggMG8gWglrQ~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=127ca7f6&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798826400&x-signature=ATWrhgON0CVjgiYDw%2Btsjj1B0Tw%3D",
+      "author": "merendandodatos",
+      "authorName": "Merendando Datos",
+      "authorFollowers": null,
+      "views": 1753042,
+      "likes": 89969,
+      "comments": 261,
+      "shares": 2322,
+      "durationSec": null,
+      "postedAt": "2026-12-30T13:28:43.000Z",
+      "hashtags": [
+        "sabiasque",
+        "curiosidades",
+        "aprende",
+        "datoscuriosos",
+        "ciencia"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724872196287368468",
+      "url": "https://www.tiktok.com/@conectando_ideas_csr/video/7724872196287368468",
+      "caption": "¿Cumples en abril? Mira qué hicieron tus papás de vacaciones 🏖️😏 #abril #cumpleaños #vacaciones #curiosidades #humor",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMcDTAqAEAaAIiFgr1MATQEfjIeVCtCN0EBUO4~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=0b137967&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798826400&x-signature=MrIg5%2FNWA%2FOqXWdsJ6Pc6CwhVRE%3D",
+      "author": "conectando_ideas_csr",
+      "authorName": "Historia en Palitos",
+      "authorFollowers": null,
+      "views": 626753,
+      "likes": 78264,
+      "comments": 2648,
+      "shares": 10672,
+      "durationSec": null,
+      "postedAt": "2026-12-31T21:00:00.000Z",
+      "hashtags": [
+        "abril",
+        "cumpleaños",
+        "vacaciones",
+        "curiosidades",
+        "humor"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7725466855388876071",
+      "url": "https://www.tiktok.com/@refme_app/video/7725466855388876071",
+      "caption": "¿Cómo se construye un lápiz? ✏️ Llevas toda la vida usando uno y casi nadie sabe cómo entra la mina ahí dentro. La respuesta está en la punta, y se ve a simple vista si sabes dónde mirar. ¿La has encontrado en el tuyo? 👀 Todo está modelado a mano para el vídeo. #lapiz #comosehace #ingenieria #curiosidades #madera",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-4864-euttp/oEDD4FGtFBef0ubGzWDEJCM2FeQgQaaIDLXrEg~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=4b1fd00b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798826400&x-signature=1gHASYERdWyjEWe9BuqG8b%2Fr%2FpY%3D",
+      "author": "refme_app",
+      "authorName": "construcciones.mundiales",
+      "authorFollowers": null,
+      "views": 1482915,
+      "likes": 74730,
+      "comments": 111,
+      "shares": 1247,
+      "durationSec": null,
+      "postedAt": "2026-12-31T13:56:46.000Z",
+      "hashtags": [
+        "lapiz",
+        "comosehace",
+        "ingenieria",
+        "curiosidades",
+        "madera"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
