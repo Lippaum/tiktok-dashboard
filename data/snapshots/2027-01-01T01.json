@@ -1,0 +1,264 @@
+{
+  "collectedAt": "2027-01-01T01:18:50.440Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "inteligenciaartificial",
+    "historiasdeterror",
+    "terror",
+    "misterio",
+    "curiosidades"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "inteligenciaartificial",
+          "historiasdeterror",
+          "terror",
+          "misterio",
+          "curiosidades"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=D5N1U9HwhGfBHNEgBnjxA%2BGZMQw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 1100000,
+      "likes": 114600,
+      "comments": 195,
+      "shares": 2088,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7718009024104467734",
+      "url": "https://www.tiktok.com/@kids_mingle/video/7718009024104467734",
+      "caption": "Kid's Playing and Ride #فين_النونو #creatorsearchinsights #KidsCartoon #kidstiktok #KidsMingle",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8WyIf3HHDeI7ALjqLRQhLNCMNIgAWeID1wGIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=P3xEyh9bXda1h8QvG6TeeTGnjCc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "kids_mingle",
+      "authorName": "Kids_Mingle",
+      "authorFollowers": 104400,
+      "views": 313000,
+      "likes": 11000,
+      "comments": 176,
+      "shares": 706,
+      "durationSec": null,
+      "postedAt": "2026-12-11T11:36:58.000Z",
+      "hashtags": [
+        "فين_النونو",
+        "creatorsearchinsights",
+        "kidscartoon",
+        "kidstiktok",
+        "kidsmingle"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721207203453062452",
+      "url": "https://www.tiktok.com/@sarahjohnstonfit/video/7721207203453062452",
+      "caption": "December outfit ideas! 💛🎁 Outfit details:  SHEIN Fit Check Challenge! Search PP5BZ on SHEIN to shop my exact looks and get extra discounts!☺️ Coupon code: sarahjohnstonfit5900 Product ID’s: Store Name:Poéselle 🆔 40119816 🔗 https://shein.top/d888sry Store Name:MISSGUIDED 🆔 44139265 🔗 https://shein.top/exf4nlz Store Name:INAWLY 🆔 185060276 🔗 https://shein.top/hv9ivbp Store Name:Modelyn 🆔 42204349 🔗 https://shein.top/d888qnw Store Name:Dazy Weekend 🆔 20301696 🔗 https://shein.top/dbgbgsk Store Name:Amplova 🆔 137526371 🔗 https://shein.top/exf4kfw Store Name:LYSMO 🆔 337075824 🔗 https://shein.top/gkgemga @SHEIN @SHEIN CANADA  #SHEINtrends #ad",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEFaFYcPYn9XGRCTiisPyII2zPPyyWBBPAEmA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=jKErCGxbyG6a0XSdSRy5QLhnAsE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "sarahjohnstonfit",
+      "authorName": "Sarah Johnston",
+      "authorFollowers": 2100000,
+      "views": 148100,
+      "likes": 3873,
+      "comments": 79,
+      "shares": 462,
+      "durationSec": null,
+      "postedAt": "2026-12-20T02:27:38.000Z",
+      "hashtags": [
+        "sheintrends",
+        "ad"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719561483473931534",
+      "url": "https://www.tiktok.com/@ttrandom.clipz/video/7719561483473931534",
+      "caption": "Masha mogs everyone #masha#edit #mashaedit #typ#viral",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ok1Izkiwsa8S3hpGCkG2ZAwEBfA9iBAjdAM1LI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=iKLi9byDr7YjsVL4NuOcyoCnxOw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "ttrandom.clipz",
+      "authorName": "Random.clipz",
+      "authorFollowers": 8541,
+      "views": 204200,
+      "likes": 18800,
+      "comments": 727,
+      "shares": 7847,
+      "durationSec": null,
+      "postedAt": "2026-12-15T16:01:49.000Z",
+      "hashtags": [
+        "masha",
+        "edit",
+        "mashaedit",
+        "typ",
+        "viral"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7717864808888028434",
+      "url": "https://www.tiktok.com/@_rumi49/video/7717864808888028434",
+      "caption": "",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooRwbB22AldQdDmrk1UFEyiGQByf9gG2fgDuEj~tplv-tiktokx-origin.image?dr=9636&x-expires=1798866000&x-signature=MYRM4z9fI1ooEzsLEYAz%2F4i6OLM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "_rumi49",
+      "authorName": "rumi",
+      "authorFollowers": 206200,
+      "views": 890800,
+      "likes": 246900,
+      "comments": 679,
+      "shares": 23300,
+      "durationSec": null,
+      "postedAt": "2026-12-11T02:17:19.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7725228140779310343",
+      "url": "https://www.tiktok.com/@metropolesoficial/video/7725228140779310343",
+      "caption": "🖤 HOMENAGEM  O jogador #NeymarJr. republicou um vídeo produzido com inteligência artificial (#IA) em seu Instagram em #homenagem ao goleiro do Santos Futebol Clube, #DiógenesVinicius, que foi encontrado morto nesta quarta-feira (30/12) após um acidente de lancha, em Armação dos Búzios (RJ). No vídeo, o goleiro é recebido por Jesus Cristo no céu, acompanhado de sua mãe, seu filho e da babá da criança, que também morreram no acidente. O desenho animado começa com Diógenes perguntando a Jesus se tem futebol no céu, que apresenta um gol ao arqueiro. Na sequência, o goleiro abraça a mãe e também encontra a babá do seu filho com a criança no colo. “Eu prometi que cuidava dele. E estou aqui cuidando”, diz a mulher no vídeo. Diógenes, sua mãe, seu filho e a babá da criança morreram após um acidente de lancha em Armação dos Búzios, nessa terça-feira (29/12). O jogador curtia um passeio com a família, quando o veículo aquático virou no mar. O Corpo de Bombeiros foi acionado às 18h15 para uma operação de busca e salvamento na Praia dos Ossos, ao lado da Praia João Fernandes. Miguel, filho de 11 meses de Diógenes, Vilma Silva, mãe do jogador e a babá da criança foram encontrados mortos ainda na noite de ontem. O goleiro do Santos Futebol Clube ficou desaparecido no mar. Ele teve o corpo encontrado nesta quarta-feira (30/12) e foi encaminhado ao Instituto Médico Legal (IML). Segundo a prefeitura de Búzios, a gestão municipal vai pagar pelo translado dos corpos do goleiro Diógenes, de sua mãe, seu filho e da babá da criança após um pedido dos familiares do jogador. Ainda não há confirmação oficial sobre as causas do acidente. De acordo com a Polícia Civil do Rio de Janeiro (PCRJ), o condutor da lancha foi conduzido à delegacia e vai responder por homicídio doloso ou omissão de socorro. As diligências estão em andamento para apurar todos os fatos. #Metrópoles",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUERmNI1hkwWyqDDBgfuFfAUCYIkjVIIBYNrhE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=382d3cd0&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798786800&x-signature=j6jnPAhojUypi65BXpSxGW%2FpIus%3D",
+      "author": "metropolesoficial",
+      "authorName": "Metrópoles Oficial",
+      "authorFollowers": null,
+      "views": 235687,
+      "likes": 33748,
+      "comments": 784,
+      "shares": 1523,
+      "durationSec": null,
+      "postedAt": "2026-12-30T22:30:54.000Z",
+      "hashtags": [
+        "neymarjr",
+        "ia",
+        "homenagem",
+        "diógenesvinicius",
+        "metrópoles"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724113252610788641",
+      "url": "https://www.tiktok.com/@elfrutero4k/video/7724113252610788641",
+      "caption": "El que dependía demasiado de la inteligencia artificial 😂🤖 Pistacho se acostumbró tanto a consultar la inteligencia artificial que ya no podía tomar ni la decisión más sencilla sin utilizar su teléfono. Desde elegir qué desayunar hasta resolver sus problemas de pareja, absolutamente todo tenía que preguntárselo a la IA. Su obsesión terminó desesperando a los vecinos y, sobre todo, a Mandarina. Pero cuando se fue el internet, Pistacho tuvo que enfrentarse a su mayor desafío: pensar por sí mismo. 😂 ¿Conoces a alguien que ya no hace nada sin consultar la inteligencia artificial? #frutinovelas #novelasdefrutas #aifruit #eu #humor",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oQiAIT1fMATEDWCIAkm1oAigXAHBcAoBA67ExB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=79a0fae2&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798786800&x-signature=NYi%2BzJYfE6TmEuk3wEcCCp3veac%3D",
+      "author": "elfrutero4k",
+      "authorName": "elfrutero",
+      "authorFollowers": null,
+      "views": 350646,
+      "likes": 28229,
+      "comments": 259,
+      "shares": 3189,
+      "durationSec": null,
+      "postedAt": "2026-12-27T22:24:29.000Z",
+      "hashtags": [
+        "frutinovelas",
+        "novelasdefrutas",
+        "aifruit",
+        "eu",
+        "humor"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7725087486770351381",
+      "url": "https://www.tiktok.com/@patriciasuzano/video/7725087486770351381",
+      "caption": "🖤 A vida é um sopro, e o amanhã não nos pertence. Quem sai de casa para um passeio leva consigo a esperança de voltar, jamais imaginando que aquele abraço possa ser o último. Uma tragédia que nos deixa uma profunda reflexão: não adie o amor, não economize abraços, não guarde mágoas e não deixe para amanhã o que pode dizer hoje. Que Deus acolha o goleiro Diógenes, seu pequeno filho, sua mãe e a babá, e conforte todos os familiares e amigos neste momento de imensa dor. Que a saudade encontre consolo na fé e nas lembranças de tudo o que viveram. Descansem em paz! 🕊️ Homenagem simbólica produzida com inteligência artificial, com narração fictícia. #Diógenes #DescansemEmPaz #Luto #AVidaÉUmSopro #Reflexão",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osWA4716PEaEgAWj3DeIeicAAaIfAS8AUxBMQV~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=62886810&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798786800&x-signature=l%2FVsCpL4YQ4SHJsOybLTT0yYMDg%3D",
+      "author": "patriciasuzano",
+      "authorName": "PatriciaSuzano",
+      "authorFollowers": null,
+      "views": 206179,
+      "likes": 14275,
+      "comments": 436,
+      "shares": 3624,
+      "durationSec": null,
+      "postedAt": "2026-12-30T13:24:58.000Z",
+      "hashtags": [
+        "diógenes",
+        "descansemempaz",
+        "luto",
+        "avidaéumsopro",
+        "reflexão"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724142714815515910",
+      "url": "https://www.tiktok.com/@kspjw7xc66/video/7724142714815515910",
+      "caption": "✨Cómo hacer el efecto viral de IA de la tendencia del desfile de moda✨ ⭐Crea fácilmente tu propio contenido viral del desfile de moda⭐ 🔥Tutorial completo de la tendencia viral de fotos de IA del desfile de moda🔥 ✨La plantilla del desfile de moda en TikTok, ¡muy fácil de usar!✨ ✅Guía paso a paso para el efecto de IA del desfile de moda, cualquiera puede aprender✅ 😱Haz el video del desfile de moda en 2 minutos fashion show trend fashion show ai trend tutorial fashion show trend video tutorial viral fashion show trend ai fashion show trend fashion show template tutorial how to make fashion show trend fashion show edit tutorial اتجاه عرض الأزياء دليل اتجاه عرض الأزياء بالذكاء الاصطناعي دليل فيديو اتجاه عرض الأزياء اتجاه عرض الأزياء الفيروسي دليل قالب عرض الأزياء كيف تصنع اتجاه عرض الأزياء تعديل عرض الأزياء moda show trendi yapay zeka moda show trendi eğitimi moda show trend video eğitimi viral moda show trendi moda show şablon eğitimi moda show trendi nasıl yapılır moda show edit eğitimi tendencia desfile de moda tutorial tendencia desfile de moda ia tutorial video tendencia desfile de moda tendencia viral desfile de moda tutorial plantilla desfile de moda cómo hacer tendencia desfile de moda tutorial edición desfile de moda tendência desfile de moda tutorial tendência desfile de moda ia tutorial vídeo tendência desfile de moda tendência viral desfile de moda tutorial modelo desfile de moda como fazer tendência desfile de moda tutorial edição desfile de moda tendance défilé de mode tutoriel tendance défilé de mode ia tutoriel vidéo tendance défilé de mode tendance virale défilé de mode tutoriel modèle défilé de mode comment faire la tendance défilé de mode tutoriel montage défilé de mode #fashionshowtrend #aifashionshow #fashionshowtutorial #capcut #capcutpioneer",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAJEBVudQm0EceMBIjwDfBGRrZAFDiagWvirQR~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my&ps=13740610&refresh_token=eab582c5&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798786800&x-signature=gcdMhyjwFOBtRJNZo33iwcIdJc4%3D",
+      "author": "kspjw7xc66",
+      "authorName": "Camila",
+      "authorFollowers": null,
+      "views": 217302,
+      "likes": 9410,
+      "comments": 35,
+      "shares": 1615,
+      "durationSec": null,
+      "postedAt": "2026-12-28T00:18:53.000Z",
+      "hashtags": [
+        "fashionshowtrend",
+        "aifashionshow",
+        "fashionshowtutorial",
+        "capcut",
+        "capcutpioneer"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
