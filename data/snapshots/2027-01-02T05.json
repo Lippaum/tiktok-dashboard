@@ -1,0 +1,268 @@
+{
+  "collectedAt": "2027-01-02T05:42:08.276Z",
+  "region": "BR",
+  "mode": "live",
+  "itemsReceived": 9,
+  "estimatedUsd": 0.0023,
+  "keywords": [
+    "terror",
+    "misterio",
+    "curiosidades",
+    "fatoscuriosos",
+    "creepypasta"
+  ],
+  "actors": {
+    "trending": {
+      "id": "kaitoeasyapi/tiktok-trending-feed-scraper",
+      "input": {
+        "regions": [
+          "BR"
+        ],
+        "maxVideosPerRegion": 15
+      },
+      "returned": 5
+    },
+    "search": {
+      "id": "kaitoeasyapi/tiktok-search-scraper",
+      "input": {
+        "keywords": [
+          "terror",
+          "misterio",
+          "curiosidades",
+          "fatoscuriosos",
+          "creepypasta"
+        ],
+        "region": "BR",
+        "sortType": "1",
+        "publishTime": "7",
+        "maxResultsPerKeyword": 4
+      },
+      "returned": 4
+    }
+  },
+  "items": [
+    {
+      "id": "7715578235777518870",
+      "url": "https://www.tiktok.com/@paulamorenoyt/video/7715578235777518870",
+      "caption": "Lillyyyyyy🫠💗🫠💗🫠",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeogIwmhGAye0BYSnL8LjWURIWAMDsJgqesMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=O4yg4y8oAlGoLAmpFqGHnQ9TRvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "paulamorenoyt",
+      "authorName": "Paula Moreno - Pau Fit💗",
+      "authorFollowers": 1400000,
+      "views": 1100000,
+      "likes": 115700,
+      "comments": 196,
+      "shares": 2136,
+      "durationSec": null,
+      "postedAt": "2026-12-04T22:24:16.000Z",
+      "hashtags": [],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719248927282777374",
+      "url": "https://www.tiktok.com/@dj_hawking_dj/video/7719248927282777374",
+      "caption": "Trump picked the wrong guy to fall asleep next to at the G20 💀😂 AI parody #Trump #XiJinping #G20 #DonaldTrump #miami",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o4jEAWIfAkv8CLQIFWSeAYqBKAQIgAfSMJI6QA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=KJsYAsqTa%2BkkUisM9EI8YQGM7J0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "dj_hawking_dj",
+      "authorName": "DJ_Hawking_DJ",
+      "authorFollowers": 63300,
+      "views": 3100000,
+      "likes": 77900,
+      "comments": 3895,
+      "shares": 46700,
+      "durationSec": null,
+      "postedAt": "2026-12-14T19:48:41.000Z",
+      "hashtags": [
+        "trump",
+        "xijinping",
+        "g20",
+        "donaldtrump",
+        "miami"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7719637583751417101",
+      "url": "https://www.tiktok.com/@bbykitty38/video/7719637583751417101",
+      "caption": "#CapCut Energy 10% 😂🔥 |⬆️ Tap on template to recreate this dance #CapCut #capcutpioneer #pioneertemplate",
+      "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/ooMSIqiBIjfiT0rEq1NhCMxIZViICIAkp5AxXA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=W0dJlq5hI%2BBicfjv11Ofm59Wgo4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "bbykitty38",
+      "authorName": "Bbykitty",
+      "authorFollowers": 725700,
+      "views": 475300,
+      "likes": 25900,
+      "comments": 243,
+      "shares": 4862,
+      "durationSec": null,
+      "postedAt": "2026-12-15T20:56:55.000Z",
+      "hashtags": [
+        "capcut",
+        "capcutpioneer",
+        "pioneertemplate"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7721758079074798870",
+      "url": "https://www.tiktok.com/@capcuttemplatefinds/video/7721758079074798870",
+      "caption": "Click on ‘Try this template’ to make your own video with your own characters! La Bamba train singing trend! #capcut #capcutpioneer #pioneertemplate #edit #trend",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ostfTFIpAhgRmDnfIMMFRqD3QaEEKrZkgCBpIv~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=oj0oKA5jX1UAWaoN89EhrhL%2BqTQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "capcuttemplatefinds",
+      "authorName": "Capcutbestfinds",
+      "authorFollowers": 49600,
+      "views": 1600000,
+      "likes": 87800,
+      "comments": 709,
+      "shares": 25900,
+      "durationSec": null,
+      "postedAt": "2026-12-21T14:05:11.000Z",
+      "hashtags": [
+        "capcut",
+        "capcutpioneer",
+        "pioneertemplate",
+        "edit",
+        "trend"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7720266199111634190",
+      "url": "https://www.tiktok.com/@dullesglass/video/7720266199111634190",
+      "caption": "Santa, we found Dancer! Getting this one back to the North Pole might be a little tricky. 🦌😂 The countdown to Christmas is officially on, and a shower this majestic called for the jolliest little holiday celebration dance. It’s the little tongue sticking out between moves that gets us every time. 🥹🎄 In Gaithersburg, Maryland, our team at Dulles Glass 🇺🇸professionally designed, measured and installed this gorgeous Metro frameless sliding shower door for only $1,268.39! While the Metro is available in custom sizes, our in-stock 48″ wide by 72″ tall model fit like a charm. The ⅜″ clear tempered safety glass beautifully showcases the marble-look tile and intricate mosaic detailing, while the stunning brushed nickel hardware ties it all together. It even came with ClearShield nano-coating for easier cleaning. ✨ With one fixed panel and one smoothly sliding panel, there’s no outward door swing, leaving plenty of room for those very important holiday dance rehearsals. 😹 Tap the link in our bio to explore our collection of custom and in-stock shower doors, mirrors, shelves and more, with easy ordering and nationwide shipping. Love Your Glass. ❤️ #catsoftiktok #Glass #ShowerDoor #BathroomMakeover #holidaycheer",
+      "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQjALHB6AjAIfAUWFekFEV3REE4fBAFjbAD5I8~tplv-tiktokx-origin.image?dr=9636&x-expires=1798977600&x-signature=T46QVxVOLrgzeFnlvWKg0P9c0%2BM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "author": "dullesglass",
+      "authorName": "Dulles Glass",
+      "authorFollowers": 73000,
+      "views": 226900,
+      "likes": 9991,
+      "comments": 582,
+      "shares": 13800,
+      "durationSec": null,
+      "postedAt": "2026-12-17T13:36:03.000Z",
+      "hashtags": [
+        "catsoftiktok",
+        "glass",
+        "showerdoor",
+        "bathroommakeover",
+        "holidaycheer"
+      ],
+      "sources": [
+        "trending"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7724750472522861845",
+      "url": "https://www.tiktok.com/@short_misterio/video/7724750472522861845",
+      "caption": "NO PARES 🥶 #terror #viral #fyp",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIAiAlId1ABRT0YAAEzAq9A6PnhFPG7BizaEi~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=494f2e3c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798887600&x-signature=l8BCopwupbGOebvdvtI%2Fss8RWpY%3D",
+      "author": "short_misterio",
+      "authorName": "SHORT MISTERIO",
+      "authorFollowers": null,
+      "views": 6260281,
+      "likes": 569653,
+      "comments": 1704,
+      "shares": 18441,
+      "durationSec": null,
+      "postedAt": "2026-12-29T15:37:16.000Z",
+      "hashtags": [
+        "terror",
+        "viral",
+        "fyp"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7725918033289530638",
+      "url": "https://www.tiktok.com/@kv9clips/video/7725918033289530638",
+      "caption": "Paciencia… Verme en Vivo: Kick.com/KVNine #terror #horrorgames #roblox #gaming",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oYHl8WfCR6mEISFjDUQGlgAkzeAfcNqvjRbQaD~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=52a32656&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798887600&x-signature=%2Fipx4S7HJBFGdmwunu62ObcKesg%3D",
+      "author": "kv9clips",
+      "authorName": "KVNine",
+      "authorFollowers": null,
+      "views": 1708364,
+      "likes": 236500,
+      "comments": 883,
+      "shares": 23832,
+      "durationSec": null,
+      "postedAt": "2027-01-01T19:08:20.000Z",
+      "hashtags": [
+        "terror",
+        "horrorgames",
+        "roblox",
+        "gaming"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7725487489728957716",
+      "url": "https://www.tiktok.com/@psiu172/video/7725487489728957716",
+      "caption": "Dizem que no sertão existe uma velha que costura gente viva. Firmino subiu a serra com ódio do coronel e voltou com um ponto no peito. Parte 1. Você deixaria ela dar o primeiro ponto? 👇 #historiasdeterror #lendasurbanas #terror #medo #sertao",
+      "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIfAIDALqIAzBjAA6uIbIPQOgI4XGe9Ege6Was~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=000b5353&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798887600&x-signature=Tir3jySEAcqdi45d72in3oPLivs%3D",
+      "author": "psiu172",
+      "authorName": "Psiu",
+      "authorFollowers": null,
+      "views": 767839,
+      "likes": 114256,
+      "comments": 237,
+      "shares": 2681,
+      "durationSec": null,
+      "postedAt": "2026-12-31T15:17:17.000Z",
+      "hashtags": [
+        "historiasdeterror",
+        "lendasurbanas",
+        "terror",
+        "medo",
+        "sertao"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    },
+    {
+      "id": "7725606261605027078",
+      "url": "https://www.tiktok.com/@mini546308/video/7725606261605027078",
+      "caption": "Não cresça. Quem chega na risca vermelha vai embora... e ninguém nunca ligou pra contar como é. Quem era o menino da foto? #historias #suspense #historiasdeterror #animacao3d #plottwist",
+      "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooi8h8Q1mAxFApECi4P2wI3Au82fIiKMCh6wIB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=14577&idc=my2&ps=13740610&refresh_token=827c1066&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1798887600&x-signature=Ldt7%2FShSv1TuLqiYZKc5zfk7dBM%3D",
+      "author": "mini546308",
+      "authorName": "titooooo",
+      "authorFollowers": null,
+      "views": 875060,
+      "likes": 63421,
+      "comments": 146,
+      "shares": 900,
+      "durationSec": null,
+      "postedAt": "2026-12-31T22:58:26.000Z",
+      "hashtags": [
+        "historias",
+        "suspense",
+        "historiasdeterror",
+        "animacao3d",
+        "plottwist"
+      ],
+      "sources": [
+        "search"
+      ],
+      "aiMeta": false
+    }
+  ]
+}
